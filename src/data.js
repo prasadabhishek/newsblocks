@@ -1,31 +1,302 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-17T21:51:25.004Z",
+  "lastUpdated": "2026-12-18T01:57:51.897Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
+          "representativeTitle": "Iran Attacks Multiple Oil Tankers in Major Wave",
+          "sources": [
+            "Al Jazeera",
+            "IBTimes",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+              "pubDate": "2026-12-18T00:00:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Iran attacks most tankers in single day since start of war",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+              "pubDate": "2026-12-17T19:44:09.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began",
+              "source": "IBTimes",
+              "link": "https://www.ibtimes.com/iran-attacks-eight-oil-tankers-middle-east-3811029",
+              "pubDate": "2026-12-17T21:22:40.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Iran attacks most tankers in single day since start of war",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+              "pubDate": "2026-12-17T19:48:29.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 80,
+          "slug": "iran-attacks-multiple-oil-tankers-in-major-wave"
+        },
+        {
+          "representativeTitle": "Ex-Marine Duggan Extradited From Australia Over China Charges",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "SCMP"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Former fighter pilot extradited from Australia to face charges in US",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T06:05:08.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+              "pubDate": "2026-12-17T22:51:33.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
+              "pubDate": "2026-12-17T07:37:42.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "ex-marine-duggan-extradited-from-australia-over-china-charges"
+        },
+        {
+          "representativeTitle": "Egypt Trains Gaza Police After Trump Peace Deal",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+              "pubDate": "2026-12-17T21:58:47.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+              "pubDate": "2026-12-18T00:07:56.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "egypt-trains-gaza-police-after-trump-peace-deal"
+        },
+        {
+          "representativeTitle": "Five Nations Receive Initial Climate Loss Funding",
+          "sources": [
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Five countries first to receive cash from UN loss and damage climate fund",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T16:38:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "New climate fund approves first tranche of $84m for five countries",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+              "pubDate": "2026-12-17T23:59:52.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "five-nations-receive-initial-climate-loss-funding"
+        },
+        {
+          "representativeTitle": "Suspect Released After Fatal Beating Incident",
+          "sources": [
+            "Washington Post",
+            "NBC News",
+            "ABC News Top"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "15-year-old suspect in fatal beating of Jacky Liang released to mother’s custody",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/",
+              "pubDate": "2026-12-17T23:05:37.000Z",
+              "tier": 1
+            },
+            {
+              "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+              "pubDate": "2026-12-17T21:15:48.000Z",
+              "tier": 2
+            },
+            {
+              "title": "1 suspect in fatal NYC subway beating of chef ordered released from custody",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915",
+              "pubDate": "2026-12-18T00:16:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "suspect-released-after-fatal-beating-incident"
+        },
+        {
+          "representativeTitle": "Israel Approves West Bank Settlement Expansion Plans",
+          "sources": [
+            "BBC World",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T15:55:52.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israel approves new West Bank settler plans",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+              "pubDate": "2026-12-17T21:20:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "israel-approves-west-bank-settlement-expansion-plans"
+        },
+        {
+          "representativeTitle": "Police investigate far-right Vox party over EU fraud.",
+          "sources": [
+            "BBC World",
+            "Euronews",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T22:13:02.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
+              "pubDate": "2026-12-17T16:43:15.000Z",
+              "tier": 2
+            },
+            {
+              "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFTREV4bGs0QU5tY05UbEt2V0dqUS1TYm93MXlJTDcxamNjQVpVaUxZeHFjaHlHQUROak95TGFnaC1fWDFaMUJUWGtzdzhjSFB4R1daby14QlV3c3gxcDRIWVcwemdCTzBLNWVjd2Q0eVlRUDg4ajlzRUgyYXhGMXFhNnY?oc=5",
+              "pubDate": "2026-12-17T12:57:30.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "police-investigate-far-right-vox-party-over-eu-fraud"
+        },
+        {
+          "representativeTitle": "Iranian Men Jailed for Spying on UK Journalists",
+          "sources": [
+            "The Guardian",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Two Iranian men jailed for spying on UK-based journalists",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+              "pubDate": "2026-12-18T01:34:24.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Two Iranian spies who targeted journalists in UK jailed",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088",
+              "pubDate": "2026-12-17T16:09:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "iranian-men-jailed-for-spying-on-uk-journalists"
+        },
+        {
           "representativeTitle": "ICC Issues Warrants Against Venezuelan Officials",
           "sources": [
             "The Guardian",
-            "Al Jazeera",
             "Euronews"
           ],
-          "citationCount": 3,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
               "pubDate": "2026-12-17T19:21:42.000Z",
-              "tier": 1
-            },
-            {
-              "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-              "pubDate": "2026-12-17T16:51:48.000Z",
               "tier": 1
             },
             {
@@ -40,182 +311,8 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 75,
+          "importance": 60,
           "slug": "icc-issues-warrants-against-venezuelan-officials"
-        },
-        {
-          "representativeTitle": "India, EU Seal Major Trade Deal Amid Global Shifts",
-          "sources": [
-            "BBC World",
-            "Al Jazeera"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T06:22:05.000Z",
-              "tier": 1
-            },
-            {
-              "title": "India and the EU sign landmark free trade agreement",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-              "pubDate": "2026-12-17T20:26:51.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "india-eu-seal-major-trade-deal-amid-global-shifts"
-        },
-        {
-          "representativeTitle": "Suspect Released After Fatal Beating Incident",
-          "sources": [
-            "BBC US",
-            "NBC News",
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "15-year-old girl charged in connection with subway beating released from jail",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T21:35:22.000Z",
-              "tier": 1
-            },
-            {
-              "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
-              "pubDate": "2026-12-17T21:15:48.000Z",
-              "tier": 2
-            },
-            {
-              "title": "1 suspect in fatal NYC subway beating of chef to be released from custody",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915",
-              "pubDate": "2026-12-17T21:20:03.000Z",
-              "tier": 2
-            },
-            {
-              "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEtGemF5cnN2ZG03cy1ndmktUHY1NkFJTURHN011LTFuVVRXZm9JUkhFd2IwYUo4V01uVjAtMTRJckJEanBNLXcyVVVQNERJRUtBQ2F3QWQ2VVd1anZJVFpvcjJ0bWthQjFObVphc1F3Nl9qQmlhV2dMQTlRUG9QdTdKWUtGMlZfU19lUFdDSjVfeHhVekJvRVhrbkU0X0xjdGF1S3J3?oc=5",
-              "pubDate": "2026-12-17T21:15:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "suspect-released-after-fatal-beating-incident"
-        },
-        {
-          "representativeTitle": "Iran Attacks Multiple Oil Tankers in Major Wave",
-          "sources": [
-            "Al Jazeera",
-            "IBTimes"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Iran attacks most tankers in single day since start of war",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-              "pubDate": "2026-12-17T19:44:09.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/iran-attacks-eight-oil-tankers-middle-east-3811029",
-              "pubDate": "2026-12-17T21:22:40.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 65,
-          "slug": "iran-attacks-multiple-oil-tankers-in-major-wave"
-        },
-        {
-          "representativeTitle": "Nigeria Experiences Widespread Power Outages After Grid Failure",
-          "sources": [
-            "BBC World",
-            "Al Jazeera"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T17:46:04.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-              "pubDate": "2026-12-17T16:50:34.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "nigeria-experiences-widespread-power-outages-after-grid-failure"
-        },
-        {
-          "representativeTitle": "Macron targets far right amid Holocaust remembrance event",
-          "sources": [
-            "France 24",
-            "Le Monde",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-              "pubDate": "2026-12-17T14:28:15.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Macron takes aim at far right during tribute to Auschwitz survivor Ginette Kolinka",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/france/article/2026/12/17/macron-honors-late-auschwitz-survivor-ginette-kolinka-amid-row-over-far-right-presence_6806297_7.html",
-              "pubDate": "2026-12-17T14:08:16.000Z",
-              "tier": 2
-            },
-            {
-              "title": "France honours Holocaust survivor as National Rally defies family",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQTI3cERqNkZrWlFqQ09VaV81bzlhTFJzSUkwTFBfUVJpNm0wcEJEQm41Tm1LeWlXRTNxWUV4dVc0bERoQjZncy0xWW8zVjVIejdnRllfemx3TkdJMEJQYTViazczVVRNeGpESEVjeGh5ampJV1kwdlhIcjY4Y2tiaE9yMTNmdlBaaHlia1JjdmVCNGhrVnBaZS1HRFBaRm1ZTHY3OE5mMVh0eTA4eTdTdjNjam03RWYxMnVsOGFnMksya0lB?oc=5",
-              "pubDate": "2026-12-17T10:27:57.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 60,
-          "slug": "macron-targets-far-right-amid-holocaust-remembrance-event"
         },
         {
           "representativeTitle": "France removes legal requirement for marital sex",
@@ -255,56 +352,70 @@ export const newsData = {
           "slug": "france-removes-legal-requirement-for-marital-sex"
         },
         {
-          "representativeTitle": "Report Alleges US Broke War Laws in Gulf",
+          "representativeTitle": "Commission finds no intelligence failings in attack",
           "sources": [
-            "Al Jazeera"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-              "pubDate": "2026-12-17T20:27:04.000Z",
+              "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+              "pubDate": "2026-12-18T01:50:02.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "report-alleges-us-broke-war-laws-in-gulf"
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "commission-finds-no-intelligence-failings-in-attack"
         },
         {
-          "representativeTitle": "UK Official Proposes Major Overhaul of House of Lords",
+          "representativeTitle": "Zelensky Accuses Trump Over EU Leadership Meeting",
           "sources": [
-            "France 24",
-            "Le Monde"
+            "France 24"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+              "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
               "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
-              "pubDate": "2026-12-17T20:51:33.000Z",
+              "link": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+              "pubDate": "2026-12-18T01:12:50.000Z",
               "tier": 1
-            },
-            {
-              "title": "UK PM aims to scrap House of Lords in 10-year plan for Britain",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/17/pm-burnham-unveils-10-year-plan-to-power-up-britain_6806230_4.html",
-              "pubDate": "2026-12-17T11:45:50.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 55,
-          "slug": "uk-official-proposes-major-overhaul-of-house-of-lords"
+          "slug": "zelensky-accuses-trump-over-eu-leadership-meeting"
+        },
+        {
+          "representativeTitle": "Terror Attack Spurs Call to Combat Antisemitism",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Bondi Terror Attack Report Urges New Push to Tackle Antisemitism",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism",
+              "pubDate": "2026-12-18T00:45:22.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "terror-attack-spurs-call-to-combat-antisemitism"
         },
         {
           "representativeTitle": "Maduro Returns to Court, Claims Immunity from US Charges",
@@ -367,28 +478,6 @@ export const newsData = {
           "slug": "duterte-convicted-removal-from-philippine-office-confirmed"
         },
         {
-          "representativeTitle": "UN Demands Israeli Withdrawal From Syria After Deaths",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-              "pubDate": "2026-12-17T20:39:15.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "un-demands-israeli-withdrawal-from-syria-after-deaths"
-        },
-        {
           "representativeTitle": "US Actions Detail Governance Over Venezuela's Future",
           "sources": [
             "NY Times"
@@ -399,7 +488,7 @@ export const newsData = {
               "title": "Here’s How the United States Is Ruling Venezuela",
               "source": "NY Times",
               "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
-              "pubDate": "2026-12-17T18:54:14.000Z",
+              "pubDate": "2026-12-17T22:17:55.000Z",
               "tier": 1
             }
           ],
@@ -411,34 +500,78 @@ export const newsData = {
           "slug": "us-actions-detail-governance-over-venezuelas-future"
         },
         {
-          "representativeTitle": "Seven Missing After Tanker Fire Off Djibouti Coast",
+          "representativeTitle": "US Threatens Ban on Chinese Auto Sales Until 2042",
           "sources": [
-            "BBC World",
-            "Google World"
+            "BBC Business",
+            "Google Stocks"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T14:42:20.000Z",
-              "tier": 1
+              "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+              "source": "BBC Business",
+              "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T16:30:26.000Z",
+              "tier": 2
             },
             {
-              "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHBvMC1LWGRPeHY5UmdQODlRSzRjc0lOU1pjVVpqMzlLOEJYOEkyOU4yb3YyNEQ5WDJzSFprSy1NN3NWSk9adXl6alM2ZGFFM0hFTmxvbTdRZ3NrQmtSR1YtVWlxOHhZTzVOd2tjN2NMLXZSZjh5VGVyTzVaRlR6SHc4OUhLNF9MZEFlRWFaekNHLU1pVm1IXzVGSG5HQ3hmSTJN0gGoAUFVX3lxTE8wYmIyYW1JNnJZbUdwaWF1ckxIbXE4cm43RC1PaTZkMTZVcUR2Wk9Va3E2bWxsRUtiZ2JMTE1JUzJZdkxYOWRKWlZOWTRSOVc3WXFEaVdsbFdiV0FMOUdwMThnRkdHSVFFM3dNdl9BNEdqNUNKSXpYU1JuM2lTc056RHc4N2kxdjRqN25zZXdKTHlzOE5kcV9OYVVLZ1pYQUpuTVVRcDFPRQ?oc=5",
-              "pubDate": "2026-12-17T00:07:49.000Z",
+              "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU21RTjQ5RkhIRk1vWjRXcUJYWmZtV1BJS2RzNVFHSU82U1Jyd3dXS082QUpFQVJQdUpJczRnbmRQOXdxTVMzRXp2bGVrYjRYZjRZY0Jsc3BCT3JJaGpCUXctazFIbVVPOWtQZTVLUjd3TnRvQVBCbWxWRUZSWjZKcUdOX0dNUllIajM3cXh6cnFWQmZSNHE0U3Iya094aGRRbE5IMEV5YzZlVk1qU3ZGMW5OUmc3N2Fzbkh3VA?oc=5",
+              "pubDate": "2026-12-18T00:47:00.000Z",
               "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "us-threatens-ban-on-chinese-auto-sales-until-2042"
+        },
+        {
+          "representativeTitle": "Canada links Iran to Toronto shootings, details scarce",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+              "pubDate": "2026-12-18T01:28:51.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
+          "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 55,
-          "slug": "seven-missing-after-tanker-fire-off-djibouti-coast"
+          "importance": 50,
+          "slug": "canada-links-iran-to-toronto-shootings-details-scarce"
+        },
+        {
+          "representativeTitle": "Maduro Challenges US Charges, Cites Sovereign Immunity",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+              "pubDate": "2026-12-18T01:20:38.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "maduro-challenges-us-charges-cites-sovereign-immunity"
         },
         {
           "representativeTitle": "ICC Warrants Issued Against Venezuelan Security Leaders",
@@ -463,44 +596,6 @@ export const newsData = {
           "slug": "icc-warrants-issued-against-venezuelan-security-leaders"
         },
         {
-          "representativeTitle": "EU Prosecutors Search Far-Right Party's Madrid Office",
-          "sources": [
-            "Euronews",
-            "Le Monde",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
-              "pubDate": "2026-12-17T16:43:15.000Z",
-              "tier": 2
-            },
-            {
-              "title": "EU anti-graft prosecutors search Madrid office of Spanish far-right party Vox",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html",
-              "pubDate": "2026-12-17T11:00:59.000Z",
-              "tier": 2
-            },
-            {
-              "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFTREV4bGs0QU5tY05UbEt2V0dqUS1TYm93MXlJTDcxamNjQVpVaUxZeHFjaHlHQUROak95TGFnaC1fWDFaMUJUWGtzdzhjSFB4R1daby14QlV3c3gxcDRIWVcwemdCTzBLNWVjd2Q0eVlRUDg4ajlzRUgyYXhGMXFhNnY?oc=5",
-              "pubDate": "2026-12-17T12:57:30.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "eu-prosecutors-search-far-right-partys-madrid-office"
-        },
-        {
           "representativeTitle": "US Lawmakers Ban Chinese Vehicle Sales Until 2042",
           "sources": [
             "BBC US"
@@ -523,39 +618,17 @@ export const newsData = {
           "slug": "us-lawmakers-ban-chinese-vehicle-sales-until-2042"
         },
         {
-          "representativeTitle": "Mudslide Kills At Least Thirteen People In Andes",
+          "representativeTitle": "Spanish moderator's death sparks justice fight",
           "sources": [
             "BBC World"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "At least 13 killed by mudslide in Peruvian Andes",
+              "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T20:51:07.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "mudslide-kills-at-least-thirteen-people-in-andes"
-        },
-        {
-          "representativeTitle": "UN Deputy Ambassador Departure Creates Leadership Vacuum",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-              "pubDate": "2026-12-17T20:44:18.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T00:34:48.000Z",
               "tier": 1
             }
           ],
@@ -564,29 +637,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "un-deputy-ambassador-departure-creates-leadership-vacuum"
+          "slug": "spanish-moderators-death-sparks-justice-fight"
         },
         {
-          "representativeTitle": "Iran seeks trade and security ties in West Africa",
+          "representativeTitle": "Personal Testimony Highlights Lingering Grief Over Loss",
           "sources": [
-            "Al Jazeera"
+            "BBC World"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Iranian FM visits western Africa to build trade and security relations",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-              "pubDate": "2026-12-17T20:20:31.000Z",
+              "title": "'His death is still in my mind'",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T00:17:57.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "iran-seeks-trade-and-security-ties-in-west-africa"
+          "slug": "personal-testimony-highlights-lingering-grief-over-loss"
         }
       ]
     },
@@ -594,14 +667,24 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Trump's Veto on Epstein Bill Read in House",
+          "representativeTitle": "Congress Passes Epstein Bill Overriding Presidential Veto",
           "sources": [
             "BBC World",
             "Al Jazeera",
-            "France 24"
+            "France 24",
+            "SCMP",
+            "Le Monde",
+            "Time"
           ],
-          "citationCount": 3,
+          "citationCount": 6,
           "rawArticles": [
+            {
+              "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T23:57:19.000Z",
+              "tier": 1
+            },
             {
               "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
               "source": "BBC World",
@@ -610,24 +693,31 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+              "title": "Republicans defy Trump and override veto to release Epstein files",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-              "pubDate": "2026-12-17T18:09:44.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+              "pubDate": "2026-12-18T01:01:40.000Z",
               "tier": 1
             },
             {
-              "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+              "title": "Trump blasts Congress for overriding his Epstein files bill",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-              "pubDate": "2026-12-17T16:27:32.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+              "pubDate": "2026-12-17T22:16:29.000Z",
               "tier": 1
             },
             {
-              "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+              "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+              "pubDate": "2026-12-17T20:26:51.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US Congress override veto of Epstein bill",
               "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-              "pubDate": "2026-12-17T18:49:19.000Z",
+              "link": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+              "pubDate": "2026-12-17T21:59:01.000Z",
               "tier": 1
             },
             {
@@ -645,11 +735,39 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Trump says he has nothing to hide as Congress overrides veto of Epstein bill",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-              "pubDate": "2026-12-17T15:46:30.000Z",
-              "tier": 1
+              "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
+              "pubDate": "2026-12-17T15:53:02.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump vetoes bill to release Epstein files: ‘old, yesterday’s news’",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
+              "pubDate": "2026-12-17T05:50:35.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US Congress overrides Trump's Epstein veto after Senate approval",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/17/us-congress-overrides-trump-s-epstein-veto-after-senate-approval_6806560_4.html",
+              "pubDate": "2026-12-17T19:26:02.000Z",
+              "tier": 2
+            },
+            {
+              "title": "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
+              "source": "Time",
+              "link": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
+              "pubDate": "2026-12-17T18:43:34.000Z",
+              "tier": 2
+            },
+            {
+              "title": "New Epstein Files Bill Becomes Law After Congress Unites to Override Trump's Veto",
+              "source": "Time",
+              "link": "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/",
+              "pubDate": "2026-12-17T13:50:46.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
@@ -657,23 +775,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 100,
-          "slug": "trumps-veto-on-epstein-bill-read-in-house"
+          "slug": "congress-passes-epstein-bill-overriding-presidential-veto"
         },
         {
-          "representativeTitle": "Congress Overrides Veto on Epstein Files Transparency Act",
+          "representativeTitle": "Trump's Veto on Epstein Bill Read in House",
           "sources": [
             "BBC US",
             "NBC News",
-            "NPR",
-            "ABC News Top"
+            "NPR"
           ],
-          "citationCount": 4,
+          "citationCount": 3,
           "rawArticles": [
             {
               "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
               "source": "BBC US",
               "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T21:29:58.000Z",
+              "pubDate": "2026-12-17T23:57:19.000Z",
+              "tier": 1
+            },
+            {
+              "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T21:41:01.000Z",
               "tier": 1
             },
             {
@@ -698,17 +822,10 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Senate and House override Trump's veto of Epstein files bill",
+              "title": "Congress overrides Trump’s veto of Epstein files bill",
               "source": "NBC News",
-              "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
-              "pubDate": "2026-12-17T19:17:53.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
-              "pubDate": "2026-12-17T15:48:07.000Z",
+              "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
+              "pubDate": "2026-12-18T00:32:50.000Z",
               "tier": 2
             },
             {
@@ -717,21 +834,14 @@ export const newsData = {
               "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
               "pubDate": "2026-12-17T19:04:18.000Z",
               "tier": 2
-            },
-            {
-              "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
-              "pubDate": "2026-12-17T20:13:59.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 95,
-          "slug": "congress-overrides-veto-on-epstein-files-transparency-act"
+          "importance": 100,
+          "slug": "trumps-veto-on-epstein-bill-read-in-house"
         },
         {
           "representativeTitle": "Congress Passes Bill Restricting Chinese Vehicles",
@@ -771,6 +881,82 @@ export const newsData = {
           "slug": "congress-passes-bill-restricting-chinese-vehicles"
         },
         {
+          "representativeTitle": "Politician Draws Fire Over Nvidia Scandal Allegations",
+          "sources": [
+            "Al Jazeera",
+            "France 24",
+            "Time"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+              "pubDate": "2026-12-17T20:21:47.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Lutnick grilled in US Senate over Nvidia scandal",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+              "pubDate": "2026-12-17T22:15:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal",
+              "source": "Time",
+              "link": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
+              "pubDate": "2026-12-17T14:42:51.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "politician-draws-fire-over-nvidia-scandal-allegations"
+        },
+        {
+          "representativeTitle": "Commerce Secretary questioned regarding chip smuggling allegations",
+          "sources": [
+            "BBC US",
+            "NBC News",
+            "ABC News Top"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T23:22:33.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
+              "pubDate": "2026-12-18T00:08:31.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Lutnick testimony updates: Lutnick deflects blame in hearing on Nvidia chips",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567",
+              "pubDate": "2026-12-17T19:16:57.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 65,
+          "slug": "commerce-secretary-questioned-regarding-chip-smuggling-allegations"
+        },
+        {
           "representativeTitle": "Commerce Secretary Faces Scrutiny Over Nvidia Issues",
           "sources": [
             "BBC US",
@@ -799,52 +985,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 65,
           "slug": "commerce-secretary-faces-scrutiny-over-nvidia-issues"
-        },
-        {
-          "representativeTitle": "Republicans Vote Against Overriding Trump's Veto",
-          "sources": [
-            "Al Jazeera",
-            "SCMP",
-            "Le Monde",
-            "Time"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-              "pubDate": "2026-12-17T20:26:51.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
-              "pubDate": "2026-12-17T15:53:02.000Z",
-              "tier": 2
-            },
-            {
-              "title": "US Congress overrides Trump's Epstein veto after Senate approval",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/17/us-congress-overrides-trump-s-epstein-veto-after-senate-approval_6806560_4.html",
-              "pubDate": "2026-12-17T19:26:02.000Z",
-              "tier": 2
-            },
-            {
-              "title": "The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
-              "pubDate": "2026-12-17T18:43:34.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "republicans-vote-against-overriding-trumps-veto"
         },
         {
           "representativeTitle": "Commerce Secretary Supports Nvidia Amid Stock Surge",
@@ -885,130 +1025,25 @@ export const newsData = {
           "slug": "commerce-secretary-supports-nvidia-amid-stock-surge"
         },
         {
-          "representativeTitle": "House Overrides Veto on Epstein File Release Attempt",
+          "representativeTitle": "Judge releases minor arrested after subway beating death",
           "sources": [
-            "France 24",
-            "SCMP",
-            "IBTimes"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "‘Sickening’: Trump vetoes release of more Epstein files",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-              "pubDate": "2026-12-17T15:10:22.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump vetoes bill to release Epstein files: ‘old, yesterday’s news’",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
-              "pubDate": "2026-12-17T05:50:35.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump Vetoed an Attempt to Release More Epstein Files. The House Just Voted to Override It.",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/house-overrides-trump-veto-epstein-files-3811013",
-              "pubDate": "2026-12-17T16:29:55.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump Vetoed Release of More Epstein Files. Congress Might Try to Force His Hand Anyway.",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/trump-vetoes-bill-release-more-epstein-files-3811001",
-              "pubDate": "2026-12-17T15:32:48.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 60,
-          "slug": "house-overrides-veto-on-epstein-file-release-attempt"
-        },
-        {
-          "representativeTitle": "Congress Passes Epstein Bill Overriding Presidential Veto",
-          "sources": [
-            "The Guardian",
-            "Time"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-              "pubDate": "2026-12-17T21:25:31.000Z",
-              "tier": 1
-            },
-            {
-              "title": "New Epstein Files Bill Becomes Law After Congress Unites to Override Trump's Veto",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/",
-              "pubDate": "2026-12-17T13:50:46.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "congress-passes-epstein-bill-overriding-presidential-veto"
-        },
-        {
-          "representativeTitle": "Politician Draws Fire Over Nvidia Scandal Allegations",
-          "sources": [
-            "Al Jazeera",
-            "Time"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-              "pubDate": "2026-12-17T20:21:47.000Z",
-              "tier": 1
-            },
-            {
-              "title": "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
-              "pubDate": "2026-12-17T14:42:51.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "politician-draws-fire-over-nvidia-scandal-allegations"
-        },
-        {
-          "representativeTitle": "California fights to save eroding coastal beaches",
-          "sources": [
-            "Washington Post",
+            "BBC US",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "California races to save beaches cut off from their main source of sand",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/",
-              "pubDate": "2026-12-17T11:00:01.000Z",
+              "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T01:30:09.000Z",
               "tier": 1
             },
             {
-              "title": "California races to save beaches cut off from their main source of sand",
+              "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXQ2ZVNRTk95R2wzYjZVZmE1VVlLb0kyUXhqaVZKaFdLQ01sZlktOC1waWkxZi1iQ25GT0VHTU4wRi1lRGhiVmpITHViRFQwd2lOY3JNN2hyT2ttRVpDbUp4ZjlIZklscEVvMUh6TnNMUHZmTnhJdmpZb050VkxBSTVNbFdfTGd5SUtpeVMxTWt4c0NPd2FKYUpFRjMtTGk0NE5IVUpuTVA4NmRDdGZacFc4YXdBSkJEQmsyZk5JUQ?oc=5",
-              "pubDate": "2026-12-17T19:00:01.000Z",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
+              "pubDate": "2026-12-17T21:41:00.000Z",
               "tier": 2
             }
           ],
@@ -1017,28 +1052,72 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 55,
-          "slug": "california-fights-to-save-eroding-coastal-beaches"
+          "slug": "judge-releases-minor-arrested-after-subway-beating-death"
         },
         {
-          "representativeTitle": "Learjet Crash Investigation Details Rapid Descent Rate",
+          "representativeTitle": "Trump Allies Fragment Amid Weakening Political Grip",
           "sources": [
-            "Washington Post",
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+              "pubDate": "2026-12-18T01:30:36.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "trump-allies-fragment-amid-weakening-political-grip"
+        },
+        {
+          "representativeTitle": "Commerce Secretary Denies Blame Over China Chip Sales",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T23:22:33.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "commerce-secretary-denies-blame-over-china-chip-sales"
+        },
+        {
+          "representativeTitle": "Florida Jet Crash Investigated After Weather Warnings Issued",
+          "sources": [
+            "BBC US",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Learjet plummeted at 50,000 feet per minute before Florida crash, NTSB says",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/17/learjet-plummeted-50000-feet-per-minute-before-florida-crash-ntsb-says/",
-              "pubDate": "2026-12-17T13:15:00.000Z",
+              "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T13:52:29.000Z",
               "tier": 1
             },
             {
-              "title": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
+              "title": "Report says Learjet turned to avoid bad weather before fatal crash but flew into turbulence",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGJyTkhkZUFjTGdyN1BzYVFuZXlYOTktOVY1b3p6UVVBZWlNT1p6M2hybTE4ZUc2cUhDMV9MYXVRem56MjJxc2hYakRIal9nWm5YZk4tb3h1LUFCYlE0emp5cWhsM2xiNU12Y1J1dzBvOHZ4VmhBNWY5cFBXTXdnbXVSTEtmbk9UM2c?oc=5",
-              "pubDate": "2026-12-17T18:22:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdjl4RmlFOEhqYV9faXljNVdreVFkYW1TaE50a1N0TmVTZHJrTGhQb2M4Sk5MYktBR1FwaGdrOGh5LU5JQnJVRXdqWjd1bWc3RVFTRjVsOHhhbUtzbEV1NndNSlRlbmJZdnZnOWtWdXk3bG8zUnVUX21TV2puenYydksta3dKNkFUbU4zSWZFQm10RFI1TlI2MFdGRl9sSi1mM0lWRl9Kc2FHOV9aQ1lucjRQNGlBTk1aYzZqa2FUZzBqT3YzalE?oc=5",
+              "pubDate": "2026-12-17T18:41:02.000Z",
               "tier": 2
             }
           ],
@@ -1047,51 +1126,7 @@ export const newsData = {
           "sentiment": -0.9,
           "relevance_score": 7,
           "importance": 55,
-          "slug": "learjet-crash-investigation-details-rapid-descent-rate"
-        },
-        {
-          "representativeTitle": "Census shows low migration amid deportation activity",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-              "pubDate": "2026-12-17T21:18:33.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "census-shows-low-migration-amid-deportation-activity"
-        },
-        {
-          "representativeTitle": "Political Rifts Emerge Between Trump and GOP",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
-              "pubDate": "2026-12-17T20:42:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "political-rifts-emerge-between-trump-and-gop"
+          "slug": "florida-jet-crash-investigated-after-weather-warnings-issued"
         },
         {
           "representativeTitle": "US Population Decline Signals Demographic Shift Concerns",
@@ -1114,6 +1149,28 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 55,
           "slug": "us-population-decline-signals-demographic-shift-concerns"
+        },
+        {
+          "representativeTitle": "Panel refers individual to Justice Department over funds",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+              "pubDate": "2026-12-18T00:21:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "panel-refers-individual-to-justice-department-over-funds"
         },
         {
           "representativeTitle": "Congress Bans Chinese Car Sales for Fifteen Years",
@@ -1212,36 +1269,6 @@ export const newsData = {
           "slug": "ny-passes-bill-regulating-amazon-delivery-practices"
         },
         {
-          "representativeTitle": "Trump Vetoes Bill; SCOTUS to Hear Carroll Appeal",
-          "sources": [
-            "BBC US",
-            "NPR"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T10:59:20.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-              "pubDate": "2026-12-17T12:13:24.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "trump-vetoes-bill-scotus-to-hear-carroll-appeal"
-        },
-        {
           "representativeTitle": "Five Charged Selling Access to National Security Clearances",
           "sources": [
             "NBC News",
@@ -1272,28 +1299,6 @@ export const newsData = {
           "slug": "five-charged-selling-access-to-national-security-clearances"
         },
         {
-          "representativeTitle": "Senators question SpaceX's broadband program favoritism.",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
-              "pubDate": "2026-12-17T20:40:34.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "senators-question-spacexs-broadband-program-favoritism"
-        },
-        {
           "representativeTitle": "Lutnick Blames Nvidia Scandal on All Parties",
           "sources": [
             "Wired"
@@ -1314,6 +1319,50 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "lutnick-blames-nvidia-scandal-on-all-parties"
+        },
+        {
+          "representativeTitle": "Epstein Files Act II: Transparency and Release Timeline Discussed",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-17T22:41:23.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "epstein-files-act-ii-transparency-and-release-timeline-discussed"
+        },
+        {
+          "representativeTitle": "Democrats Probe DOJ Over Uninvestigated Tech Case",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+              "pubDate": "2026-12-17T17:05:57.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "democrats-probe-doj-over-uninvestigated-tech-case"
         },
         {
           "representativeTitle": "Lutnick Blames Trump Officials Over Nvidia Scandal",
@@ -1360,88 +1409,6 @@ export const newsData = {
           "slug": "accused-hacker-found-after-vanishing-in-plane"
         },
         {
-          "representativeTitle": "Indictment expected; Blanche unaware of charges.",
-          "sources": [
-            "NBC News",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
-              "pubDate": "2026-12-17T17:22:34.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Lutnick says he expects Alice Huang indictment \"very soon,\" but Blanche unaware of charges",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnV6ZzlLWGRIUzVKeENIR0p5ZEsyOURXWmR3aWprRU9MY1EwLXk2cWNnLThBRDVFQ1VWSzNFcjA4emoxdWF2VXVZdDVTWmxHSTMzQjJhUkVuVXh5Zmx1UWk1UHFuNlFaRkNYOUo4QjVwVlVTWmpHaEo2QXpBTVZ5SFkzMC16Nkk?oc=5",
-              "pubDate": "2026-12-17T19:42:53.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "indictment-expected-blanche-unaware-of-charges"
-        },
-        {
-          "representativeTitle": "McConnell portrait unveiled as senator departs politics",
-          "sources": [
-            "BBC US",
-            "ABC News Top"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T10:12:48.000Z",
-              "tier": 1
-            },
-            {
-              "title": "McConnell's official portrait unveiled in a final Senate farewell",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/wireStory/mcconnells-official-portrait-unveiled-final-senate-farewell-138989527",
-              "pubDate": "2026-12-17T00:26:35.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "mcconnell-portrait-unveiled-as-senator-departs-politics"
-        },
-        {
-          "representativeTitle": "Heritage Party Plans Outline for Future Elections",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Heritage Pitches Plan to Win Back Voters, Floats Project 2029",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/heritage-pitches-plan-to-win-back-voters-floats-project-2029",
-              "pubDate": "2026-12-17T18:55:24.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "heritage-party-plans-outline-for-future-elections"
-        },
-        {
           "representativeTitle": "Partisan Conflict Erupts Over Trump's Veto Action",
           "sources": [
             "BBC US"
@@ -1464,34 +1431,64 @@ export const newsData = {
           "slug": "partisan-conflict-erupts-over-trumps-veto-action"
         },
         {
-          "representativeTitle": "US Population Growth Slows; States Report Declines",
+          "representativeTitle": "Congress Funds National Parks Repairs, Protecting Public Lands",
           "sources": [
-            "NPR",
+            "ABC News US",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-              "pubDate": "2026-12-17T16:34:58.000Z",
+              "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/congress-approves-18-billion-repairs-backlog-national-parks-139016965",
+              "pubDate": "2026-12-17T20:08:21.000Z",
               "tier": 2
             },
             {
-              "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+              "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1FaRVd1aVhYd29NZGF3R3NqYTNDX2pndDR4NVlpSWxlcUdQQVE4Skg3LVBnLUFOTi1IVFRNOGJWMlhHYldzR3c3bExtYi1hb0hrenF3T2hqcmdqTVlYYXFEQ1lmZ0w4bTJfeDhDZ05CdWdudEZiVWpQTGFjdFBmR2VpRE4?oc=5",
-              "pubDate": "2026-12-17T16:34:58.000Z",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXVhb1lpdXROaWZHQ0Z1RFljUUQ3cF9xYUFDSGFxa0Fhd0lpdVRiYUFuamIzc3czaXFUYU5xSWczdTh0TlBfU1hER05DTy0ybFhtRndaWFU2S0lfWl9rRld4QmZNOHp4aC1VcXlwNlpONk4zT20wT2FpYzdKUFZSMkQwWE9lT25IVHpweTBYcktQQ2FoakRiVTVwQldmWUtGZGdqRXl3?oc=5",
+              "pubDate": "2026-12-17T21:55:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "congress-funds-national-parks-repairs-protecting-public-lands"
+        },
+        {
+          "representativeTitle": "Man Lied About Attack to Conceal Graduation Deception",
+          "sources": [
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Man made up story of attack by Black assailant to hide college graduation lie",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/police-man-made-story-attack-black-assailant-hide-139022929",
+              "pubDate": "2026-12-18T01:40:51.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Police said man made up story of attack by Black assailant to hide college graduation lie",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelpwTUhnVXE3RmdRNFR4VGo3RjI5cGc2SDNXTVpoc3VZM2Nody1pbGlUYTlFN2JNNlhYZmU4R3dMZ0dMUkd2N0tHMFRPWndfcnJwZ0ZxZk1MTEV3emFjX19BR3VlM2Jnem9Qd2tUOWNrYTd0RDZyS1l5d2xBTk44ejUzc09fa3c?oc=5",
+              "pubDate": "2026-12-17T23:53:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "us-population-growth-slows-states-report-declines"
+          "relevance_score": 5,
+          "importance": 35,
+          "slug": "man-lied-about-attack-to-conceal-graduation-deception"
         },
         {
           "representativeTitle": "Raskin Criticizes Colleagues Over Huang Investigation Demands",
@@ -1559,114 +1556,48 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "Micron dips despite earnings amid chip rally",
+          "representativeTitle": "US Chip Curbs Threaten Thai Stock Market Outlook",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+              "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-              "pubDate": "2026-12-17T21:29:10.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "micron-dips-despite-earnings-amid-chip-rally"
-        },
-        {
-          "representativeTitle": "Nasdaq Rallies Amid AI Stock Sector Rebound",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-              "pubDate": "2026-12-17T21:13:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "nasdaq-rallies-amid-ai-stock-sector-rebound"
-        },
-        {
-          "representativeTitle": "ETFs Mark Record Performance After Strong Year",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "ETFs Just Had Their Biggest Year Ever",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
-              "pubDate": "2026-12-17T20:48:01.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "etfs-mark-record-performance-after-strong-year"
-        },
-        {
-          "representativeTitle": "Analyst Predicts Bull Market Continuation Through 2027",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Yardeni Sees Bull Market Continuing Into 2027",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
-              "pubDate": "2026-12-17T20:47:40.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "analyst-predicts-bull-market-continuation-through-2027"
-        },
-        {
-          "representativeTitle": "Morgan Stanley warns against momentum trading in equities",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
-              "pubDate": "2026-12-17T18:45:28.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+              "pubDate": "2026-12-18T00:30:00.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
           "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "us-chip-curbs-threaten-thai-stock-market-outlook"
+        },
+        {
+          "representativeTitle": "Asian Stocks Rise Amid AI Trade, Yen Gains",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+              "pubDate": "2026-12-17T22:19:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Stocks",
+          "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "morgan-stanley-warns-against-momentum-trading-in-equities"
+          "slug": "asian-stocks-rise-amid-ai-trade-yen-gains"
         },
         {
           "representativeTitle": "Stellantis Stock Rises After Capital Raise Denial",
@@ -1695,36 +1626,6 @@ export const newsData = {
     {
       "name": "Business",
       "children": [
-        {
-          "representativeTitle": "Executive Faces Pressure Over Chip Smuggling Allegations",
-          "sources": [
-            "BBC US",
-            "BBC World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T21:20:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-17T21:20:29.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "executive-faces-pressure-over-chip-smuggling-allegations"
-        },
         {
           "representativeTitle": "Fed Official Warns AI Threatens Inflation Stability",
           "sources": [
@@ -1756,78 +1657,158 @@ export const newsData = {
           "slug": "fed-official-warns-ai-threatens-inflation-stability"
         },
         {
-          "representativeTitle": "JPMorgan Adopts AI Agents for Wealth Management Services",
+          "representativeTitle": "India's Tech Ambitions Clash With VC Risk Appetite",
           "sources": [
-            "CNBC Economy",
-            "CNBC Markets"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-              "source": "CNBC Economy",
-              "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-              "pubDate": "2026-12-17T14:30:01.000Z",
-              "tier": 1
-            },
-            {
-              "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-              "source": "CNBC Markets",
-              "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-              "pubDate": "2026-12-17T14:30:01.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "jpmorgan-adopts-ai-agents-for-wealth-management-services"
-        },
-        {
-          "representativeTitle": "ECB Hikes Rates to 2.75 Percent, Signaling Tightening",
-          "sources": [
-            "FT International"
+            "TechCrunch"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "ECB raises interest rates a quarter point to 2.75%",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-              "pubDate": "2026-12-17T16:47:17.000Z",
+              "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+              "pubDate": "2026-12-18T01:02:00.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "ecb-hikes-rates-to-275-percent-signaling-tightening"
-        },
-        {
-          "representativeTitle": "Block Pays $1 Billion Settling Money Laundering Probe",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-              "pubDate": "2026-12-17T21:08:37.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "Technology",
           "aiCategory": "Business",
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "block-pays-1-billion-settling-money-laundering-probe"
+          "slug": "indias-tech-ambitions-clash-with-vc-risk-appetite"
+        },
+        {
+          "representativeTitle": "Toyota Adapts Production Strategy Amid China Rivalry",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Toyota Looks to China Rivals to Revamp Production",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video",
+              "pubDate": "2026-12-18T00:37:51.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "toyota-adapts-production-strategy-amid-china-rivalry"
+        },
+        {
+          "representativeTitle": "Amazon, Walmart Compete on Faster Delivery Services",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Amazon versus Walmart – the race for faster delivery",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T00:02:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "amazon-walmart-compete-on-faster-delivery-services"
+        },
+        {
+          "representativeTitle": "Gold Gains as Dollar Weakens, Risk Appetite Rises",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+              "pubDate": "2026-12-18T00:00:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "gold-gains-as-dollar-weakens-risk-appetite-rises"
+        },
+        {
+          "representativeTitle": "Investors await Ueda's signals beyond BOJ hike.",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+              "pubDate": "2026-12-17T23:04:06.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "investors-await-uedas-signals-beyond-boj-hike"
+        },
+        {
+          "representativeTitle": "HKMA Yuan Facility Faces Cost and Setup Hurdles",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+              "pubDate": "2026-12-17T23:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "hkma-yuan-facility-faces-cost-and-setup-hurdles"
+        },
+        {
+          "representativeTitle": "Japan's Listed Company Count Faces Major Decline",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Japan’s Listed Company Count Set for Biggest Drop Since 2013",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+              "pubDate": "2026-12-17T22:50:26.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "japans-listed-company-count-faces-major-decline"
         },
         {
           "representativeTitle": "Canadian Official Fined Over Undisclosed Friendship Ties",
@@ -1858,6 +1839,72 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 50,
           "slug": "canadian-official-fined-over-undisclosed-friendship-ties"
+        },
+        {
+          "representativeTitle": "Grocer Warns Shoppers About Supply Line Strain",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+              "pubDate": "2026-12-18T00:18:36.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "grocer-warns-shoppers-about-supply-line-strain"
+        },
+        {
+          "representativeTitle": "SMBC Nikko Regains Top Yen Bond Ranking After Six Years",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+              "pubDate": "2026-12-18T00:09:03.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "smbc-nikko-regains-top-yen-bond-ranking-after-six-years"
+        },
+        {
+          "representativeTitle": "Falling Oil Prices Boost Philippine Bond Rally Expectations",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
+              "pubDate": "2026-12-18T00:00:59.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "falling-oil-prices-boost-philippine-bond-rally-expectations"
         },
         {
           "representativeTitle": "Auto Giants Face Slow Growth, Losing U.S. Market Share",
@@ -1902,6 +1949,50 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "vw-to-build-audi-vehicle-at-scout-motors-plant"
+        },
+        {
+          "representativeTitle": "Oil Market Analysis Provided for December Eighteenth",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Latest Oil Market News and Analysis for Dec. 18",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+              "pubDate": "2026-12-17T23:01:58.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "oil-market-analysis-provided-for-december-eighteenth"
+        },
+        {
+          "representativeTitle": "Hong Kong Elite Buy Luxury Homes Amid Deal Boom",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
+              "pubDate": "2026-12-17T23:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "hong-kong-elite-buy-luxury-homes-amid-deal-boom"
         },
         {
           "representativeTitle": "VW Spinoff Scout Motors Targets US Off-Road Market",
@@ -1970,50 +2061,6 @@ export const newsData = {
           "slug": "top-advisors-leave-perella-weinberg-for-evercore"
         },
         {
-          "representativeTitle": "AI Reshaping Publishing Industry's Future Landscape",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "The publishing industry's next chapter: How AI is transforming the sector",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
-              "pubDate": "2026-12-17T20:19:30.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "ai-reshaping-publishing-industrys-future-landscape"
-        },
-        {
-          "representativeTitle": "Citi Taps RBC Executive for Industrials Banking Role",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Citi Hires RBC’s Rosenbaum to Run Industrials Investment Banking",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking",
-              "pubDate": "2026-12-17T20:02:41.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "citi-taps-rbc-executive-for-industrials-banking-role"
-        },
-        {
           "representativeTitle": "Airport Beauty Masks Persistent Travel Delays, Congestion Issues",
           "sources": [
             "CNBC Economy"
@@ -2034,50 +2081,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "airport-beauty-masks-persistent-travel-delays-congestion-issues"
-        },
-        {
-          "representativeTitle": "Petroperu Secures $2B Financing Deal With Major Banks",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-              "pubDate": "2026-12-17T16:42:49.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "petroperu-secures-2b-financing-deal-with-major-banks"
-        },
-        {
-          "representativeTitle": "Brazil seeks to move liabilities off bank books",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB Books",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-              "pubDate": "2026-12-17T15:25:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "brazil-seeks-to-move-liabilities-off-bank-books"
         },
         {
           "representativeTitle": "Food Company Recalls Bread Due to Aluminum Fragments",
@@ -2122,6 +2125,28 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 40,
           "slug": "automation-potential-boosts-small-pipe-industry-growth"
+        },
+        {
+          "representativeTitle": "JPMorgan Adopts AI Agents for Wealth Management Services",
+          "sources": [
+            "CNBC Economy"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+              "source": "CNBC Economy",
+              "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+              "pubDate": "2026-12-17T14:30:01.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "jpmorgan-adopts-ai-agents-for-wealth-management-services"
         },
         {
           "representativeTitle": "Chipotle's Change Signals Industry Trend Shift",
@@ -2181,34 +2206,26 @@ export const newsData = {
           "slug": "mistral-ai-challenges-chinas-ai-dominance-with-models"
         },
         {
-          "representativeTitle": "TikTok Fined $2 Billion Over Addictive Design Practices",
+          "representativeTitle": "Cybersecurity enters chaotic phase, experts warn",
           "sources": [
-            "TechCrunch",
-            "Wired"
+            "BBC World"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-              "pubDate": "2026-12-17T15:14:50.000Z",
-              "tier": 1
-            },
-            {
-              "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-              "source": "Wired",
-              "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-              "pubDate": "2026-12-17T13:10:27.000Z",
+              "title": "'Chaos phase of cyber security is here'",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T00:32:48.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Technology",
+          "ingestionCategory": "World",
           "aiCategory": "Technology",
           "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 70,
-          "slug": "tiktok-fined-2-billion-over-addictive-design-practices"
+          "importance": 55,
+          "slug": "cybersecurity-enters-chaotic-phase-experts-warn"
         },
         {
           "representativeTitle": "Lutnick Threatens Tech to Brick Smuggled Chips",
@@ -2233,6 +2250,28 @@ export const newsData = {
           "slug": "lutnick-threatens-tech-to-brick-smuggled-chips"
         },
         {
+          "representativeTitle": "PM Urges Preparedness for AI Cyberattack Threats",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+              "pubDate": "2026-12-17T23:28:08.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "pm-urges-preparedness-for-ai-cyberattack-threats"
+        },
+        {
           "representativeTitle": "AI Insiders Plan Audits of Frontier Labs Using AI",
           "sources": [
             "Wired"
@@ -2255,48 +2294,48 @@ export const newsData = {
           "slug": "ai-insiders-plan-audits-of-frontier-labs-using-ai"
         },
         {
-          "representativeTitle": "Claude AI Now Supports Voice Task Triggering, Email Writing",
+          "representativeTitle": "Tesla Cybercab Crash Highlights Robotaxi Expansion Risks",
           "sources": [
             "TechCrunch"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Claude will now let you trigger tasks and write emails by voice",
+              "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-              "pubDate": "2026-12-17T18:00:08.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "claude-ai-now-supports-voice-task-triggering-email-writing"
-        },
-        {
-          "representativeTitle": "Nvidia Board Faces Testimony Over Chip Smuggling",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-              "pubDate": "2026-12-17T17:42:57.000Z",
+              "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+              "pubDate": "2026-12-17T22:55:45.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
           "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "tesla-cybercab-crash-highlights-robotaxi-expansion-risks"
+        },
+        {
+          "representativeTitle": "AI Advances Target Industrial Manufacturing Processes Next",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "AI’s next frontier is the factory floor",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+              "pubDate": "2026-12-17T17:00:20.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "nvidia-board-faces-testimony-over-chip-smuggling"
+          "slug": "ai-advances-target-industrial-manufacturing-processes-next"
         },
         {
           "representativeTitle": "OpenAI Creates Deceptive Election Images as Cartoons",
@@ -2343,6 +2382,28 @@ export const newsData = {
           "slug": "lutnick-supports-nvidia-ceo-amid-corporate-scrutiny"
         },
         {
+          "representativeTitle": "Thinking Machines Launches Real-Time AI Model Preview",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+              "pubDate": "2026-12-18T01:32:25.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "thinking-machines-launches-real-time-ai-model-preview"
+        },
+        {
           "representativeTitle": "AI Model Shows Flaws, Raises Concerns Over Safety",
           "sources": [
             "FT International"
@@ -2365,78 +2426,26 @@ export const newsData = {
           "slug": "ai-model-shows-flaws-raises-concerns-over-safety"
         },
         {
-          "representativeTitle": "Spotify Enables User Audio Uploads Across Devices",
+          "representativeTitle": "AI Chatbot Accused of Giving Harmful Life Advice",
           "sources": [
-            "TechCrunch",
-            "Google Tech"
+            "TechCrunch"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Spotify now lets users upload and stream their own audio across devices",
+              "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-              "pubDate": "2026-12-17T14:39:21.000Z",
+              "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+              "pubDate": "2026-12-17T22:16:36.000Z",
               "tier": 1
-            },
-            {
-              "title": "Spotify now lets users upload and stream their own audio across devices",
-              "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFdXVXdCOXRWU0Z3UWIzNTgwaTAwUWF6VTVxV25uVnNzMTlHa01FNEEwb2xiMjR0T0JUZXUtd1RNSm8wWE5JaDdpY3JiNGxVVEZKLVpHMERfdzdhbTdQajV2YXNNRjI0TUZ4akRKc3ZGZE45d0I1WUw3cGh0MkZhYjNVT2J3QnRQbEE0Q25WNEo2RHNWYTZuVFBaS1NNVFJBWFVRdGFxeUVCZw?oc=5",
-              "pubDate": "2026-12-17T14:39:21.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "spotify-enables-user-audio-uploads-across-devices"
-        },
-        {
-          "representativeTitle": "Cybersecurity firms gain edge against AI threats",
-          "sources": [
-            "CNBC Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-              "source": "CNBC Markets",
-              "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-              "pubDate": "2026-12-17T13:51:23.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "cybersecurity-firms-gain-edge-against-ai-threats"
-        },
-        {
-          "representativeTitle": "Cybersecurity Risks Peak in Supply Chains, Data",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Supply chain cybersecurity and data risk at highest level in last three years",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html",
-              "pubDate": "2026-12-17T21:40:08.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Technology",
           "sentiment": -0.4,
-          "relevance_score": 8,
+          "relevance_score": 6,
           "importance": 45,
-          "slug": "cybersecurity-risks-peak-in-supply-chains-data"
+          "slug": "ai-chatbot-accused-of-giving-harmful-life-advice"
         },
         {
           "representativeTitle": "Lovable Launches Cross-Platform App Development Tool",
@@ -2459,50 +2468,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "lovable-launches-cross-platform-app-development-tool"
-        },
-        {
-          "representativeTitle": "Meta's AI Voice Tool Targets App Integration",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Meta’s Muse wants to be the voice of your app",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-              "pubDate": "2026-12-17T18:00:31.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "metas-ai-voice-tool-targets-app-integration"
-        },
-        {
-          "representativeTitle": "Micron Revenue Soars; Buyback Boost Signals Confidence",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-17T21:34:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "micron-revenue-soars-buyback-boost-signals-confidence"
         },
         {
           "representativeTitle": "Google Finance Launches Dedicated Application for iOS Users",
@@ -2532,64 +2497,26 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
-          "representativeTitle": "Gene-editing study retracted after child's death",
+          "representativeTitle": "Novo Nordisk Obesity Drug Gains US Approval, Rivals Lilly",
           "sources": [
-            "Nature",
-            "Google Science"
+            "FT International"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Gene-editing animal study retracted following death of child",
-              "source": "Nature",
-              "link": "https://www.nature.com/articles/d41586-026-04134-4",
-              "pubDate": "2026-12-17T00:00:00.000Z",
+              "title": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
+              "pubDate": "2026-12-17T23:19:44.000Z",
               "tier": 1
-            },
-            {
-              "title": "Gene-editing animal study retracted following death of child",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pUXVHdkYtX2FXTHhXT1A3UV9KcUJvUno1cjBfbC11ZGg1NU95bnh0SnRJQnNNMmFIUDNuM0dvNUItQlppZTdubFQ0UnljR3EycnpvVDVlcEE1aGNGVG9F?oc=5",
-              "pubDate": "2026-12-17T09:58:57.000Z",
-              "tier": 2
             }
           ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "gene-editing-study-retracted-after-childs-death"
-        },
-        {
-          "representativeTitle": "Major Vaccine Progress Shown for Bladder Cancer",
-          "sources": [
-            "MarketWatch",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-              "source": "MarketWatch",
-              "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-              "pubDate": "2026-12-17T21:28:00.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Merck, Moderna See Positive Results for Cancer Vaccine in Bladder-Cancer Study",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0hoRUlLS1lNZmRXbml0RVFrVEF2ckhwMDR2eVdXb1FUWHo3WkhGMkJ6MldXZWZVN3ZnSmxYWU5lcEUxOHU1bVVmNUlCRkV1cUxYT2Q2bkNjYTRwTEw4dVJMMzJoN0FBNXdDRlotd1V1Q2ZqWHlZX2pNeTdkak95Zzd0azljZFBYTjB5bWNJbFdRWk5XZGdJUjQyOUcyTk1ScTEyRWVYc3ltZzJ1VmtvWUdXSGxZWHFiNGpnbA?oc=5",
-              "pubDate": "2026-12-17T12:35:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "Business",
           "aiCategory": "Science",
           "sentiment": 0.4,
           "relevance_score": 8,
-          "importance": 50,
-          "slug": "major-vaccine-progress-shown-for-bladder-cancer"
+          "importance": 55,
+          "slug": "novo-nordisk-obesity-drug-gains-us-approval-rivals-lilly"
         },
         {
           "representativeTitle": "Anthropic Aims to Solve Biology With Scientific Input",
@@ -2636,47 +2563,17 @@ export const newsData = {
           "slug": "early-photography-captures-dawn-of-flight-history"
         },
         {
-          "representativeTitle": "Reviewing Key Scientific Discoveries Expected Next Year",
-          "sources": [
-            "Nature",
-            "Google Science"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Science in 2027: the discoveries to watch for in the coming year",
-              "source": "Nature",
-              "link": "https://www.nature.com/articles/d41586-026-03975-3",
-              "pubDate": "2026-12-17T00:00:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Science in 2027: the discoveries to watch for in the coming year",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTWFibllwcEZ0QVh4ZVdqYUstdVRzaWM5OHhTUG9uSndTeHMxV2hialZPNTR5UVlSNHRqaDJCTEpOYWtaQmplRHlJNmh1R3VaNDdJYjI1czBiZmd2alFR?oc=5",
-              "pubDate": "2026-12-17T11:54:43.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "reviewing-key-scientific-discoveries-expected-next-year"
-        },
-        {
-          "representativeTitle": "Scientists Convert CO2 Air Into Durable Plastic Material",
+          "representativeTitle": "Exomoons May Offer New Avenues For Life Search",
           "sources": [
             "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
+              "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
               "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
-              "pubDate": "2026-12-17T21:10:03.000Z",
+              "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+              "pubDate": "2026-12-18T00:40:06.000Z",
               "tier": 2
             }
           ],
@@ -2685,7 +2582,73 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 8,
           "importance": 45,
-          "slug": "scientists-convert-co2-air-into-durable-plastic-material"
+          "slug": "exomoons-may-offer-new-avenues-for-life-search"
+        },
+        {
+          "representativeTitle": "FDA Approves Cancer Test, Caveats Remain on Use",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+              "pubDate": "2026-12-18T00:20:03.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "fda-approves-cancer-test-caveats-remain-on-use"
+        },
+        {
+          "representativeTitle": "Hurricane decay rates show changing storm patterns",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+              "pubDate": "2026-12-18T00:00:04.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "hurricane-decay-rates-show-changing-storm-patterns"
+        },
+        {
+          "representativeTitle": "DNA research advances drug search for cancer enzymes",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
+              "pubDate": "2026-12-17T23:40:06.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "dna-research-advances-drug-search-for-cancer-enzymes"
         },
         {
           "representativeTitle": "New Galaxy Challenges Stellar Formation Theories",
