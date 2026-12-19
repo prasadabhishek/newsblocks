@@ -1,6 +1,6 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-19T02:34:31.337Z",
+  "lastUpdated": "2026-12-19T06:40:08.710Z",
   "children": [
     {
       "name": "World",
@@ -10,15 +10,16 @@ export const newsData = {
           "sources": [
             "BBC World",
             "The Guardian",
-            "Le Monde"
+            "Le Monde",
+            "Google World"
           ],
-          "citationCount": 3,
+          "citationCount": 4,
           "rawArticles": [
             {
               "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T21:45:15.000Z",
+              "pubDate": "2026-12-19T05:13:33.000Z",
               "tier": 1
             },
             {
@@ -34,14 +35,59 @@ export const newsData = {
               "link": "https://www.lemonde.fr/en/international/article/2026/12/18/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike_6807254_4.html",
               "pubDate": "2026-12-18T13:26:31.000Z",
               "tier": 2
+            },
+            {
+              "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ01VZ19laFFKNFhmM0p3VmljYU5DVnBwYm9McHhybC1OWkhtWHZ5RVNxQjk2M0lhUGlXOUZadkl2X1NqZnQ3UkR0WGZzQjQydG1rREh3UmRZNkFtMWtjdlFLaWtuakpzOWRTZjNkT1B5TTZMM3V5cklIR3NiZTUyWXJ5TGNNZGNGcHFWdHFhREcwcnNYWjAyOWYtZmI?oc=5",
+              "pubDate": "2026-12-18T21:15:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 9,
-          "importance": 80,
+          "importance": 85,
           "slug": "ukraine-strikes-crimean-rail-bridge-linking-to-russia"
+        },
+        {
+          "representativeTitle": "Trump links US troops to South Korea trade deal",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "SCMP"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+              "pubDate": "2026-12-19T01:17:07.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+              "pubDate": "2026-12-19T00:52:41.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump ties future of US troops in South Korea to trade deficit",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+              "pubDate": "2026-12-19T05:18:42.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 75,
+          "slug": "trump-links-us-troops-to-south-korea-trade-deal"
         },
         {
           "representativeTitle": "German States Moves to Explore Banning Far-Right Party",
@@ -78,7 +124,7 @@ export const newsData = {
               "title": "German states approves commission to explore legal grounds for banning the far-right AfD party",
               "source": "Google World",
               "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTRVcWxHU3NyekI3MWxzU01mSEp6NHpTZWlhaVluUGo5SnJWWFhFQzlJTzZHYTE2cm01cHBvOElDLWo4Zy16MDV0bk4yd0FEQ2hqaG4xMFlpN1FGd0Vtdzd0Ni1HUkQwTWxILXFYbmhodTh1NlhhbThCalZCdHBkSVUzQUJXTmNSZVJobzZNN21qZm5VczBEelNPOFpyTzjSAZ8BQVVfeXFMUEdxaWUtakJ3QmVYSFV4T0VHUzJQSjRiaGhzb3pCVTJOTlA2cWVUMHpENy11Y1duaWNmSzlCQlNwUmZQWERBZVczSkg4VVhrdW1jRmVDUmRiOVMwSC1RdlRKUzdTTGJ4WUpSZDU2RFQ3UkszdnUtdTJTZnVhVGNIa1JhZjZGWFhmY0twUmkwNmZYN2dvZXl0TVVuaFd5VHZj?oc=5",
-              "pubDate": "2026-12-18T11:56:52.000Z",
+              "pubDate": "2026-12-18T16:57:37.000Z",
               "tier": 2
             }
           ],
@@ -90,25 +136,25 @@ export const newsData = {
           "slug": "german-states-moves-to-explore-banning-far-right-party"
         },
         {
-          "representativeTitle": "Trump links US troops to South Korea trade deal",
+          "representativeTitle": "Japan boosts defense spending amid crisis concerns",
           "sources": [
-            "The Guardian",
-            "Al Jazeera"
+            "BBC World",
+            "France 24"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-              "pubDate": "2026-12-19T01:17:07.000Z",
+              "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T03:10:23.000Z",
               "tier": 1
             },
             {
-              "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-              "pubDate": "2026-12-19T00:52:41.000Z",
+              "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+              "pubDate": "2026-12-18T15:55:31.000Z",
               "tier": 1
             }
           ],
@@ -117,7 +163,60 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 70,
-          "slug": "trump-links-us-troops-to-south-korea-trade-deal"
+          "slug": "japan-boosts-defense-spending-amid-crisis-concerns"
+        },
+        {
+          "representativeTitle": "Soldier convicted of fraud, cleared on other charges",
+          "sources": [
+            "BBC US",
+            "NBC News",
+            "Fox News",
+            "Google US"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T00:12:39.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+              "pubDate": "2026-12-18T23:42:52.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+              "pubDate": "2026-12-18T22:43:27.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+              "pubDate": "2026-12-19T02:01:31.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1FIdlB6U2dmTDZPdXdWUnNMbXJ2SjlmcUk5MDNaYXZkUk56SGFJaXF6NTFqc1JmRjlzWTZQbHFveXFnYXl6aEcwaFJXcTZNcHdFYV9EalhzU1k?oc=5",
+              "pubDate": "2026-12-19T00:12:39.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 60,
+          "slug": "soldier-convicted-of-fraud-cleared-on-other-charges"
         },
         {
           "representativeTitle": "Chile workers face jail time for blazes",
@@ -150,44 +249,6 @@ export const newsData = {
           "slug": "chile-workers-face-jail-time-for-blazes"
         },
         {
-          "representativeTitle": "NYC Memorial Honors Chef Killed in Subway Attack",
-          "sources": [
-            "BBC US",
-            "BBC World",
-            "Le Monde"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T19:55:02.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T19:55:02.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Funeral held for Chinese chef Jacky Liang, killed on NYC subway",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/18/funeral-held-for-chinese-chef-jacky-liang-killed-on-ny-subway_6807352_4.html",
-              "pubDate": "2026-12-18T14:49:59.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 65,
-          "slug": "nyc-memorial-honors-chef-killed-in-subway-attack"
-        },
-        {
           "representativeTitle": "Soldier Convicted of Fraud in Maduro Betting Case",
           "sources": [
             "CNBC Markets",
@@ -199,7 +260,7 @@ export const newsData = {
               "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
               "source": "CNBC Markets",
               "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-              "pubDate": "2026-12-18T23:35:23.000Z",
+              "pubDate": "2026-12-19T04:28:46.000Z",
               "tier": 1
             },
             {
@@ -218,54 +279,39 @@ export const newsData = {
           "slug": "soldier-convicted-of-fraud-in-maduro-betting-case"
         },
         {
-          "representativeTitle": "US Marines Deploy to Guantánamo Amid Havana Tensions",
+          "representativeTitle": "Iran Conflict Threatens Global Energy Market Stability",
           "sources": [
-            "Washington Post",
-            "Google US"
+            "NY Times"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
-              "pubDate": "2026-12-18T22:30:00.000Z",
+              "title": "Iran War Could Usher in a New Energy World Order",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+              "pubDate": "2026-12-19T05:13:49.000Z",
               "tier": 1
-            },
-            {
-              "title": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5",
-              "pubDate": "2026-12-19T01:00:00.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlZ5S255ZEhma2hNZTlaekxYandoS2trRmJtbml2bEVRM2x6Q2hqWFBQN2F4M1JwRXRCMlpvbS05VXlNSHhLdEdzY2xNTmJDbmw1bWRWUGJJUHp1MGY1TEY2b3ZWZDdUeEtUWHlTY245dlZzY1FLRnIwV0hGNGhwZVgtSFFMVjNLS3F2T2RZOHBETWRQbEpjVm5KZnNfMGxfNUtlU1dXUGxIYlpFalhxUnl3bzQtb0V0?oc=5",
-              "pubDate": "2026-12-19T00:02:13.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
+          "relevance_score": 9,
           "importance": 60,
-          "slug": "us-marines-deploy-to-guantnamo-amid-havana-tensions"
+          "slug": "iran-conflict-threatens-global-energy-market-stability"
         },
         {
-          "representativeTitle": "Iran Accuses US of Arming Dissidents, Seizes Weapons",
+          "representativeTitle": "Europe-Russia Tensions High Amid Intelligence Disagreement",
           "sources": [
-            "Al Jazeera"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-              "pubDate": "2026-12-19T00:00:00.000Z",
+              "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+              "pubDate": "2026-12-19T05:00:28.000Z",
               "tier": 1
             }
           ],
@@ -274,36 +320,140 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 60,
-          "slug": "iran-accuses-us-of-arming-dissidents-seizes-weapons"
+          "slug": "europe-russia-tensions-high-amid-intelligence-disagreement"
         },
         {
-          "representativeTitle": "Mauritius, Britain Plan Chagos Islands Recovery Roadmap",
+          "representativeTitle": "Trump links Kim meeting to South Korea troop status.",
           "sources": [
-            "Al Jazeera",
+            "Fox News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+              "pubDate": "2026-12-19T04:56:30.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+              "pubDate": "2026-12-19T00:05:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 55,
+          "slug": "trump-links-kim-meeting-to-south-korea-troop-status"
+        },
+        {
+          "representativeTitle": "Hezbollah supporters fire fireworks at government HQ",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+              "pubDate": "2026-12-19T04:06:15.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "hezbollah-supporters-fire-fireworks-at-government-hq"
+        },
+        {
+          "representativeTitle": "UN Lacks Leader, Appoints Temporary Caretaker Figure",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+              "pubDate": "2026-12-19T03:28:14.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "un-lacks-leader-appoints-temporary-caretaker-figure"
+        },
+        {
+          "representativeTitle": "Israeli Far Right Accused of Inciting Racist Violence",
+          "sources": [
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+              "pubDate": "2026-12-18T17:00:44.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzJrVTZ6WkN6Y3FjU2V5R0RCZE1SSS1WVGM0Rjk4VUlyOHJXWWVCbUpJZG9KUlBOaEN0andhM3pnR3RFSXhiVnZoODllaXVNVko5SUd6WkFaQ0U2X3pGSl9hUUdtY1RiZWg1ZFZKOUxhNEptY2hxclVZeHlNcVhwX1ItQ2xTaG9xSV9rdFJuZzhtVWY2TUpKNDh0VGxTcDROYUpERG1fWC1RY25kcElHaEJjdw?oc=5",
+              "pubDate": "2026-12-18T17:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "israeli-far-right-accused-of-inciting-racist-violence"
+        },
+        {
+          "representativeTitle": "Burnham denies rift with King over Lords plan",
+          "sources": [
+            "The Guardian",
             "SCMP",
-            "Le Monde"
+            "Google World"
           ],
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-              "pubDate": "2026-12-18T18:50:52.000Z",
+              "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+              "pubDate": "2026-12-18T17:47:02.000Z",
               "tier": 1
             },
             {
-              "title": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+              "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
               "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
-              "pubDate": "2026-12-18T17:47:49.000Z",
+              "link": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+              "pubDate": "2026-12-18T14:46:44.000Z",
               "tier": 2
             },
             {
-              "title": "Mauritius says it has a 'roadmap' with Britain to recover the Chagos Islands",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/18/mauritius-says-it-has-a-roadmap-with-britain-to-recover-the-chagos-islands_6807616_4.html",
-              "pubDate": "2026-12-18T17:51:27.000Z",
+              "title": "Burnham denies rift with King Charles III over plan to replace House of Lords",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5",
+              "pubDate": "2026-12-18T16:17:00.000Z",
               "tier": 2
             }
           ],
@@ -312,40 +462,10 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 6,
           "importance": 55,
-          "slug": "mauritius-britain-plan-chagos-islands-recovery-roadmap"
+          "slug": "burnham-denies-rift-with-king-over-lords-plan"
         },
         {
-          "representativeTitle": "Migrant Boat Sinking Claims Lives Off Italian Coast",
-          "sources": [
-            "BBC World",
-            "Google World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T16:24:32.000Z",
-              "tier": 1
-            },
-            {
-              "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5",
-              "pubDate": "2026-12-18T12:04:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "migrant-boat-sinking-claims-lives-off-italian-coast"
-        },
-        {
-          "representativeTitle": "Peruvian Andes Mudslide Claims Twenty-One Lives",
+          "representativeTitle": "Duterte Accepts Removal, Asks Followers To Remain Calm",
           "sources": [
             "Al Jazeera",
             "Google World"
@@ -353,70 +473,188 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+              "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-              "pubDate": "2026-12-19T01:08:07.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+              "pubDate": "2026-12-19T02:44:29.000Z",
               "tier": 1
             },
             {
-              "title": "Death toll from India coal mine explosion rises to 42",
+              "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3dtT3dVM0FzVWVBU0ZqM2hBWHVGRFBEbW5wRXpZRE5jSFdqY3NZYjBxYTBGc3VtdnZMOTZueWpRcU0zZE00ZkdMLU05TXNaZnE4UmlHOG1jMXJvWG4yQmlmVTl6ZGZhanFRbnpWczB1WlhkeHMwZ1pKbzNRZlNBemRIV0dJUHZ4MFJxV2c2T1JaWjFNaEwzUXl3Y9IBoAFBVV95cUxOcDRKZFA5Y3BCdmVUU2ZCR29QT3EyMUR5RGhjU0gyVWVFaF80UWRzdEpBSnkySGxiRFhndkM2WHBiSWRYS2hYZ1dHeXRRUkVZZ2lyMTlUS3pGbjIxX0JRN0NlYV9QOTdBaXVIc083YndpeEJJNnVSMTAtTFNIb1gwVWhrZlo5cDRkU3NJR0RES1NMSGhNb2I2T01kaEVfWms0?oc=5",
-              "pubDate": "2026-12-18T06:43:55.000Z",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
+              "pubDate": "2026-12-18T18:11:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 50,
-          "slug": "peruvian-andes-mudslide-claims-twenty-one-lives"
+          "slug": "duterte-accepts-removal-asks-followers-to-remain-calm"
         },
         {
-          "representativeTitle": "Canada's Law Stance Criticized Over Palestine Policy",
+          "representativeTitle": "China investigates Harbin leadership over meat scandal",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
+              "pubDate": "2026-12-19T06:20:39.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "china-investigates-harbin-leadership-over-meat-scandal"
+        },
+        {
+          "representativeTitle": "Ecuador Floods Cause Casualties, Many Remain Missing",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Several dead and many missing after floods in Ecuador",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+              "pubDate": "2026-12-19T05:58:46.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "ecuador-floods-cause-casualties-many-remain-missing"
+        },
+        {
+          "representativeTitle": "Soldier convicted of fraud related to Maduro betting",
+          "sources": [
+            "BBC World",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T00:12:39.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+              "pubDate": "2026-12-19T01:51:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "soldier-convicted-of-fraud-related-to-maduro-betting"
+        },
+        {
+          "representativeTitle": "Yemeni Women Enter Labor Force Amid Collapse",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Canada’s commitment to international law stops at Palestine",
+              "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-              "pubDate": "2026-12-18T23:55:31.000Z",
+              "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+              "pubDate": "2026-12-19T05:22:54.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "canadas-law-stance-criticized-over-palestine-policy"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "yemeni-women-enter-labor-force-amid-collapse"
         },
         {
-          "representativeTitle": "Drones Attack Ships Near Romania; Captain Missing",
+          "representativeTitle": "Peru landslide kills 21; El Niño hits Latin America",
           "sources": [
-            "Al Jazeera"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Drones hit three ships off Romania, leaving one captain missing",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-              "pubDate": "2026-12-18T23:24:58.000Z",
+              "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+              "pubDate": "2026-12-19T05:08:46.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "peru-landslide-kills-21-el-nio-hits-latin-america"
+        },
+        {
+          "representativeTitle": "Attal targets pensioners amid French presidential bid",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+              "pubDate": "2026-12-19T05:00:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "drones-attack-ships-near-romania-captain-missing"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "attal-targets-pensioners-amid-french-presidential-bid"
+        },
+        {
+          "representativeTitle": "Fiji Declares Disaster Amid Severe Drought Fears",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T04:47:47.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "fiji-declares-disaster-amid-severe-drought-fears"
         },
         {
           "representativeTitle": "French Budget Passes Amid Political Stability Concerns",
@@ -449,49 +687,70 @@ export const newsData = {
           "slug": "french-budget-passes-amid-political-stability-concerns"
         },
         {
-          "representativeTitle": "Soldier Convicted of Fraud in Maduro-Related Case",
+          "representativeTitle": "Chile Firefighters Linked to Deadly Incident; Police Investigate",
           "sources": [
-            "NBC News",
-            "ABC News Top",
-            "Google US"
+            "NY Times"
           ],
-          "citationCount": 3,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
-              "pubDate": "2026-12-18T23:42:52.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
-              "pubDate": "2026-12-18T22:43:27.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Soldier who bet on Maduro raid on Polymarket convicted of wire fraud in mixed verdict",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
-              "pubDate": "2026-12-19T01:40:39.000Z",
-              "tier": 2
-            },
-            {
-              "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud, acquitted on other charges",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEh5VXNOMTBETmxDNWZYNjJrSmJIcGF2LXVFMk9KdTZLamotcUEwLWtnUXVNblpHV3JmbnNHcFp3MUVXQ1I5cFVmTHcycU5pSl9MUzZpRVc2Y1VYcEx0OTJueVM4UUpacDExTzhIOXRnQ3pKYW1YZEFIQWFMQVRsZVBjUVA?oc=5",
-              "pubDate": "2026-12-18T23:42:00.000Z",
-              "tier": 2
+              "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+              "pubDate": "2026-12-19T03:25:47.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "chile-firefighters-linked-to-deadly-incident-police-investigate"
+        },
+        {
+          "representativeTitle": "Mexico finds secret burial sites amid missing persons outcry",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Secret burial sites found in Mexico amid outcry over missing",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+              "pubDate": "2026-12-19T03:06:36.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "mexico-finds-secret-burial-sites-amid-missing-persons-outcry"
+        },
+        {
+          "representativeTitle": "Deported Man Faces Homelessness After Sweden Exit",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "British man deported from Sweden ended up sleeping rough in UK",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+              "pubDate": "2026-12-19T06:00:29.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "soldier-convicted-of-fraud-in-maduro-related-case"
+          "slug": "deported-man-faces-homelessness-after-sweden-exit"
         },
         {
           "representativeTitle": "Man Wins Landmark Case Against Police Stops",
@@ -516,72 +775,6 @@ export const newsData = {
           "slug": "man-wins-landmark-case-against-police-stops"
         },
         {
-          "representativeTitle": "Duterte impeachment questioned as democracy's true test",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-              "pubDate": "2026-12-18T23:54:45.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "duterte-impeachment-questioned-as-democracys-true-test"
-        },
-        {
-          "representativeTitle": "UK PM Proposes Elected Senate to Replace Chamber",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-              "pubDate": "2026-12-18T23:00:36.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "uk-pm-proposes-elected-senate-to-replace-chamber"
-        },
-        {
-          "representativeTitle": "Cuba's GDP Collapse Amid New US Sanctions",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-              "pubDate": "2026-12-18T22:43:57.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "cubas-gdp-collapse-amid-new-us-sanctions"
-        },
-        {
           "representativeTitle": "Cambridge Chancellor Investigated Over Misconduct Allegations",
           "sources": [
             "FT International"
@@ -604,61 +797,17 @@ export const newsData = {
           "slug": "cambridge-chancellor-investigated-over-misconduct-allegations"
         },
         {
-          "representativeTitle": "UNESCO Heritage List Sparks International Political Conflict",
+          "representativeTitle": "Teachers Clash With Police Over Education Reforms",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+              "title": "Bolivian teachers clash with police at rally against education reforms",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-              "pubDate": "2026-12-18T22:21:51.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "unesco-heritage-list-sparks-international-political-conflict"
-        },
-        {
-          "representativeTitle": "Globalism's Complex Outcomes Prompt Critical Reassessment Now",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "The twisted victory of globalisation",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
-              "pubDate": "2026-12-18T16:00:09.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "globalisms-complex-outcomes-prompt-critical-reassessment-now"
-        },
-        {
-          "representativeTitle": "Belgian Prison Break Sparks Security Concerns Nationally",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Belgian inmates stage prison break worthy of cinema",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-              "pubDate": "2026-12-19T01:34:42.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+              "pubDate": "2026-12-19T03:16:04.000Z",
               "tier": 1
             }
           ],
@@ -667,51 +816,7 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "belgian-prison-break-sparks-security-concerns-nationally"
-        },
-        {
-          "representativeTitle": "Personal Distress Signals Deeper Societal Issues",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "'I feel like a beggar'",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T00:28:59.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "personal-distress-signals-deeper-societal-issues"
-        },
-        {
-          "representativeTitle": "Chile Firefighters Linked to Deadly Incident; Police Investigate",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-              "pubDate": "2026-12-18T19:23:25.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "chile-firefighters-linked-to-deadly-incident-police-investigate"
+          "slug": "teachers-clash-with-police-over-education-reforms"
         },
         {
           "representativeTitle": "Journalist Achieves Justice Against Torture Orchestrator",
@@ -756,6 +861,50 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "soldier-convicted-over-betting-on-maduro-capture"
+        },
+        {
+          "representativeTitle": "NYC Memorial Honors Chef Killed in Subway Attack",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-18T19:55:02.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "nyc-memorial-honors-chef-killed-in-subway-attack"
+        },
+        {
+          "representativeTitle": "Geological forces ripped Baja California from Mexico",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+              "pubDate": "2026-12-19T02:35:19.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "geological-forces-ripped-baja-california-from-mexico"
         },
         {
           "representativeTitle": "El Niño Flooding Submerges Paraguayan Village, Displaces Thousands",
@@ -810,13 +959,6 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-              "pubDate": "2026-12-18T21:38:49.000Z",
-              "tier": 1
-            },
-            {
               "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
               "source": "France 24",
               "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
@@ -842,11 +984,11 @@ export const newsData = {
           "aiCategory": "US",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 100,
+          "importance": 90,
           "slug": "man-sentenced-for-ceo-murder-in-new-york"
         },
         {
-          "representativeTitle": "Man Sentenced Thirty-Five Years for CEO Killing",
+          "representativeTitle": "Man receives lengthy prison sentence for killing employee",
           "sources": [
             "BBC US",
             "NBC News",
@@ -877,63 +1019,19 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing",
+              "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcnplc0NUUFFza0xlTTVISkQwaG05OGNhTVE5bzJ6ZGhFX0VEQ19DaFFoTzFzRFpXdDBURzYtaFY5U2FrV1dJdFlwOS1ObF9GUkp4UlpLZlU3Tkx2VkN4T192RlVma3Y1cFFUNW90LUdCMnEwVm9fdlBMTUJCZXBTaXBlUFd0bkx4ZVFZ?oc=5",
-              "pubDate": "2026-12-18T23:16:14.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+              "pubDate": "2026-12-19T03:46:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "man-sentenced-thirty-five-years-for-ceo-killing"
-        },
-        {
-          "representativeTitle": "Congress Overrides Veto, Demands Epstein Files Transparency",
-          "sources": [
-            "France 24",
-            "Le Monde"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-              "pubDate": "2026-12-18T15:48:57.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-              "pubDate": "2026-12-18T15:42:49.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Congress overrides Trump's veto of the Epstein bill",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
-              "pubDate": "2026-12-18T15:00:51.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US Congress overrides Trump's Epstein files veto, imposes greater transparency",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/18/epstein-case-us-congress-overrides-trump-veto-imposes-greater-transparency_6806891_4.html",
-              "pubDate": "2026-12-18T04:55:28.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 75,
-          "slug": "congress-overrides-veto-demands-epstein-files-transparency"
+          "relevance_score": 6,
+          "importance": 60,
+          "slug": "man-receives-lengthy-prison-sentence-for-killing-employee"
         },
         {
           "representativeTitle": "Congress Overrides Veto; Sentencing Issued for Mangione",
@@ -974,6 +1072,28 @@ export const newsData = {
           "slug": "congress-overrides-veto-sentencing-issued-for-mangione"
         },
         {
+          "representativeTitle": "Senator Rubio advocates deporting Somali refugees easily",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Rubio clears way to deport Somali refugees without permanent residence",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+              "pubDate": "2026-12-19T04:57:37.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "senator-rubio-advocates-deporting-somali-refugees-easily"
+        },
+        {
           "representativeTitle": "Florida officials reconsider charges in camper death case",
           "sources": [
             "Washington Post",
@@ -992,7 +1112,7 @@ export const newsData = {
               "title": "Florida officials to revisit decision not to file charges in death of camper",
               "source": "Google US",
               "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1hkVkJ6ZThzQW5PVmJZdGlmUVp6RlpyZjRHUzlua29FYVY5VTZ4eUVkSzRyMWR0dnlXblJkeDFJX0dqS1JBSVlIWHZfUEZLOU5ZX0tqSWhCbExocUFMUURmUE1HWE0xWWhaV0JhUzVsejJiRlVQRXNQTUZBSDJwQ2dQNDZHRWZ4Q1hLVkt4RE1YMm5DRWlhNXUzdFU3X09XWUwxNmlSODdaU0t1LW5JMF9FSWc?oc=5",
-              "pubDate": "2026-12-19T02:22:31.000Z",
+              "pubDate": "2026-12-19T05:34:00.000Z",
               "tier": 2
             }
           ],
@@ -1004,19 +1124,48 @@ export const newsData = {
           "slug": "florida-officials-reconsider-charges-in-camper-death-case"
         },
         {
+          "representativeTitle": "Judge Blocks Guantanamo Use for Immigrant Detention",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+              "pubDate": "2026-12-19T04:54:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "judge-blocks-guantanamo-use-for-immigrant-detention"
+        },
+        {
           "representativeTitle": "Ethics Committee probes Rep. Mills over cash deposits",
           "sources": [
             "NPR",
-            "ABC News US",
-            "Google US"
+            "ABC News Top",
+            "ABC News US"
           ],
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+              "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
               "source": "NPR",
               "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
               "pubDate": "2026-12-18T23:47:40.000Z",
+              "tier": 2
+            },
+            {
+              "title": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242",
+              "pubDate": "2026-12-18T22:25:19.000Z",
               "tier": 2
             },
             {
@@ -1024,13 +1173,6 @@ export const newsData = {
               "source": "ABC News US",
               "link": "https://abcnews.com/US/wireStory/house-ethics-committee-refers-cory-mills-criminal-probe-139037745",
               "pubDate": "2026-12-18T16:42:26.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOW81YnE3cHQwbFoyMEtrUTdWSTlBT1pWRlk4REFRVFBEVjNocHUwN1BmVS1oclJDTTBhbmFkTE42Q1JrYmhkV01zQ0hKdXJUUUtPdDNEUFdIYkFXaFByUTRvdEdMbnBORW9NWkdaa0xfZFRFWHVsRnFUMGhJV1E5LW5xS2kycWZtWnpKRll3?oc=5",
-              "pubDate": "2026-12-18T23:47:40.000Z",
               "tier": 2
             }
           ],
@@ -1040,6 +1182,102 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "ethics-committee-probes-rep-mills-over-cash-deposits"
+        },
+        {
+          "representativeTitle": "Epstein files path uncertain despite new legislation",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T03:33:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "epstein-files-path-uncertain-despite-new-legislation"
+        },
+        {
+          "representativeTitle": "Judge Blocks Trump Admin Deporting Immigrants to Guantánamo",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+              "pubDate": "2026-12-18T22:30:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "judge-blocks-trump-admin-deporting-immigrants-to-guantnamo"
+        },
+        {
+          "representativeTitle": "Rochester Sues Trump Over Lake Ontario Renaming Dispute",
+          "sources": [
+            "NY Times",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+              "pubDate": "2026-12-19T02:20:02.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXJTM21VVXEtMFdSdTNSS1BqcWxGamdiUzNEWXlQc3hmb0xFVWdBTjdJeU9udDJCQU4yd2w3MDRyN1VQZlFwZkxNeE10MXhIdmx3X0loQk40bld6d2E0a2FjWHNxZ2JDMUxfOXQwSnVFNWU1NlR4NjYtQnJTYngzbmM5U1FQeWp2UnY4SGJB?oc=5",
+              "pubDate": "2026-12-19T02:20:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 5,
+          "importance": 45,
+          "slug": "rochester-sues-trump-over-lake-ontario-renaming-dispute"
+        },
+        {
+          "representativeTitle": "Politician distances self from conservative wing.",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+              "pubDate": "2026-12-19T05:20:28.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "politician-distances-self-from-conservative-wing"
         },
         {
           "representativeTitle": "Soldier Acquitted in Insider Trading Case Ruling",
@@ -1130,25 +1368,25 @@ export const newsData = {
           "slug": "man-sentenced-thirty-five-years-for-executive-killing"
         },
         {
-          "representativeTitle": "Court Orders Return of Green Grants to Blue States",
+          "representativeTitle": "Michigan Deputies Shot During Standoff; Gunman Killed",
           "sources": [
-            "NBC News",
-            "Google US"
+            "Fox News",
+            "ABC News US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Judge orders Trump administration to reinstate grants in blue states",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
-              "pubDate": "2026-12-19T01:09:41.000Z",
+              "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
+              "pubDate": "2026-12-19T02:49:19.000Z",
               "tier": 2
             },
             {
-              "title": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODBKMTlkaHFTMUZBN2hnZ1h1cnk4R0g5bTVLYkQ5ODl5LUR5Wm9ualZCWkJNVWlJc3EzM3hPUEZlbHlkUUdNS250cnZ2eXRrWUI2MmpFeFFHaVhNd2Q3UEkzOEdzQXY5RjJNcVNJQUJxak1JdXlUVEIzU2w0aF9yUjFWUjMtS1NrS2hkcXJwMTF6Zk5uOHJJUGlVejZkYU0xc3B1Nmpn0gGrAUFVX3lxTE5vY21uNmVHZ2VhMXNCNGFCVHpLMVFuN1Q2M3VpWmlWZU5rTEQyQ2hTQnI1aTdYbHRkMEY2WW53YVNuVm9ySXNqVlN4NkNJV0JXaE90MFBxYm95NDNjUVJKVjhnRHhZU0pQMXZqanU5dGZBNGhCVjdDSHZ3VlJRV0p5ZVBMZVA0UDFoZzZqb0FqMmswY1A2UUoxUFVQYUptWVJiWWJGSGx5NFRCaw?oc=5",
-              "pubDate": "2026-12-18T19:57:00.000Z",
+              "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/2-michigan-deputies-shot-critically-wounded-making-welfare-139050473",
+              "pubDate": "2026-12-19T01:04:04.000Z",
               "tier": 2
             }
           ],
@@ -1157,7 +1395,37 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 45,
-          "slug": "court-orders-return-of-green-grants-to-blue-states"
+          "slug": "michigan-deputies-shot-during-standoff-gunman-killed"
+        },
+        {
+          "representativeTitle": "Judge orders reinstatement of blue state grants",
+          "sources": [
+            "NBC News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+              "pubDate": "2026-12-19T01:09:41.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0RjcmxTd2dTN2pQSVVBR0lmQ1dpZmY1TE5Ra2VwMVJ5OVZLaHRfUUN6dGhCaWI2bk1sVzQ2NlQyb3lDdk9NVEF6ZFpfdDNpTHh1OGtjcDRNTFlYQ0hpTTA4YXhBRElFLTg3MWs0S1lYQzUwNEw3OUpyOW5mTUxxanVoQ05yTVNmQUM2VlhmOGt2cElMdHMyMHNoanJPV1JTMkRCV3dTOGgtRGZYMVhhbnp0ZTA5VWN0UHdhbl9ITl9jTmdWbGc?oc=5",
+              "pubDate": "2026-12-19T01:09:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "judge-orders-reinstatement-of-blue-state-grants"
         },
         {
           "representativeTitle": "Rubio: Somali Refugees Lacking Residency Face Deportation",
@@ -1210,50 +1478,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "judge-criticizes-prosecutor-over-indictment-reporting-delay"
-        },
-        {
-          "representativeTitle": "Mangione Sentencing Features Testimony, Apology Details",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T00:16:22.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "mangione-sentencing-features-testimony-apology-details"
-        },
-        {
-          "representativeTitle": "Soldier convicted of fraud over political bet",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T00:12:39.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "soldier-convicted-of-fraud-over-political-bet"
         },
         {
           "representativeTitle": "Trump Meets Feuding Cabinet Members Lutnick, Bessent",
@@ -1336,146 +1560,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 45,
           "slug": "local-and-state-leaders-honor-community-members-life"
-        },
-        {
-          "representativeTitle": "Activist's Sentence Extension Sparks Concerns About Support",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T23:01:59.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "activists-sentence-extension-sparks-concerns-about-support"
-        },
-        {
-          "representativeTitle": "Community Mourns Subway Assault Victim in Brooklyn",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-              "pubDate": "2026-12-18T22:59:22.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "community-mourns-subway-assault-victim-in-brooklyn"
-        },
-        {
-          "representativeTitle": "Congress Passes Farm Bill, Securing SNAP Funding Delay",
-          "sources": [
-            "NPR",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-              "pubDate": "2026-12-18T15:53:15.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Congress passes farm bill for first time in 8 years, delaying SNAP cuts",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFpBamRXdHktN0FRMjBFUkRmTUEtcE5uVHU5anIyQzJyTmM1ekRSaFdQbjhnam5ydzV5cnVfSlp3TUJqSm9sN1RBcHhVamo1cElzYUlfZ0FqRExDc3FRY1lXemFOSDVpYmZtdXlRQUxXbUw2SmR5cDBNbkhCS2c5OVk3YnJ0SWtEcXdPQksyVWtCTG1zc2NVZVBaalVQaXVkbDNnT2hUZkM3ZUxLZVBWV1N3?oc=5",
-              "pubDate": "2026-12-18T21:39:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "congress-passes-farm-bill-securing-snap-funding-delay"
-        },
-        {
-          "representativeTitle": "Rochester Sues Trump Over Lake Ontario Renaming Dispute",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-              "pubDate": "2026-12-19T02:20:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 5,
-          "importance": 40,
-          "slug": "rochester-sues-trump-over-lake-ontario-renaming-dispute"
-        },
-        {
-          "representativeTitle": "Judge sued over D.C. projects after blocking Trump.",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Judge who blocked Trump’s golf course draws new suit over D.C. projects",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-who-blocked-trumps-golf-course-draws-new-suit-over-dc-projects/",
-              "pubDate": "2026-12-18T15:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "judge-sued-over-dc-projects-after-blocking-trump"
-        },
-        {
-          "representativeTitle": "Man Avoids Execution After Facing Multiple Dates",
-          "sources": [
-            "BBC US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US man who faced nine execution dates told by judge he can walk free from court",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T14:43:54.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "man-avoids-execution-after-facing-multiple-dates"
         }
       ]
     },
@@ -1562,26 +1646,114 @@ export const newsData = {
           "slug": "fed-official-links-ai-inflation-to-higher-rates"
         },
         {
-          "representativeTitle": "Goldman Analysts Forecast Lower Inflation By 2027",
+          "representativeTitle": "Guangdong Authorities Affirm Huafa Payment Plan Commitment",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+              "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-              "pubDate": "2026-12-18T22:25:39.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
+              "pubDate": "2026-12-19T06:17:45.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "goldman-analysts-forecast-lower-inflation-by-2027"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "guangdong-authorities-affirm-huafa-payment-plan-commitment"
+        },
+        {
+          "representativeTitle": "Advising investors to adopt value-based thinking",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Be a Buffett of ideas",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+              "pubDate": "2026-12-19T05:00:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "advising-investors-to-adopt-value-based-thinking"
+        },
+        {
+          "representativeTitle": "Trustee Objects to Weil's Large Legal Fees",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+              "pubDate": "2026-12-19T03:45:46.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "trustee-objects-to-weils-large-legal-fees"
+        },
+        {
+          "representativeTitle": "VietJet Receives Aircraft Despite Legal Dispute Resolution",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+              "pubDate": "2026-12-19T02:11:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "vietjet-receives-aircraft-despite-legal-dispute-resolution"
+        },
+        {
+          "representativeTitle": "Tulum's luxury tourism boom faces collapse",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T01:58:10.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "tulums-luxury-tourism-boom-faces-collapse"
         },
         {
           "representativeTitle": "Mortgage Trust Forecloses on Key NYC Warehouse Property",
@@ -1694,72 +1866,6 @@ export const newsData = {
           "slug": "sequoias-returns-outshine-peer-portfolio-performance"
         },
         {
-          "representativeTitle": "Credit Downgrades Hit Mark Walter Insurers Firmly",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-              "pubDate": "2026-12-18T22:19:41.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "credit-downgrades-hit-mark-walter-insurers-firmly"
-        },
-        {
-          "representativeTitle": "Govt extends tariff refunds benefiting small importers",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US government to extend Trump tariff refunds to small importers",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-              "pubDate": "2026-12-18T22:14:40.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "govt-extends-tariff-refunds-benefiting-small-importers"
-        },
-        {
-          "representativeTitle": "Asset Manager Discusses Business Strategy with Lytle",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-              "pubDate": "2026-12-18T22:01:08.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "asset-manager-discusses-business-strategy-with-lytle"
-        },
-        {
           "representativeTitle": "Airlines Target Wealthy Patrons for Future Profits",
           "sources": [
             "CNBC Economy"
@@ -1782,7 +1888,7 @@ export const newsData = {
           "slug": "airlines-target-wealthy-patrons-for-future-profits"
         },
         {
-          "representativeTitle": "Darden Sales Rise Driven by Olive Garden Strength",
+          "representativeTitle": "Darden Sales Rise Driven by Olive Garden Performance",
           "sources": [
             "CNBC Economy",
             "WSJ US Business"
@@ -1809,29 +1915,7 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 5,
           "importance": 45,
-          "slug": "darden-sales-rise-driven-by-olive-garden-strength"
-        },
-        {
-          "representativeTitle": "Bessent's QE Overdrive Signals Potential Economic Strain",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-              "pubDate": "2026-12-18T12:30:10.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "bessents-qe-overdrive-signals-potential-economic-strain"
+          "slug": "darden-sales-rise-driven-by-olive-garden-performance"
         },
         {
           "representativeTitle": "Commerce Blacklists Firms After Lutnick Testimony Hearing",
@@ -1927,7 +2011,7 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "EFF Challenges Google Over AI Search Integration",
+          "representativeTitle": "EFF Challenges Google Over AI Search Functionality",
           "sources": [
             "TechCrunch",
             "Google Tech"
@@ -1954,7 +2038,7 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 55,
-          "slug": "eff-challenges-google-over-ai-search-integration"
+          "slug": "eff-challenges-google-over-ai-search-functionality"
         },
         {
           "representativeTitle": "Expert argues against fearing AI security apocalypse",
@@ -1979,7 +2063,29 @@ export const newsData = {
           "slug": "expert-argues-against-fearing-ai-security-apocalypse"
         },
         {
-          "representativeTitle": "AI Pace Debate: Anthropic Cautions, Markets Bet High",
+          "representativeTitle": "Cybersecurity Leaders Express Growing Industry Concerns",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Cybersecurity leaders are not alright",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+              "pubDate": "2026-12-19T02:45:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "cybersecurity-leaders-express-growing-industry-concerns"
+        },
+        {
+          "representativeTitle": "AI Pace Debate: Anthropic Cautions, Markets Accelerate Bets",
           "sources": [
             "TechCrunch"
           ],
@@ -1998,7 +2104,7 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "ai-pace-debate-anthropic-cautions-markets-bet-high"
+          "slug": "ai-pace-debate-anthropic-cautions-markets-accelerate-bets"
         },
         {
           "representativeTitle": "OpenAI Integrates Live Video Chat Into ChatGPT Platform",
@@ -2023,7 +2129,7 @@ export const newsData = {
           "slug": "openai-integrates-live-video-chat-into-chatgpt-platform"
         },
         {
-          "representativeTitle": "AI Chip Kill Switches Pose Major Security Risks",
+          "representativeTitle": "AI Chip Kill Switches Pose Significant Security Risks",
           "sources": [
             "Wired"
           ],
@@ -2042,10 +2148,10 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "ai-chip-kill-switches-pose-major-security-risks"
+          "slug": "ai-chip-kill-switches-pose-significant-security-risks"
         },
         {
-          "representativeTitle": "ChatGPT Voice Mode Now Incorporates Visual Capabilities",
+          "representativeTitle": "ChatGPT Voice Control Now Available on Windows Platform",
           "sources": [
             "The Verge",
             "Google Tech"
@@ -2060,10 +2166,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "ChatGPT's Voice Mode Can See Now Too",
+              "title": "ChatGPT’s Skydive voice control is now on Windows",
               "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5teEJOakZTM3BLbWl0UnU4RGtiU1h5bW12N0RSVWUyMXdlaEVaM0NzX0ppbTQ5QXB5T3pzNHpsUzUyeWZxSE9hQmN2d1FLWG92T21SbVV6dVFRNG5ObEF2S3dYNXMtMjJYQmRJMWQ3SEhqcExXLTFvNA?oc=5",
-              "pubDate": "2026-12-18T16:03:45.000Z",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+              "pubDate": "2026-12-18T23:04:08.000Z",
               "tier": 2
             }
           ],
@@ -2072,29 +2178,7 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 45,
-          "slug": "chatgpt-voice-mode-now-incorporates-visual-capabilities"
-        },
-        {
-          "representativeTitle": "AI Trading Opt-Out Raises Concerns Over Control",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Robinhood users trading with Grok AI can opt out of human controls",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-              "pubDate": "2026-12-18T18:34:38.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "ai-trading-opt-out-raises-concerns-over-control"
+          "slug": "chatgpt-voice-control-now-available-on-windows-platform"
         },
         {
           "representativeTitle": "Widespread Cyberattacks Cause Corporate Panic Among CEOs",
@@ -2119,7 +2203,7 @@ export const newsData = {
           "slug": "widespread-cyberattacks-cause-corporate-panic-among-ceos"
         },
         {
-          "representativeTitle": "Healthcare Software Outage Affects Thousands of Providers",
+          "representativeTitle": "Healthcare Software Outage Hits Thousands of Providers",
           "sources": [
             "TechCrunch"
           ],
@@ -2138,10 +2222,10 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "healthcare-software-outage-affects-thousands-of-providers"
+          "slug": "healthcare-software-outage-hits-thousands-of-providers"
         },
         {
-          "representativeTitle": "TechCrunch Announces 2027 Event Calendar Locations",
+          "representativeTitle": "TechCrunch Maps 2027 Events Across Major US Cities",
           "sources": [
             "TechCrunch"
           ],
@@ -2160,35 +2244,13 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 5,
           "importance": 40,
-          "slug": "techcrunch-announces-2027-event-calendar-locations"
+          "slug": "techcrunch-maps-2027-events-across-major-us-cities"
         }
       ]
     },
     {
       "name": "Science",
       "children": [
-        {
-          "representativeTitle": "ESA Rejects Australian Bid for Space Mission",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-              "pubDate": "2026-12-19T00:16:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Science",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "esa-rejects-australian-bid-for-space-mission"
-        },
         {
           "representativeTitle": "Scientists Convert Atmospheric CO2 Into Recyclable Plastic",
           "sources": [
@@ -2212,26 +2274,48 @@ export const newsData = {
           "slug": "scientists-convert-atmospheric-co2-into-recyclable-plastic"
         },
         {
-          "representativeTitle": "Neanderthal Genome Unlocked: Insights into Ancient Humanity",
+          "representativeTitle": "Bee Semen Shows Potential Against Deadly Parasite",
           "sources": [
-            "Google Science"
+            "Science Daily"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "In Belgium's Goyet cave, a Neanderthal woman who lived about 45,000 years ago left a high-quality genome. It shows no inbreeding",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLWVTeTNVWjJMV2xpdGJCdldTQ2N6N1dnazV5SEpxUFY0bHBoWEtvN0FaV25GNGR1QkRHdzlZN1N2OWt4TGZja2ZDYVZxSTMxSlVPV1ZHNEZaSmFPSzZUNXBJWEphWF9OUXpxcEJyRjRuejdaQTNxWG56MmhtTW1CNzVTVldoNld3S3hJSzdTS0xSYTAxZUlaQlg5Qlo2SmpESzFEWnp2cks2d29OZ3JCZHpURHFramlCcDQ1d0NpRXZIdWtWSGdWY3cxQS1zNjBHWmVHaVVTb1hwSUlLTTdMbHhuR20xb2J0UnBnR2NGVk40WnBQVTAzR09IVQ?oc=5",
-              "pubDate": "2026-12-18T22:29:47.000Z",
+              "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+              "pubDate": "2026-12-19T04:11:40.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "Science",
           "aiCategory": "Science",
           "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "neanderthal-genome-unlocked-insights-into-ancient-humanity"
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "bee-semen-shows-potential-against-deadly-parasite"
+        },
+        {
+          "representativeTitle": "Fast-spinning asteroids pose potential impact risks",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Most small near-Earth asteroids are spinning wildly fast",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+              "pubDate": "2026-12-19T03:00:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "fast-spinning-asteroids-pose-potential-impact-risks"
         },
         {
           "representativeTitle": "East Asia faces intense heat and heavy rainfall",
