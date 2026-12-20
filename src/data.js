@@ -1,86 +1,10 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-19T23:00:25.748Z",
+  "lastUpdated": "2026-12-20T03:04:41.386Z",
   "children": [
     {
       "name": "World",
       "children": [
-        {
-          "representativeTitle": "Nepal, Syria Demand UN Probe Into Israeli Strike",
-          "sources": [
-            "Al Jazeera",
-            "France 24",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-              "pubDate": "2026-12-19T15:45:05.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-              "pubDate": "2026-12-19T18:57:38.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
-              "pubDate": "2026-12-19T12:50:16.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 75,
-          "slug": "nepal-syria-demand-un-probe-into-israeli-strike"
-        },
-        {
-          "representativeTitle": "Ukraine Identifies Suspect in General's Kyiv Bombing",
-          "sources": [
-            "BBC World",
-            "The Guardian",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T15:59:59.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-              "pubDate": "2026-12-19T18:33:48.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGJOeTlYeXl6OG9ZdnJQVTJnN1Z1QnhzSlpTNld5dkxXUndIdFVuRDdiQ2VZZURJR3JzcmNMbzZ0ckxHRmwyckQzZVJoM3lWQ0taQWF1NHYxOXdUUWFscThXeEUzdXJ5aDNyU25ibGF1LUVEX0swVFBsQVBud0dfWXVwak4yZjdXcUlrRDBtOEwxV2hyX0FWVTd3TGppV2l6MkhJYU9PNVJBdk9TQ2NNYXgzVjQ3dw?oc=5",
-              "pubDate": "2026-12-19T18:33:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 75,
-          "slug": "ukraine-identifies-suspect-in-generals-kyiv-bombing"
-        },
         {
           "representativeTitle": "France Bans Rallies, Deploys Police Ahead of Protests",
           "sources": [
@@ -120,44 +44,6 @@ export const newsData = {
           "slug": "france-bans-rallies-deploys-police-ahead-of-protests"
         },
         {
-          "representativeTitle": "Democrat Criticizes US Arms Shipment To Israel",
-          "sources": [
-            "BBC US",
-            "Google US",
-            "BBC World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T19:12:38.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVml4ZW1mYXpKQjlzbDdsSVB5Y1loOUY2VjdZXy0zS3ZsbG5XZWh5UFJkN3h6ZWVGU2hQMWpzU0NRc2c2SmNONDZoSUJHS25CNHE2VTliUFg5SGc?oc=5",
-              "pubDate": "2026-12-19T19:12:38.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T19:12:38.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 70,
-          "slug": "democrat-criticizes-us-arms-shipment-to-israel"
-        },
-        {
           "representativeTitle": "Netanyahu Urges Protests Against New Israeli Government",
           "sources": [
             "The Guardian",
@@ -166,7 +52,7 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Six police injured during Tel Aviv protests against new Israeli government",
+              "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
               "pubDate": "2026-12-19T22:46:48.000Z",
@@ -186,6 +72,36 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 70,
           "slug": "netanyahu-urges-protests-against-new-israeli-government"
+        },
+        {
+          "representativeTitle": "Ukraine Identifies Suspect in General's Kyiv Bombing",
+          "sources": [
+            "BBC World",
+            "The Guardian"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T15:59:59.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+              "pubDate": "2026-12-19T18:33:48.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "ukraine-identifies-suspect-in-generals-kyiv-bombing"
         },
         {
           "representativeTitle": "US Strike on Drug Vessel Leaves Three Survivors",
@@ -218,86 +134,62 @@ export const newsData = {
           "slug": "us-strike-on-drug-vessel-leaves-three-survivors"
         },
         {
-          "representativeTitle": "Protests Erupt in France; Hundreds Arrested Amid Chaos",
+          "representativeTitle": "Cuban Leader Warns of Catastrophic US Invasion Fallout",
           "sources": [
-            "Al Jazeera",
-            "Google World"
+            "Al Jazeera"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Police fire tear gas as anti-government protests sweep France",
+              "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-              "pubDate": "2026-12-19T21:53:46.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+              "pubDate": "2026-12-20T00:05:33.000Z",
               "tier": 1
             },
-            {
-              "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-              "pubDate": "2026-12-19T19:26:20.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "protests-erupt-in-france-hundreds-arrested-amid-chaos"
-        },
-        {
-          "representativeTitle": "Cuba Leader Warns Harsh Retaliation Over Attacks",
-          "sources": [
-            "Al Jazeera",
-            "Le Monde"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
             {
               "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
               "source": "Al Jazeera",
               "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
               "pubDate": "2026-12-19T20:56:48.000Z",
               "tier": 1
-            },
-            {
-              "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
-              "pubDate": "2026-12-19T21:23:12.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "cuba-leader-warns-harsh-retaliation-over-attacks"
+          "sentiment": -0.9,
+          "relevance_score": 9,
+          "importance": 70,
+          "slug": "cuban-leader-warns-of-catastrophic-us-invasion-fallout"
         },
         {
-          "representativeTitle": "China cancels premiere over costume controversy",
+          "representativeTitle": "French Protests Continue Despite Bans, High Police Presence",
           "sources": [
-            "BBC World",
-            "Al Jazeera"
+            "France 24",
+            "Google World"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T12:37:58.000Z",
+              "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+              "pubDate": "2026-12-19T18:25:32.000Z",
               "tier": 1
             },
             {
-              "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-              "pubDate": "2026-12-19T18:04:30.000Z",
+              "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+              "pubDate": "2026-12-19T15:17:35.000Z",
               "tier": 1
+            },
+            {
+              "title": "France deploys 70,000 police to stanch protests over high costs",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
+              "pubDate": "2026-12-19T22:10:34.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
@@ -305,36 +197,59 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 60,
-          "slug": "china-cancels-premiere-over-costume-controversy"
+          "slug": "french-protests-continue-despite-bans-high-police-presence"
         },
         {
-          "representativeTitle": "Saudi-led Strikes Hit Sanaa Amid Houthi Attacks",
+          "representativeTitle": "Iran Warns US of Escalating Risks If Conflict Returns",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+              "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-              "pubDate": "2026-12-19T20:02:06.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-              "pubDate": "2026-12-19T17:19:35.000Z",
+              "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+              "pubDate": "2026-12-20T00:00:26.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "iran-warns-us-of-escalating-risks-if-conflict-returns"
+        },
+        {
+          "representativeTitle": "Nepal, Syria Demand UN Probe Into Israeli Strike",
+          "sources": [
+            "France 24",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+              "pubDate": "2026-12-19T18:57:38.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
+              "pubDate": "2026-12-19T12:50:16.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 65,
-          "slug": "saudi-led-strikes-hit-sanaa-amid-houthi-attacks"
+          "importance": 60,
+          "slug": "nepal-syria-demand-un-probe-into-israeli-strike"
         },
         {
           "representativeTitle": "Romania Accuses Russia Over Black Sea Drone Attacks",
@@ -367,26 +282,26 @@ export const newsData = {
           "slug": "romania-accuses-russia-over-black-sea-drone-attacks"
         },
         {
-          "representativeTitle": "Israel Imposes Movement Restrictions Across West Bank",
+          "representativeTitle": "Mass protests challenge Israel's new government formation",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Israel imposes sweeping movement restrictions across West Bank",
+              "title": "Thousands join Israel’s biggest protest yet against new government",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-              "pubDate": "2026-12-19T20:52:16.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+              "pubDate": "2026-12-20T02:13:56.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "israel-imposes-movement-restrictions-across-west-bank"
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "mass-protests-challenge-israels-new-government-formation"
         },
         {
           "representativeTitle": "French Govt Passes Budget Amid Far-Right Support",
@@ -425,6 +340,80 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 60,
           "slug": "french-govt-passes-budget-amid-far-right-support"
+        },
+        {
+          "representativeTitle": "Anti-government protests erupt across Israel.",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Anti-govt protests erupt in Israel",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+              "pubDate": "2026-12-20T00:04:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "anti-government-protests-erupt-across-israel"
+        },
+        {
+          "representativeTitle": "Clashes Kill Seven Between Supporters and Forces",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+              "pubDate": "2026-12-19T23:46:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "clashes-kill-seven-between-supporters-and-forces"
+        },
+        {
+          "representativeTitle": "Democrat Criticizes US Arms Shipment To Israel",
+          "sources": [
+            "BBC US",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T19:12:38.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVml4ZW1mYXpKQjlzbDdsSVB5Y1loOUY2VjdZXy0zS3ZsbG5XZWh5UFJkN3h6ZWVGU2hQMWpzU0NRc2c2SmNONDZoSUJHS25CNHE2VTliUFg5SGc?oc=5",
+              "pubDate": "2026-12-19T19:12:38.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "democrat-criticizes-us-arms-shipment-to-israel"
         },
         {
           "representativeTitle": "France sees nationwide protests, police deployed widely",
@@ -486,114 +475,17 @@ export const newsData = {
           "slug": "trump-asia-policy-sentencing-and-dunes-day-reported"
         },
         {
-          "representativeTitle": "Soldier convicted of fraud related to Maduro betting",
-          "sources": [
-            "BBC World",
-            "SCMP",
-            "Sky News"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T00:12:39.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-              "pubDate": "2026-12-19T13:31:03.000Z",
-              "tier": 2
-            },
-            {
-              "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-              "pubDate": "2026-12-19T01:51:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 55,
-          "slug": "soldier-convicted-of-fraud-related-to-maduro-betting"
-        },
-        {
-          "representativeTitle": "France Deploys Police Amid Fears of Riots",
-          "sources": [
-            "France 24",
-            "SCMP"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "France deploys 70,000 police and imposes restrictions on cost of living",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
-              "pubDate": "2026-12-19T16:37:54.000Z",
-              "tier": 1
-            },
-            {
-              "title": "France deploys 70,000 police to prevent repeat of October riots",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
-              "pubDate": "2026-12-19T01:47:26.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "france-deploys-police-amid-fears-of-riots"
-        },
-        {
-          "representativeTitle": "French Protests Continue Despite Bans, High Police Presence",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-              "pubDate": "2026-12-19T18:25:32.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
-              "pubDate": "2026-12-19T15:17:35.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 55,
-          "slug": "french-protests-continue-despite-bans-high-police-presence"
-        },
-        {
-          "representativeTitle": "Protests in Bangladesh lead to five deaths, many injured",
+          "representativeTitle": "Militias Protest Iraqi Government Disarmament Order",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+              "title": "Iraqi militias protest government disarmament order",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-              "pubDate": "2026-12-19T22:00:39.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+              "pubDate": "2026-12-20T01:00:05.000Z",
               "tier": 1
             }
           ],
@@ -602,20 +494,20 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "protests-in-bangladesh-lead-to-five-deaths-many-injured"
+          "slug": "militias-protest-iraqi-government-disarmament-order"
         },
         {
-          "representativeTitle": "Nigeria experiences widespread, disruptive electricity outages now",
+          "representativeTitle": "Jordan to Execute Men for Deadly Church Attack",
           "sources": [
-            "France 24"
+            "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Nigeria faces widespread electricity outage",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-              "pubDate": "2026-12-19T21:17:44.000Z",
+              "title": "Jordan to execute three men for deadly church attack, state media say",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+              "pubDate": "2026-12-20T00:54:42.000Z",
               "tier": 1
             }
           ],
@@ -624,7 +516,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "nigeria-experiences-widespread-disruptive-electricity-outages-now"
+          "slug": "jordan-to-execute-men-for-deadly-church-attack"
+        },
+        {
+          "representativeTitle": "UN leadership transition details emerge for caretaker role",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "UN set for caretaker leader: Here’s what we know",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+              "pubDate": "2026-12-19T23:11:19.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "un-leadership-transition-details-emerge-for-caretaker-role"
         },
         {
           "representativeTitle": "Iran Tensions Threaten US Defense Legislation Passage",
@@ -649,6 +563,36 @@ export const newsData = {
           "slug": "iran-tensions-threaten-us-defense-legislation-passage"
         },
         {
+          "representativeTitle": "Strike on Drug Boat Leaves Three Survivors Behind",
+          "sources": [
+            "Fox News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
+              "pubDate": "2026-12-20T00:49:03.000Z",
+              "tier": 2
+            },
+            {
+              "title": "3 people survive US strike on alleged drug boat",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzlFY0VhS0xCSTRVbHJzUWdrcEl3TW1OaEJmLXpyMFFXREJDMjdqY1RSTWV4VFlWNmVXVjgweU1OaDB4SHZxMUhfc1FwcXRhWVFndi1wVkFhS1N5N0dUX1h6VlJfem03OFFJbURtTEpZSkg0b3VNcWJoVEJoRHZrelB6b3pLbkllOGZoenM5c1EwUQ?oc=5",
+              "pubDate": "2026-12-19T22:49:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "strike-on-drug-boat-leaves-three-survivors-behind"
+        },
+        {
           "representativeTitle": "Iraq's Oil Wealth Attracts Major International Energy Players",
           "sources": [
             "Bloomberg Markets"
@@ -671,70 +615,48 @@ export const newsData = {
           "slug": "iraqs-oil-wealth-attracts-major-international-energy-players"
         },
         {
-          "representativeTitle": "Nigeria's Political Division Threatens Election Stability",
+          "representativeTitle": "Clashes erupt in Tel Aviv amid government protests",
           "sources": [
-            "Al Jazeera"
+            "Fox News"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Why Nigeria’s battleground state is split ahead of January elections",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-              "pubDate": "2026-12-19T19:33:09.000Z",
-              "tier": 1
+              "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+              "pubDate": "2026-12-20T01:56:42.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "nigerias-political-division-threatens-election-stability"
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "clashes-erupt-in-tel-aviv-amid-government-protests"
         },
         {
-          "representativeTitle": "Patriarch visits Gaza City amid ongoing tensions",
+          "representativeTitle": "Kenyans hike mountains despite noted safety risks",
           "sources": [
-            "Al Jazeera"
+            "BBC World"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-              "pubDate": "2026-12-19T19:28:57.000Z",
+              "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-20T01:15:27.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "patriarch-visits-gaza-city-amid-ongoing-tensions"
-        },
-        {
-          "representativeTitle": "Spain Rail Operator Suffers Data Breach From Cyberattack",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-              "pubDate": "2026-12-19T20:24:59.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "spain-rail-operator-suffers-data-breach-from-cyberattack"
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "kenyans-hike-mountains-despite-noted-safety-risks"
         },
         {
           "representativeTitle": "Anglo Ordered to Halt Chile Mine Operations Following Spill",
@@ -759,78 +681,26 @@ export const newsData = {
           "slug": "anglo-ordered-to-halt-chile-mine-operations-following-spill"
         },
         {
-          "representativeTitle": "Burnham questioned on sweeping UK reform plans",
+          "representativeTitle": "France deploys forces amid planned pre-Christmas unrest",
           "sources": [
-            "Bloomberg Markets"
+            "Fox News"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-              "pubDate": "2026-12-19T13:50:36.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "burnham-questioned-on-sweeping-uk-reform-plans"
-        },
-        {
-          "representativeTitle": "Strike on vessel leaves three survivors in Pacific",
-          "sources": [
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/3-people-survive-us-military-strike-alleged-drug-139065385",
-              "pubDate": "2026-12-19T21:31:03.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-              "pubDate": "2026-12-19T20:31:00.000Z",
+              "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+              "pubDate": "2026-12-20T01:48:46.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "strike-on-vessel-leaves-three-survivors-in-pacific"
-        },
-        {
-          "representativeTitle": "IMF Boosts Congo Aid to Combat Ebola Outbreak",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-              "pubDate": "2026-12-19T10:57:43.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": 0.4,
           "relevance_score": 7,
-          "importance": 50,
-          "slug": "imf-boosts-congo-aid-to-combat-ebola-outbreak"
+          "importance": 40,
+          "slug": "france-deploys-forces-amid-planned-pre-christmas-unrest"
         },
         {
           "representativeTitle": "Accusations surface over Venezuelan gold mine dispute",
@@ -920,6 +790,66 @@ export const newsData = {
           "slug": "rubio-threatens-deportation-of-somali-refugees"
         },
         {
+          "representativeTitle": "Four arrested in Florida shooting killing camper",
+          "sources": [
+            "Washington Post",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Four men arrested in connection with shooting that killed Florida camper",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/",
+              "pubDate": "2026-12-19T20:21:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Four men arrested in connection with shooting that killed Florida camper",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODEySjVzSElZZnZUamtxZVhlS01HSWxoUEx5ZjcySkRJcmE1RFJpZjM2NUV4Uy1KWjBUV0h6U2F2b1poWnVrejRuZ3lEZ1pUN050NTVDUzJWQk5nQUYtY0hUZ0djRjcyTGlrd0Q0UmdkaW1FeVJtRHBrc2VwSGtHNDdNX05yaWkxSERfano1YWpBaFpCZ19OSmlYZFB3blpmWUU5TVg3dW9Tc1RxWmlMRWQ4LWE3OUlXcXl3?oc=5",
+              "pubDate": "2026-12-20T02:53:27.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "four-arrested-in-florida-shooting-killing-camper"
+        },
+        {
+          "representativeTitle": "Governor Vetoes Strict Algorithmic Pricing Ban",
+          "sources": [
+            "Washington Post",
+            "Google Stocks"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
+              "pubDate": "2026-12-19T21:32:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlV5QWVLYmhVV1hEbzhOYzR2Um1rdVpmaXVMSXI4NTRQdVNZdUV5ZzZkUi1wbkpVM2pzSjVrT0EzTnVYWl84ZWdHalN5bU5lZksxV2JkcGxSejlZaGJsVWVZWkFVa0Q0RVY1dU1RQW40dm0tbFd3aGtXN0hZcTd2ZFhiYUc0SEJhTzhHZTN6MGFSZ25iUTRJVzZnS2VFbmozZ01yQjNXVU1tQ0gySnpZ?oc=5",
+              "pubDate": "2026-12-20T02:04:06.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "governor-vetoes-strict-algorithmic-pricing-ban"
+        },
+        {
           "representativeTitle": "Politician Demands End to Unauthorised Lords Briefings",
           "sources": [
             "The Guardian",
@@ -948,6 +878,88 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 55,
           "slug": "politician-demands-end-to-unauthorised-lords-briefings"
+        },
+        {
+          "representativeTitle": "Supreme Court Rules Random Stops Are Discriminatory Practice",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+              "pubDate": "2026-12-20T01:07:41.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "supreme-court-rules-random-stops-are-discriminatory-practice"
+        },
+        {
+          "representativeTitle": "First Lady Dismisses Epstein Allegations Made By Republican",
+          "sources": [
+            "BBC World",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T20:38:17.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
+              "pubDate": "2026-12-19T21:05:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "first-lady-dismisses-epstein-allegations-made-by-republican"
+        },
+        {
+          "representativeTitle": "Supreme Court clashes with DOJ over leaked documents",
+          "sources": [
+            "Fox News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+              "pubDate": "2026-12-19T22:05:18.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHN6MW1KTVA3cnNEaTRvX3BWZURoQm9EU3QwUU4xc19RdHVDaW5JalItSGRYLW41dndTMS1jUjB4dUFPWDRHUS1CVVhZZTFfU2tXLUpZUFplQWhITVcwN0drM2V0YXhGMmRNa2JrbWhoaHN2Wmd4c25GQkNHck1fOHpILW9nSE5iWGfSAY8BQVVfeXFMT3k3Rlh1ekdRU1ZEakpUVmVBZWFjclo2RnJkRVdTQ01pTmpMal9uY3hIRkNlOGJIVHN2UzFtMi1KSEVVLXF1WFZPb3lmY29BVjRacFFSdi1lbm1HRnA3elZXOHIxMGE1YWpKZjItaVA5TWZsRV94enhLTXowRmNVeWc3U1lkNzBFbmd4V0pBYzA?oc=5",
+              "pubDate": "2026-12-19T22:18:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "supreme-court-clashes-with-doj-over-leaked-documents"
         },
         {
           "representativeTitle": "Vance faces backlash amid 2028 political maneuvering",
@@ -994,26 +1006,26 @@ export const newsData = {
           "slug": "faa-whistleblower-cites-ai-confusion-for-controllers"
         },
         {
-          "representativeTitle": "Vance delivers populist speech at Turning Point event",
+          "representativeTitle": "Family Shares Home With Young Offenders Locally",
           "sources": [
-            "The Guardian"
+            "BBC World"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-              "pubDate": "2026-12-19T22:38:37.000Z",
+              "title": "This family share a home with young offenders",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-20T00:49:44.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "US",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "vance-delivers-populist-speech-at-turning-point-event"
+          "slug": "family-shares-home-with-young-offenders-locally"
         },
         {
           "representativeTitle": "Critics challenge plan to delete police abuse records",
@@ -1038,36 +1050,6 @@ export const newsData = {
           "slug": "critics-challenge-plan-to-delete-police-abuse-records"
         },
         {
-          "representativeTitle": "Politician Targets Somali Refugees With Deportation Threat",
-          "sources": [
-            "NPR",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-              "pubDate": "2026-12-19T21:00:36.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
-              "pubDate": "2026-12-19T21:00:36.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "politician-targets-somali-refugees-with-deportation-threat"
-        },
-        {
           "representativeTitle": "Hochul Veto Supports NYC Surveillance Pricing Ban",
           "sources": [
             "TechCrunch"
@@ -1090,138 +1072,56 @@ export const newsData = {
           "slug": "hochul-veto-supports-nyc-surveillance-pricing-ban"
         },
         {
-          "representativeTitle": "Rochester Sues Trump Over Lake Ontario Renaming Dispute",
+          "representativeTitle": "DOT warns travelers about impending storm travel risks",
           "sources": [
-            "NY Times",
+            "NPR",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-              "pubDate": "2026-12-19T16:52:54.000Z",
-              "tier": 1
+              "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+              "pubDate": "2026-12-19T22:31:42.000Z",
+              "tier": 2
             },
             {
-              "title": "Rochester, Monroe County sue Trump over 'Lake America' name change",
+              "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2taS3VYSFJEejd4SS1hSDBzUW5EaFozb2huV05aWWh0aHVWM0pZWkRtNjR5TkxKdE9NQTFVMHplY25ieFJNVDFMODgzdGZ1eDZJOUZPNWN3aE4wc1liWXFhNlFMU3JySjRhYlRadkJfRWdHZjFJTzkzNjNEVHA5TTZjNVNPS1pqNmhFREFGWDN4SWZ1ek5EeVNCbEFnTFRpejBhRDB0cFFScndqQkF0Sjk5cEFBbEtDTy0xMVhabzQza2dCaFBJWmxn?oc=5",
-              "pubDate": "2026-12-19T14:08:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5",
+              "pubDate": "2026-12-19T22:31:42.000Z",
               "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "dot-warns-travelers-about-impending-storm-travel-risks"
+        },
+        {
+          "representativeTitle": "Visa status questioned amid political scrutiny.",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Denials climb for ‘Einstein visa’ that Melania Trump used",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
+              "pubDate": "2026-12-19T22:35:03.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
           "relevance_score": 5,
-          "importance": 45,
-          "slug": "rochester-sues-trump-over-lake-ontario-renaming-dispute"
-        },
-        {
-          "representativeTitle": "Man Sentenced Decades for Killing Healthcare CEO",
-          "sources": [
-            "BBC US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-18T23:54:54.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME1KNnB3MHUwQ1ItU1pPelZnZUxDeWtwTVNibUtsbmNtR2lSWXVYYjllNVBDUjhCUFJQQjN0V1IxcjRKWlVFNGJpVjZLckFjNzhVYjR2SGdrSDdnZEVLWjR3UFhORzNLS2ZYQ1hvXzlraGd5dHFHY0k4dWZONHJmdTFwOG9XVnRLYl9GT3hRMjZpY0NUS2NTd204Q1RMN1lWSTRzRVRMcG5WZHNQbktickpFcDNUTWpTSDBBcjBhMA?oc=5",
-              "pubDate": "2026-12-19T06:45:39.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "man-sentenced-decades-for-killing-healthcare-ceo"
-        },
-        {
-          "representativeTitle": "Storm threatens travel across Eastern U.S. region",
-          "sources": [
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
-              "pubDate": "2026-12-19T19:38:28.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
-              "pubDate": "2026-12-19T19:06:56.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "storm-threatens-travel-across-eastern-us-region"
-        },
-        {
-          "representativeTitle": "First Lady Dismisses Epstein Allegations Against Republican",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T20:38:17.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "first-lady-dismisses-epstein-allegations-against-republican"
-        },
-        {
-          "representativeTitle": "Supreme Court clashes with DOJ over leak probe",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
-              "pubDate": "2026-12-19T22:05:18.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "supreme-court-clashes-with-doj-over-leak-probe"
+          "importance": 40,
+          "slug": "visa-status-questioned-amid-political-scrutiny"
         },
         {
           "representativeTitle": "Road Rage Shooting Claims Life in San Francisco",
@@ -1254,102 +1154,6 @@ export const newsData = {
           "slug": "road-rage-shooting-claims-life-in-san-francisco"
         },
         {
-          "representativeTitle": "Soldier Convicted of Fraud Over Political Bets",
-          "sources": [
-            "BBC US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-19T00:12:39.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-              "pubDate": "2026-12-19T01:20:26.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "soldier-convicted-of-fraud-over-political-bets"
-        },
-        {
-          "representativeTitle": "Four arrested in Florida shooting killing camper",
-          "sources": [
-            "Google US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Four men arrested in connection with shooting that killed Florida camper",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODEySjVzSElZZnZUamtxZVhlS01HSWxoUEx5ZjcySkRJcmE1RFJpZjM2NUV4Uy1KWjBUV0h6U2F2b1poWnVrejRuZ3lEZ1pUN050NTVDUzJWQk5nQUYtY0hUZ0djRjcyTGlrd0Q0UmdkaW1FeVJtRHBrc2VwSGtHNDdNX05yaWkxSERfano1YWpBaFpCZ19OSmlYZFB3blpmWUU5TVg3dW9Tc1RxWmlMRWQ4LWE3OUlXcXl3?oc=5",
-              "pubDate": "2026-12-19T21:55:38.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "four-arrested-in-florida-shooting-killing-camper"
-        },
-        {
-          "representativeTitle": "Officer Wounded Near Air Force Academy; Suspect Killed",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead",
-              "pubDate": "2026-12-19T21:40:06.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "officer-wounded-near-air-force-academy-suspect-killed"
-        },
-        {
-          "representativeTitle": "FBI Director Vows Crackdown on Subway Violence",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help",
-              "pubDate": "2026-12-19T21:24:26.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "fbi-director-vows-crackdown-on-subway-violence"
-        },
-        {
           "representativeTitle": "Border Data Exposures Concern More Than Stars",
           "sources": [
             "Wired"
@@ -1370,6 +1174,28 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "border-data-exposures-concern-more-than-stars"
+        },
+        {
+          "representativeTitle": "Rochester Sues Trump Over Lake Ontario Renaming Dispute",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+              "pubDate": "2026-12-19T16:52:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "rochester-sues-trump-over-lake-ontario-renaming-dispute"
         }
       ]
     },
@@ -1403,6 +1229,28 @@ export const newsData = {
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Hong Kong IPO Boom Slows Amid Waiting Deal Backlog",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+              "pubDate": "2026-12-20T01:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "hong-kong-ipo-boom-slows-amid-waiting-deal-backlog"
+        },
         {
           "representativeTitle": "AI Debt Fuels Hedge Funds' Growing Market Influence",
           "sources": [
@@ -1448,6 +1296,28 @@ export const newsData = {
           "slug": "strategies-for-revitalizing-struggling-urban-economies-now"
         },
         {
+          "representativeTitle": "Japan plans revival of small options trading market",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+              "pubDate": "2026-12-20T00:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "japan-plans-revival-of-small-options-trading-market"
+        },
+        {
           "representativeTitle": "Gensler Predicts Office Demand Rebound By 2027",
           "sources": [
             "Bloomberg Markets"
@@ -1470,26 +1340,26 @@ export const newsData = {
           "slug": "gensler-predicts-office-demand-rebound-by-2027"
         },
         {
-          "representativeTitle": "American Breweries Face Decline After Boom Years",
+          "representativeTitle": "DOT Forecasts Busiest Holiday Air Travel Season Ahead",
           "sources": [
-            "Washington Post"
+            "ABC News Top"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "After years of booming business, America’s breweries are tapped out",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/19/after-years-booming-business-americas-breweries-are-tapped-out/",
-              "pubDate": "2026-12-19T11:00:00.000Z",
-              "tier": 1
+              "title": "WATCH:  DOT expects busiest holiday air travel season in 20 years",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/video/139061427/",
+              "pubDate": "2026-12-20T01:51:21.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "american-breweries-face-decline-after-boom-years"
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "dot-forecasts-busiest-holiday-air-travel-season-ahead"
         },
         {
           "representativeTitle": "Advising investors to adopt value-based thinking",
@@ -1541,33 +1411,56 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "AI Amplifies Policing Injustice, Study Warns",
+          "representativeTitle": "Australia faces ongoing, persistent cyber-attack threat.",
           "sources": [
-            "Phys.org"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "AI amplifies injustice already embedded in policing, study argues",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
-              "pubDate": "2026-12-19T17:30:01.000Z",
-              "tier": 2
+              "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+              "pubDate": "2026-12-20T02:27:23.000Z",
+              "tier": 1
             }
           ],
-          "ingestionCategory": "Science",
+          "ingestionCategory": "World",
           "aiCategory": "Technology",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "ai-amplifies-policing-injustice-study-warns"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "australia-faces-ongoing-persistent-cyber-attack-threat"
+        },
+        {
+          "representativeTitle": "Major Australian Entities Hit By Cyber Attacks",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+              "pubDate": "2026-12-20T00:29:45.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "major-australian-entities-hit-by-cyber-attacks"
         },
         {
           "representativeTitle": "Phone Feature Aims to Alleviate Motion Sickness Symptoms",
           "sources": [
-            "Wired"
+            "Wired",
+            "Google Tech"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
@@ -1575,13 +1468,20 @@ export const newsData = {
               "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
               "pubDate": "2026-12-19T12:00:00.000Z",
               "tier": 1
+            },
+            {
+              "title": "Your Phone Now Comes With a Feature to Cure Your Car Sickness",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWpCd0dfTVBXVlZfOElaV0sxVjhXNWV6bHZiazgxU0FocU81NDNjTkM0ZjBPSGJyaHhyTWppdlVUY0ZKR2Y3ckRzcUtsakgzSEp0dVBlV00xZUFwT0VuczFwQjZjcmF1R2pnckNxcnpjMHlSa2lJQjBldmlONGs4TS15RHQtTEt5dEpFRkI5MEd1ZjMwdHltQQ?oc=5",
+              "pubDate": "2026-12-19T12:00:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
           "sentiment": 0.4,
           "relevance_score": 6,
-          "importance": 45,
+          "importance": 50,
           "slug": "phone-feature-aims-to-alleviate-motion-sickness-symptoms"
         },
         {
@@ -1627,34 +1527,42 @@ export const newsData = {
           "relevance_score": 3,
           "importance": 30,
           "slug": "mini-reader-praised-but-distraction-noted-by-review"
-        },
-        {
-          "representativeTitle": "Widespread Cyberattacks Cause Corporate Panic Among CEOs",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-19T02:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "widespread-cyberattacks-cause-corporate-panic-among-ceos"
         }
       ]
     },
     {
       "name": "Science",
       "children": [
+        {
+          "representativeTitle": "Sydney Hosts 2027 Earthshot Prize for Climate Action",
+          "sources": [
+            "BBC World",
+            "The Guardian"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-19T13:01:23.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+              "pubDate": "2026-12-19T23:39:51.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "sydney-hosts-2027-earthshot-prize-for-climate-action"
+        },
         {
           "representativeTitle": "Cosmological Survey Finds Missing Elements in Universe",
           "sources": [
@@ -1693,26 +1601,56 @@ export const newsData = {
           "slug": "cosmological-survey-finds-missing-elements-in-universe"
         },
         {
-          "representativeTitle": "New Diabetes Therapy Begins First Human Trials",
+          "representativeTitle": "Roman Telescope Images Reveal Promising Astronomical Discoveries",
           "sources": [
-            "Washington Post"
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "First images from Roman telescope foretell bright future",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+              "pubDate": "2026-12-19T20:00:02.000Z",
+              "tier": 2
+            },
+            {
+              "title": "First images from Roman telescope foretell bright future",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
+              "pubDate": "2026-12-19T20:00:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "roman-telescope-images-reveal-promising-astronomical-discoveries"
+        },
+        {
+          "representativeTitle": "Oxygenation perspective suggests survival, not thriving.",
+          "sources": [
+            "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Radical new therapy for Type 1 diabetes gets its first human test",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/",
-              "pubDate": "2026-12-19T10:00:00.000Z",
-              "tier": 1
+              "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+              "pubDate": "2026-12-19T23:20:02.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Science",
           "aiCategory": "Science",
-          "sentiment": 0.4,
+          "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 55,
-          "slug": "new-diabetes-therapy-begins-first-human-trials"
+          "importance": 45,
+          "slug": "oxygenation-perspective-suggests-survival-not-thriving"
         },
         {
           "representativeTitle": "Gravitational Waves Unveil Secrets of Black Holes",
@@ -1737,17 +1675,17 @@ export const newsData = {
           "slug": "gravitational-waves-unveil-secrets-of-black-holes"
         },
         {
-          "representativeTitle": "Roman Telescope Images Reveal Promising Astronomical Discoveries",
+          "representativeTitle": "Physicists model invisibility using electromagnetic fields.",
           "sources": [
-            "Phys.org"
+            "Google Science"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "First images from Roman telescope foretell bright future",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-              "pubDate": "2026-12-19T20:00:02.000Z",
+              "title": "Physicists Calculate Electromagnetic Fields That Make Objects Invisible Without a Cloak",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhmOHhoUEl3cXd3eGJjZ0dfQ2JSbzRzd3BlaVBuS1lQbDBYYjMxbi1nZmZ0a01qUndWc3FoTmxRRkw5NmFPOGJ4bGtfcl8xd0ZTY2J3eE1xc1hKeUVxN0phTUxzZ2hScF9BdjRsNEt4MW1yNnRLNTdkQ2xtYUptMjVoa2E2ckMzVnZabjN6cE45czc1ZUNERGNmRWJVUVIzNG5oOGZBYVpqMGxaX0pJ?oc=5",
+              "pubDate": "2026-12-19T21:15:10.000Z",
               "tier": 2
             }
           ],
@@ -1756,7 +1694,7 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 8,
           "importance": 45,
-          "slug": "roman-telescope-images-reveal-promising-astronomical-discoveries"
+          "slug": "physicists-model-invisibility-using-electromagnetic-fields"
         },
         {
           "representativeTitle": "Cleaner fuels may worsen planetary warming effects",
@@ -1779,6 +1717,36 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 45,
           "slug": "cleaner-fuels-may-worsen-planetary-warming-effects"
+        },
+        {
+          "representativeTitle": "Footwear linked to arthritis risk in wealthy Dutch",
+          "sources": [
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html",
+              "pubDate": "2026-12-19T15:20:01.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cWd4MXVWVW51X0hfREJJMDU2am0xR0ZzdVVXUE9YQ2NvUk1MbXFvZkdhTl9hSjg1M2E0dVRTQktZckc4aThqd3hscjA3ZlFzbjItVjhwVVkzM0g1clo3bzA5eFV0U0d1d3p1Ti1Bc181clZiamNhWGln?oc=5",
+              "pubDate": "2026-12-19T15:20:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 4,
+          "importance": 30,
+          "slug": "footwear-linked-to-arthritis-risk-in-wealthy-dutch"
         }
       ]
     }
