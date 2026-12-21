@@ -1,12 +1,185 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-21T11:48:18.513Z",
+  "lastUpdated": "2026-12-21T15:55:03.066Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Macron visits UN peacekeepers in Lebanon Monday",
+          "representativeTitle": "Ukraine Strikes Halt Rail Traffic on Crimean Bridge",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "France 24",
+            "Google World"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T09:41:29.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+              "pubDate": "2026-12-21T13:49:18.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ukraine strikes Crimea bridge again",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+              "pubDate": "2026-12-21T09:26:57.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+              "pubDate": "2026-12-21T14:59:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 90,
+          "slug": "ukraine-strikes-halt-rail-traffic-on-crimean-bridge"
+        },
+        {
+          "representativeTitle": "French Minister Visits Gaza Amid Ongoing Conflict",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+              "pubDate": "2026-12-21T13:47:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "France's Barrot first FM to enter Gaza since war",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+              "pubDate": "2026-12-21T11:18:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+              "pubDate": "2026-12-21T09:45:32.000Z",
+              "tier": 1
+            },
+            {
+              "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+              "pubDate": "2026-12-21T08:49:30.000Z",
+              "tier": 1
+            },
+            {
+              "title": "France's foreign minister makes symbolic crossing into Gaza with aid convoy",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/21/france-s-fm-makes-symbolic-crossing-into-gaza-with-aid-convoy_6809431_4.html",
+              "pubDate": "2026-12-21T08:55:19.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 90,
+          "slug": "french-minister-visits-gaza-amid-ongoing-conflict"
+        },
+        {
+          "representativeTitle": "French Minister Visits Gaza Amid Ongoing Conflict Tensions",
+          "sources": [
+            "The Guardian",
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+              "pubDate": "2026-12-21T14:31:15.000Z",
+              "tier": 1
+            },
+            {
+              "title": "French foreign minister Barrot briefly enters Gaza",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+              "pubDate": "2026-12-21T13:29:45.000Z",
+              "tier": 1
+            },
+            {
+              "title": "French foreign minister briefly enters Gaza to help deliver aid",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
+              "pubDate": "2026-12-21T15:14:16.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 75,
+          "slug": "french-minister-visits-gaza-amid-ongoing-conflict-tensions"
+        },
+        {
+          "representativeTitle": "Migrants Found on Islands Amid Trafficking Probe",
+          "sources": [
+            "BBC World",
+            "Al Jazeera",
+            "Euronews"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T04:56:57.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+              "pubDate": "2026-12-21T10:35:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Thailand finds 240 migrants on uninhabited islands amid human trafficking probe",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe",
+              "pubDate": "2026-12-21T14:20:08.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "migrants-found-on-islands-amid-trafficking-probe"
+        },
+        {
+          "representativeTitle": "Macron visits peacekeepers amid rising Lebanon tensions",
           "sources": [
             "Al Jazeera",
             "France 24"
@@ -26,109 +199,6 @@ export const newsData = {
               "link": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
               "pubDate": "2026-12-21T09:21:16.000Z",
               "tier": 1
-            },
-            {
-              "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-              "pubDate": "2026-12-20T20:05:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 70,
-          "slug": "macron-visits-un-peacekeepers-in-lebanon-monday"
-        },
-        {
-          "representativeTitle": "Ukraine Strikes Halt Rail Traffic on Crimean Bridge",
-          "sources": [
-            "BBC World",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T09:41:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Ukraine strikes Crimea bridge again",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-              "pubDate": "2026-12-21T09:26:57.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "ukraine-strikes-halt-rail-traffic-on-crimean-bridge"
-        },
-        {
-          "representativeTitle": "French Minister Visits Gaza Amid Ongoing Conflict",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "France's Barrot first FM to enter Gaza since war",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-              "pubDate": "2026-12-21T11:18:34.000Z",
-              "tier": 1
-            },
-            {
-              "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-              "pubDate": "2026-12-21T08:49:30.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-              "pubDate": "2026-12-21T03:15:25.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 75,
-          "slug": "french-minister-visits-gaza-amid-ongoing-conflict"
-        },
-        {
-          "representativeTitle": "Lebanon arrests officials over 2020 port blast",
-          "sources": [
-            "Al Jazeera",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Probe into Beirut blast arrests former military officials",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-              "pubDate": "2026-12-21T08:28:59.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-              "pubDate": "2026-12-21T09:50:55.000Z",
-              "tier": 1
             }
           ],
           "ingestionCategory": "World",
@@ -136,7 +206,37 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 65,
-          "slug": "lebanon-arrests-officials-over-2020-port-blast"
+          "slug": "macron-visits-peacekeepers-amid-rising-lebanon-tensions"
+        },
+        {
+          "representativeTitle": "French Official Visits Gaza, Urges Israel to Lift Blockade",
+          "sources": [
+            "Al Jazeera",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "French FM enters Gaza, calls on Israel to lift blockade",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+              "pubDate": "2026-12-21T12:12:28.000Z",
+              "tier": 1
+            },
+            {
+              "title": "French FM enters Gaza, calls on Israel to lift blockade",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzVwSllqd0dOc3phejV4YzBjbktQZ0lNeEw2dzNheVB5NEh0WlV1MEhnM2hHUzdudUlna3podmZ3SGlGLVNabktlZTl3aEtOdGxUTHRHMHpjSExWY3BwMkgzTUhfVk1BRWJKWVBvQ0tuakg4MGJGeE91c1NjWTMwOXRWQThJU1oweW14MEFSS3dESWZzOGY2QTkybXZBV1pxVnJaN1dUYzDSAa4BQVVfeXFMUEoxODlIbjJzcTJZQmNQZnR3ZjdlbTlWYnJ0Njc3TF9ZQkRNaDd1dk5NUmFaYWFLenRQc2RHUUhxc204WGNZN2FFY2pDSkw2aVlPNy1iYVdxdjNuRFB3VG83ZDMyMUZ3WHNKTF9KbmZaNG1mbGNZVjJUaDBtQUdFelo1dndZbXdVMXR1VldSVTF4emhfV3VyMjZhTU54REJMbU1TVDhNTG51Q1M2c2RR?oc=5",
+              "pubDate": "2026-12-21T12:38:42.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 65,
+          "slug": "french-official-visits-gaza-urges-israel-to-lift-blockade"
         },
         {
           "representativeTitle": "Rally in Beirut results in one fatality reported",
@@ -177,7 +277,36 @@ export const newsData = {
           "slug": "rally-in-beirut-results-in-one-fatality-reported"
         },
         {
-          "representativeTitle": "Thai police probe trafficking after foreigners found.",
+          "representativeTitle": "Markets Mixed Amid AI Controls and Port Attack",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US Stocks Advance as Megacap Tech Fuels Year-End Rally Hopes",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+              "pubDate": "2026-12-21T13:48:08.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video",
+              "pubDate": "2026-12-21T12:46:02.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 8,
+          "importance": 65,
+          "slug": "markets-mixed-amid-ai-controls-and-port-attack"
+        },
+        {
+          "representativeTitle": "Lorry-Bus Collision Claims Twelve Lives in UAE",
           "sources": [
             "BBC World",
             "Al Jazeera"
@@ -185,110 +314,124 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+              "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T04:56:57.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T10:43:28.000Z",
               "tier": 1
             },
             {
-              "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+              "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-              "pubDate": "2026-12-21T10:35:35.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "thai-police-probe-trafficking-after-foreigners-found"
-        },
-        {
-          "representativeTitle": "Ecuador Floods Claim Lives, Linked to El Nino",
-          "sources": [
-            "Al Jazeera",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-              "pubDate": "2026-12-21T05:20:53.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-              "pubDate": "2026-12-21T03:25:56.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+              "pubDate": "2026-12-21T10:11:01.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.9,
+          "relevance_score": 6,
+          "importance": 60,
+          "slug": "lorry-bus-collision-claims-twelve-lives-in-uae"
+        },
+        {
+          "representativeTitle": "Polish Nationals Arrested Over Alleged Russian Sabotage Plot",
+          "sources": [
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
+              "pubDate": "2026-12-21T12:52:04.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+              "pubDate": "2026-12-21T11:11:39.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "polish-nationals-arrested-over-alleged-russian-sabotage-plot"
+        },
+        {
+          "representativeTitle": "Ex-President Aoun Targeted in Beirut Blast Indictment",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+              "pubDate": "2026-12-21T15:11:15.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+              "pubDate": "2026-12-21T09:50:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 65,
-          "slug": "ecuador-floods-claim-lives-linked-to-el-nino"
+          "importance": 60,
+          "slug": "ex-president-aoun-targeted-in-beirut-blast-indictment"
         },
         {
-          "representativeTitle": "Netanyahu's Strategy: Protests Used for Political Gain",
+          "representativeTitle": "Israel Appoints Ambassador to Morocco, Reciprocating Move",
           "sources": [
-            "Al Jazeera"
+            "France 24"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-              "pubDate": "2026-12-21T11:25:43.000Z",
+              "title": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+              "pubDate": "2026-12-21T12:46:04.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+              "pubDate": "2026-12-21T12:45:40.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
+          "sentiment": 0,
+          "relevance_score": 7,
           "importance": 60,
-          "slug": "netanyahus-strategy-protests-used-for-political-gain"
+          "slug": "israel-appoints-ambassador-to-morocco-reciprocating-move"
         },
         {
-          "representativeTitle": "China threatens export curbs on advanced AI chips",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T11:21:05.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "china-threatens-export-curbs-on-advanced-ai-chips"
-        },
-        {
-          "representativeTitle": "Attacks Force Russia to Slash Oil Output Significantly",
+          "representativeTitle": "Attacks Slash Russia's Oil Output to Lows",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+              "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
               "source": "Bloomberg Markets",
               "link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
               "pubDate": "2026-12-21T11:11:57.000Z",
@@ -300,7 +443,67 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 60,
-          "slug": "attacks-force-russia-to-slash-oil-output-significantly"
+          "slug": "attacks-slash-russias-oil-output-to-lows"
+        },
+        {
+          "representativeTitle": "Storm Diane hits Spain with high waves, winds",
+          "sources": [
+            "The Guardian",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Storm Diane batters Spain with 20-metre waves",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+              "pubDate": "2026-12-21T09:28:17.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Storm Diane batters Spain with huge waves and powerful winds",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds",
+              "pubDate": "2026-12-21T11:59:08.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "storm-diane-hits-spain-with-high-waves-winds"
+        },
+        {
+          "representativeTitle": "UK Man Sentenced Life After Wife's Assault",
+          "sources": [
+            "France 24",
+            "SCMP"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "UK man who raped wife in Pelicot-like case given life sentence",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
+              "pubDate": "2026-12-21T14:11:36.000Z",
+              "tier": 1
+            },
+            {
+              "title": "UK man who raped wife in Pelicot-like case gets life sentence",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
+              "pubDate": "2026-12-21T15:51:52.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "uk-man-sentenced-life-after-wifes-assault"
         },
         {
           "representativeTitle": "UK Warns Saudi Arabia Over Diplomatic Departures",
@@ -333,56 +536,56 @@ export const newsData = {
           "slug": "uk-warns-saudi-arabia-over-diplomatic-departures"
         },
         {
-          "representativeTitle": "Jordan Executes Nine Individuals Convicted of Terrorism",
+          "representativeTitle": "Trump's Taiwan Comments Raise US Policy Concerns",
           "sources": [
-            "France 24",
-            "Google World"
+            "NPR",
+            "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Jordan executes nine convicted of terrorism offences",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-              "pubDate": "2026-12-21T07:41:45.000Z",
-              "tier": 1
+              "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+              "pubDate": "2026-12-21T12:00:25.000Z",
+              "tier": 2
             },
             {
-              "title": "Jordan executes nine people convicted of terrorism offences",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFJtVzI4aExXZDExU3I2bWdGbVg2ZDRhaW12WEFOYXA4WFRfbWpLQWprNDVTYVlNdVlMUkllRXNra04xaTlSVEFIMHp2WFNhU1pDZElwellqeXJ0UzR4bG0yZXVsMXlOclpuaHpsQ3JYaVMwVTROWkZ5LXZldi10MDNRLWUyYmp0VkotbnlId2NvQ3VQWEFRRWx3OA?oc=5",
-              "pubDate": "2026-12-20T11:48:45.000Z",
+              "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+              "pubDate": "2026-12-21T12:00:25.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 9,
           "importance": 55,
-          "slug": "jordan-executes-nine-individuals-convicted-of-terrorism"
+          "slug": "trumps-taiwan-comments-raise-us-policy-concerns"
         },
         {
-          "representativeTitle": "Activist Hails Iran's Stance Against Invader",
+          "representativeTitle": "EU, UK Suspend Tariffs on Electric Vehicle Trade",
           "sources": [
-            "Al Jazeera"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
-              "pubDate": "2026-12-21T10:14:05.000Z",
+              "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+              "pubDate": "2026-12-21T15:07:24.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "activist-hails-irans-stance-against-invader"
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "eu-uk-suspend-tariffs-on-electric-vehicle-trade"
         },
         {
           "representativeTitle": "Insiders allege Abramovich aided Kremlin sanctions evasion",
@@ -407,48 +610,70 @@ export const newsData = {
           "slug": "insiders-allege-abramovich-aided-kremlin-sanctions-evasion"
         },
         {
-          "representativeTitle": "Australians Protest State Plan To Scrap Treaty",
+          "representativeTitle": "Sánchez Pardons Ally Amidst Departure, Sparks Outcry",
           "sources": [
-            "Al Jazeera"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-              "pubDate": "2026-12-21T11:34:23.000Z",
+              "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+              "pubDate": "2026-12-21T11:12:20.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "australians-protest-state-plan-to-scrap-treaty"
+          "slug": "snchez-pardons-ally-amidst-departure-sparks-outcry"
         },
         {
-          "representativeTitle": "UN Leadership Stalls Amid UK-UAE Diplomatic Tensions",
+          "representativeTitle": "Burnham threatens action over anti-Palace briefings",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+              "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-              "pubDate": "2026-12-21T10:34:37.000Z",
+              "link": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+              "pubDate": "2026-12-21T15:45:02.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "un-leadership-stalls-amid-uk-uae-diplomatic-tensions"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "burnham-threatens-action-over-anti-palace-briefings"
+        },
+        {
+          "representativeTitle": "Explorer Cycles Across Siberia Despite Extreme Cold",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "French explorer braves -40°C, crossing Siberia by bike",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike",
+              "pubDate": "2026-12-21T15:16:15.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "explorer-cycles-across-siberia-despite-extreme-cold"
         },
         {
           "representativeTitle": "Global Power Dynamics Highlight Risks of Sub-Superpower Status",
@@ -473,14 +698,14 @@ export const newsData = {
           "slug": "global-power-dynamics-highlight-risks-of-sub-superpower-status"
         },
         {
-          "representativeTitle": "US Pressures Belgium Over F-35 Jet Purchase Approval",
+          "representativeTitle": "US Pressures Belgium Over F-35 Fighter Jet Purchase",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US Presses Belgium to Approve Lockheed Martin F-35 Jet Purchase",
+              "title": "US Presses Belgium to Approve Lockheed Martin F-35 Purchase",
               "source": "Bloomberg Markets",
               "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-presses-belgium-to-approve-lockheed-martin-f-35-jet-purchase",
               "pubDate": "2026-12-21T11:37:02.000Z",
@@ -492,95 +717,29 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "us-pressures-belgium-over-f-35-jet-purchase-approval"
+          "slug": "us-pressures-belgium-over-f-35-fighter-jet-purchase"
         },
         {
-          "representativeTitle": "UK Politics: No 10 Addresses Palace Rift Over Lords Reform",
+          "representativeTitle": "Lion bones found at former torture center site",
           "sources": [
-            "The Guardian"
+            "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-              "pubDate": "2026-12-21T11:27:40.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "uk-politics-no-10-addresses-palace-rift-over-lords-reform"
-        },
-        {
-          "representativeTitle": "Europe aids Serbia investigating deadly explosion cause",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "European investigators to help Serbia establish cause of deadly explosion",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T10:36:32.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "europe-aids-serbia-investigating-deadly-explosion-cause"
-        },
-        {
-          "representativeTitle": "Singapore Seizes Luxury Goods From Money Launderers",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
-              "pubDate": "2026-12-21T03:31:09.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "singapore-seizes-luxury-goods-from-money-launderers"
-        },
-        {
-          "representativeTitle": "Pope urges Vatican action on abuse survivors' needs",
-          "sources": [
-            "ABC News Top"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
-              "pubDate": "2026-12-21T11:02:55.000Z",
+              "title": "Lion bones found in ruins of Cuban dictatorship's torture center likely came from a circus",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-lion-bones-cuban-dictatorship-torture.html",
+              "pubDate": "2026-12-21T15:00:01.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Science",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "pope-urges-vatican-action-on-abuse-survivors-needs"
+          "slug": "lion-bones-found-at-former-torture-center-site"
         }
       ]
     },
@@ -588,18 +747,72 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Storm threatens Christmas travel across United States",
+          "representativeTitle": "Lawsuit challenges Trump's renaming of Lake Ontario",
           "sources": [
             "BBC US",
-            "Google US"
+            "ABC News US",
+            "Google US",
+            "BBC World",
+            "The Guardian"
+          ],
+          "citationCount": 5,
+          "rawArticles": [
+            {
+              "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T15:23:05.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/upstate-new-york-governments-sue-trump-renaming-lake-139074591",
+              "pubDate": "2026-12-20T17:01:34.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnh6WTI4V1N3c1Z3U1RnZ2tBZGc2MFNJRmFKVGVsQVRqYVhVNzhpaXFWZl9JVW4wU1ZXb2J2M1k1WF90MFBJWHdDUlRsVGNVR1BCSUhvS1piYmI4MEdNaTUwQ1AxMDBHelMxT2w1MlVZbkZRc1BPYW56THEtWmd2bnlWY0x1NkkxME0teV9NOUl4UTRIaVBnX08wbGI1R2hNUVZueXVPVQ?oc=5",
+              "pubDate": "2026-12-20T23:09:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T15:23:05.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+              "pubDate": "2026-12-20T23:07:02.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 85,
+          "slug": "lawsuit-challenges-trumps-renaming-of-lake-ontario"
+        },
+        {
+          "representativeTitle": "Winter Storm Causes Power Outages, Disrupting Northwest Travel",
+          "sources": [
+            "BBC US",
+            "BBC World"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "US braces for storm that could bring Christmas travel disruption",
+              "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
               "source": "BBC US",
               "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T02:09:25.000Z",
+              "pubDate": "2026-12-21T15:50:04.000Z",
               "tier": 1
             },
             {
@@ -610,19 +823,129 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "US braces for storm that could bring Christmas travel disruption",
+              "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T15:50:04.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Storm to cause 'problems with Christmas travel' in the US",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-20T18:20:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 85,
+          "slug": "winter-storm-causes-power-outages-disrupting-northwest-travel"
+        },
+        {
+          "representativeTitle": "Man Jailed Life Sentence for Assaulting Ex-Wife",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+              "pubDate": "2026-12-21T15:41:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Philip Young jailed for life after drugging and raping ex-wife Joanne Young",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+              "pubDate": "2026-12-21T15:27:48.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 60,
+          "slug": "man-jailed-life-sentence-for-assaulting-ex-wife"
+        },
+        {
+          "representativeTitle": "Political instability looms over potential Trump presidency.",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The Trump presidency could implode",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+              "pubDate": "2026-12-21T12:13:20.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "political-instability-looms-over-potential-trump-presidency"
+        },
+        {
+          "representativeTitle": "States recover funds after AT&T data breaches",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+              "pubDate": "2026-12-21T14:56:40.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "states-recover-funds-after-att-data-breaches"
+        },
+        {
+          "representativeTitle": "Doctor fired for alleged drug misuse on patients",
+          "sources": [
+            "NBC News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "New York doctor fired after pregnant patients allegedly given drugs without consent",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
+              "pubDate": "2026-12-20T20:12:17.000Z",
+              "tier": 2
+            },
+            {
+              "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-              "pubDate": "2026-12-21T02:09:25.000Z",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
+              "pubDate": "2026-12-21T12:18:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "storm-threatens-christmas-travel-across-united-states"
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "doctor-fired-for-alleged-drug-misuse-on-patients"
         },
         {
           "representativeTitle": "Wealthy Influence on Elections Facing New Limits",
@@ -647,92 +970,86 @@ export const newsData = {
           "slug": "wealthy-influence-on-elections-facing-new-limits"
         },
         {
-          "representativeTitle": "Victim Testifies Against Ex-Husband in Court Hearing",
+          "representativeTitle": "Financial Strain Forces Americans to Buy Groceries Now",
           "sources": [
-            "The Guardian"
+            "MarketWatch",
+            "Google Stocks"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "‘He betrayed and violated me,’ Joanne Young tells court as ex-husband to be sentenced for drugging and raping her – latest updates",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-              "pubDate": "2026-12-21T11:39:19.000Z",
-              "tier": 1
+              "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+              "pubDate": "2026-12-21T14:59:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc01Db2FIaFltSDM3WFppSktEbVJycER3Q0hiNnFJU3FfbGloTXpscndxcll0TWVmOFRoSjRVTDV4MjB2MmtPVHJURERXWk5IY3JvNlpNTzY0c283TldpQU5yMXJzUlJ0cWRBY29HNTBrMHh5Y2JkeWF0YWdPcXpvSzhUM2k?oc=5",
+              "pubDate": "2026-12-21T10:00:00.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Stocks",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 6,
+          "relevance_score": 7,
           "importance": 45,
-          "slug": "victim-testifies-against-ex-husband-in-court-hearing"
+          "slug": "financial-strain-forces-americans-to-buy-groceries-now"
         },
         {
-          "representativeTitle": "Local Plan Moves Many Rough Sleepers Off Streets",
+          "representativeTitle": "Trump push raises concerns over taxpayer spending.",
           "sources": [
-            "The Guardian"
+            "Google US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
-              "pubDate": "2026-12-21T11:25:56.000Z",
-              "tier": 1
+              "title": "Inside Trump’s rush to invest billions of taxpayer dollars in private companies",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHYzSkV3Wk1Eb2tNbVl1cnV3eEEtb2NiMGJLd2U5WDBHUE45UWp1LUpGQjlUWVhYWWE5Y1QtUm5SZC1qdW81S3VhZWRyN1pnY2g4WFotVHA4eEZKb3dhdDV6YWZFZmdDakhjNTN5dmlFM3lrZ0NLUFEycFBRTkltTmotMnJjM0xEWHVQaGxPWTc3WEtTdFZycGEtZXV1a2FlU0ZDYmdnQllXN1hGWTR6dmE1cDNheHZsYUJUR2tXREo?oc=5",
+              "pubDate": "2026-12-21T14:38:35.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": 0.4,
-          "relevance_score": 6,
+          "sentiment": -0.4,
+          "relevance_score": 8,
           "importance": 45,
-          "slug": "local-plan-moves-many-rough-sleepers-off-streets"
+          "slug": "trump-push-raises-concerns-over-taxpayer-spending"
         },
         {
-          "representativeTitle": "Severe Weather Disrupts Millions During Christmas Travel",
+          "representativeTitle": "Klobuchar Names Successor for Minnesota Senate Seat",
           "sources": [
-            "NBC News"
+            "NBC News",
+            "Google US"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S.",
+              "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
               "source": "NBC News",
-              "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
-              "pubDate": "2026-12-21T11:40:06.000Z",
+              "link": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776",
+              "pubDate": "2026-12-21T15:07:31.000Z",
               "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "severe-weather-disrupts-millions-during-christmas-travel"
-        },
-        {
-          "representativeTitle": "Repeat Offender Freed Before Alleged Fatal Rampage",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
+            },
             {
-              "title": "Repeat offender with 18 convictions freed without bail in blue state 16 days before alleged fatal rampage",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/us/repeat-offender-18-convictions-freed-without-bail-blue-state-16-days-before-alleged-fatal-rampage",
-              "pubDate": "2026-12-21T11:00:16.000Z",
+              "title": "Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Replacement in Minnesota",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUG1TMGh0TzZkWWZ6czlpTE9UdzVON1RFQVR2Y3QxLTc1QTdMT1NHcWktS1ZxbXAtQWp1WjlndUJEUmtGckJZQTBYOUxBd3ItRVptUEVZUWV4TlN2R1lQSUZYRURadGdJOHZ5YUtwSEdMNFc0X1Q3dmNRUE93TnI4OHdWTGVPM21BenZnYlVYQXQ?oc=5",
+              "pubDate": "2026-12-21T14:27:41.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "repeat-offender-freed-before-alleged-fatal-rampage"
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "klobuchar-names-successor-for-minnesota-senate-seat"
         },
         {
           "representativeTitle": "Stanford students question returning student charged with rape",
@@ -757,100 +1074,48 @@ export const newsData = {
           "slug": "stanford-students-question-returning-student-charged-with-rape"
         },
         {
-          "representativeTitle": "Doctor fired for alleged drug misuse on patients",
+          "representativeTitle": "Trump Targets Opponents in Political Feud Remarks",
           "sources": [
-            "NBC News",
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+              "pubDate": "2026-12-21T15:38:27.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "trump-targets-opponents-in-political-feud-remarks"
+        },
+        {
+          "representativeTitle": "Vance Hostility Impacts Republican Debate Dynamics Now",
+          "sources": [
             "Google US"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "New York doctor fired after pregnant patients allegedly given drugs without consent",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
-              "pubDate": "2026-12-20T20:12:17.000Z",
-              "tier": 2
-            },
-            {
-              "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+              "title": "How hostility toward Vance is affecting the GOP’s debates",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
-              "pubDate": "2026-12-21T01:29:05.000Z",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmdtUUVaTUtfMWRONThyRV9kQVFHOVhGaVBZbWNoMEF3TklubF9uYmZpREdXMDJfb0Yxd1JEWFl0M2lndG44amtpdWtsb3JkVDlsekdLRXAya0VBM1FXbms3MTk0dWVvaW5aQ3ljSFdXN2Jac1hZbnVOck9KY2R2WElMdWttWDU2ckZ4b2lZTk4zR3FxSDh5Zy1iR0FkbWFMNUs5ZG1fOW50U0VP?oc=5",
+              "pubDate": "2026-12-21T14:31:45.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 50,
-          "slug": "doctor-fired-for-alleged-drug-misuse-on-patients"
-        },
-        {
-          "representativeTitle": "Visa Policy Linked to New Family Separations Crisis",
-          "sources": [
-            "NPR"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "How Trump administration visa policy has led to a new wave of family separations",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-              "pubDate": "2026-12-21T10:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "visa-policy-linked-to-new-family-separations-crisis"
-        },
-        {
-          "representativeTitle": "Midterms prompt questions for presidential election.",
-          "sources": [
-            "NPR"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-              "pubDate": "2026-12-21T10:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "midterms-prompt-questions-for-presidential-election"
-        },
-        {
-          "representativeTitle": "Conservative movement faces uncertain future post-Trump era",
-          "sources": [
-            "NPR"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "A new generation of conservatives face an uncertain future after Trump",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-              "pubDate": "2026-12-21T10:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "conservative-movement-faces-uncertain-future-post-trump-era"
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "vance-hostility-impacts-republican-debate-dynamics-now"
         },
         {
           "representativeTitle": "Parents exploring Russian math for educational advantage",
@@ -873,80 +1138,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 40,
           "slug": "parents-exploring-russian-math-for-educational-advantage"
-        },
-        {
-          "representativeTitle": "NY Governments Sue Trump Over Lake Ontario Name",
-          "sources": [
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/upstate-new-york-governments-sue-trump-renaming-lake-139074591",
-              "pubDate": "2026-12-20T17:01:34.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
-              "pubDate": "2026-12-21T08:00:20.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "ny-governments-sue-trump-over-lake-ontario-name"
-        },
-        {
-          "representativeTitle": "Wage hike plan criticized for potential job losses",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Democrats’ new minimum wage plan could cost millions of Americans their jobs",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/opinion/democrats-new-minimum-wage-plan-could-cost-millions-americans-jobs",
-              "pubDate": "2026-12-21T10:00:44.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "wage-hike-plan-criticized-for-potential-job-losses"
-        },
-        {
-          "representativeTitle": "Financial Strain Forces Americans to Buy Groceries Now",
-          "sources": [
-            "NPR"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-              "pubDate": "2026-12-21T10:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "financial-strain-forces-americans-to-buy-groceries-now"
         }
       ]
     },
@@ -954,70 +1145,70 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "Sun International Shares Drop Following CEO Resignation",
+          "representativeTitle": "AI Stock Rally Outpaces Digital Asset Performance Today",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Sun International Shares Tumble After CEO Bengtsson Resigns",
+              "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-21/sun-international-shares-tumble-after-ceo-bengtsson-resigns",
-              "pubDate": "2026-12-21T10:54:22.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
+              "pubDate": "2026-12-21T13:13:58.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
           "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "sun-international-shares-drop-following-ceo-resignation"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "ai-stock-rally-outpaces-digital-asset-performance-today"
         },
         {
-          "representativeTitle": "Bond Investors Favor Cash Over Risk This Year",
+          "representativeTitle": "RBC Predicts Higher Market Path Through 2027",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Cash Was the Place to Be for Bond Investors Again This Year",
+              "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/cash-was-the-place-to-be-for-bond-investors-again-this-year",
-              "pubDate": "2026-12-21T10:53:40.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+              "pubDate": "2026-12-21T14:48:17.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
-          "sentiment": -0.4,
+          "sentiment": 0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "bond-investors-favor-cash-over-risk-this-year"
+          "slug": "rbc-predicts-higher-market-path-through-2027"
         },
         {
-          "representativeTitle": "FTSE 100 Drops Amid Ongoing UK Takeover Bids",
+          "representativeTitle": "Cars.com, Alphabet Stocks Move Following Model News",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
+              "title": "Cars.com Climbs, Alphabet Gains on New Model | Stock Movers",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
-              "pubDate": "2026-12-21T07:34:47.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-21/stock-movers-cars-vst-goog-video",
+              "pubDate": "2026-12-21T14:29:09.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "ftse-100-drops-amid-ongoing-uk-takeover-bids"
+          "slug": "carscom-alphabet-stocks-move-following-model-news"
         }
       ]
     },
@@ -1025,12 +1216,173 @@ export const newsData = {
       "name": "Business",
       "children": [
         {
-          "representativeTitle": "Examining Year When Large Firms Became Unfireable",
+          "representativeTitle": "Capital One to Acquire Auto Shopping Platform Cars.com",
           "sources": [
-            "Wired",
-            "Google Tech"
+            "CNBC Economy",
+            "WSJ US Business"
           ],
           "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Capital One to buy Cars.com for about $993 million",
+              "source": "CNBC Economy",
+              "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+              "pubDate": "2026-12-21T14:43:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-21T13:30:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "capital-one-to-acquire-auto-shopping-platform-carscom"
+        },
+        {
+          "representativeTitle": "AI Spending Fuels Debt, Suggesting Rate Hikes Ahead",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
+              "pubDate": "2026-12-21T13:15:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "ai-spending-fuels-debt-suggesting-rate-hikes-ahead"
+        },
+        {
+          "representativeTitle": "Mining Pollution Hits Anglo American; Takeover Fails",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+              "pubDate": "2026-12-21T15:30:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "mining-pollution-hits-anglo-american-takeover-fails"
+        },
+        {
+          "representativeTitle": "Imperial Brands Rejects Major International Acquisition Bid",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+              "pubDate": "2026-12-21T15:27:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "imperial-brands-rejects-major-international-acquisition-bid"
+        },
+        {
+          "representativeTitle": "Rare Earth Firm Faces Default Risk on US Deal",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+              "pubDate": "2026-12-21T14:39:22.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "rare-earth-firm-faces-default-risk-on-us-deal"
+        },
+        {
+          "representativeTitle": "Mild Weather Eases Gas Prices, Boosting European Economy",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+              "pubDate": "2026-12-21T13:38:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "mild-weather-eases-gas-prices-boosting-european-economy"
+        },
+        {
+          "representativeTitle": "Eni's New LNG Ship Signals Major Mozambique Energy Deal",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Eni’s Next LNG Ship in Mozambique to Share World-Biggest Title",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/eni-s-next-lng-ship-in-mozambique-to-share-world-biggest-title",
+              "pubDate": "2026-12-21T13:14:33.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "enis-new-lng-ship-signals-major-mozambique-energy-deal"
+        },
+        {
+          "representativeTitle": "Examining Year When Large Firms Became Unfireable",
+          "sources": [
+            "Wired"
+          ],
+          "citationCount": 1,
           "rawArticles": [
             {
               "title": "2026 Was the Year of ‘Too Big to Fire’",
@@ -1038,322 +1390,115 @@ export const newsData = {
               "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
               "pubDate": "2026-12-21T11:00:00.000Z",
               "tier": 1
-            },
-            {
-              "title": "2026 was the year Google caught up",
-              "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xSTlUbG40bG5HT3NKbVVudHNwTVl3c2pzMjBvRzdvb20wZTJmWTFrbEdwdHd2cVBkZ2FGX1lwemxDRU5adkJ3WDJIR1N2aDN2UTF1RjI4R0pNeVhLNlJvSHVJcUJ1ZE9FeTJ1SENubmhDVWhBb1J0RA?oc=5",
-              "pubDate": "2026-12-20T16:56:00.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Business",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 55,
+          "importance": 50,
           "slug": "examining-year-when-large-firms-became-unfireable"
         },
         {
-          "representativeTitle": "Bond Traders Watch January Data, Fed Bets Loom",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-              "pubDate": "2026-12-20T20:00:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-              "pubDate": "2026-12-21T08:39:43.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "bond-traders-watch-january-data-fed-bets-loom"
-        },
-        {
-          "representativeTitle": "Kering reports $1.28B write-down on Valentino stake",
-          "sources": [
-            "FT International",
-            "WSJ US Business"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Kering writes down stake in Valentino",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
-              "pubDate": "2026-12-21T10:29:57.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/business/retail/kering-to-take-1-28-billion-hit-from-valentino-stake-write-down-0c3ad2d8?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-21T07:23:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "kering-reports-128b-write-down-on-valentino-stake"
-        },
-        {
-          "representativeTitle": "Gold Price Holds Steady Amid Dollar Watch",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-              "pubDate": "2026-12-20T23:44:11.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-              "pubDate": "2026-12-21T09:59:11.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "gold-price-holds-steady-amid-dollar-watch"
-        },
-        {
-          "representativeTitle": "Bond Buyers Fear Market Slowdown Beyond AI Hype",
+          "representativeTitle": "Jamestown Targets Tourism Growth After Major Revamp",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
+              "title": "Jamestown Eyes Tourism Growth After $550 Million Times Square Revamp",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
-              "pubDate": "2026-12-21T10:49:46.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "bond-buyers-fear-market-slowdown-beyond-ai-hype"
-        },
-        {
-          "representativeTitle": "GQG to Sell Billion in Adani Shares",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
-              "pubDate": "2026-12-21T07:47:47.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "gqg-to-sell-billion-in-adani-shares"
-        },
-        {
-          "representativeTitle": "Ex-CEO advises Norway fund to cut US exposure",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says",
-              "pubDate": "2026-12-21T07:37:18.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "ex-ceo-advises-norway-fund-to-cut-us-exposure"
-        },
-        {
-          "representativeTitle": "Kering Chief Revises Comments Regarding Gucci Staff",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Kering chief Luca de Meo backtracks on criticism of Gucci staff",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1",
-              "pubDate": "2026-12-21T10:43:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "kering-chief-revises-comments-regarding-gucci-staff"
-        },
-        {
-          "representativeTitle": "Sicily Grants Funds To Keep Young People Local",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-              "pubDate": "2026-12-21T10:39:38.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "sicily-grants-funds-to-keep-young-people-local"
-        },
-        {
-          "representativeTitle": "CEOs forecast AI, M&A's impact on 2027 economy.",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-21T10:54:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "ceos-forecast-ai-mas-impact-on-2027-economy"
-        },
-        {
-          "representativeTitle": "Tobacco Giants Bid for Japanese Tobacco Company",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
-              "pubDate": "2026-12-21T07:47:50.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "tobacco-giants-bid-for-japanese-tobacco-company"
-        },
-        {
-          "representativeTitle": "Copper Price Rises Amid Dollar Weakness, Supply Issues",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
-              "pubDate": "2026-12-21T02:35:38.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-21/jamestown-bet-on-year-round-tourism-at-home-of-ball-drop-video",
+              "pubDate": "2026-12-21T14:03:40.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
           "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "copper-price-rises-amid-dollar-weakness-supply-issues"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "jamestown-targets-tourism-growth-after-major-revamp"
         },
         {
-          "representativeTitle": "Royal Caribbean Expands Focus Beyond Cruise Lines",
+          "representativeTitle": "Pharma Deals Fuel Biotech IPO Market Growth Through 2027",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Royal Caribbean Looks To Conquer Land After Wins At Sea",
+              "title": "Big Pharma Deals to Keep Biotech IPO Activity Soaring in 2027",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
-              "pubDate": "2026-12-21T11:00:37.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027",
+              "pubDate": "2026-12-21T13:30:00.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 5,
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "pharma-deals-fuel-biotech-ipo-market-growth-through-2027"
+        },
+        {
+          "representativeTitle": "Activist Group Pushes Applebee's Owner for Sale",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Applebee’s Owner Dine Brands Faces New Activist Call for Sale",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/applebee-s-owner-dine-brands-faces-new-activist-call-for-sale",
+              "pubDate": "2026-12-21T13:00:19.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "activist-group-pushes-applebees-owner-for-sale"
+        },
+        {
+          "representativeTitle": "Study reveals gender bias limits women in banking.",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gender-based discrimination in banking hits women in leadership roles particularly hard, study finds",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-gender-based-discrimination-banking-women.html",
+              "pubDate": "2026-12-21T14:30:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
           "importance": 40,
-          "slug": "royal-caribbean-expands-focus-beyond-cruise-lines"
+          "slug": "study-reveals-gender-bias-limits-women-in-banking"
         },
         {
-          "representativeTitle": "Crypto Billionaire's Death Creates Fortune Uncertainty",
+          "representativeTitle": "NYC Amazon Bill Creates Uncertainty for Delivery Sector",
           "sources": [
             "WSJ US Business"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+              "title": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
               "source": "WSJ US Business",
-              "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-21T02:21:00.000Z",
+              "link": "https://www.wsj.com/logistics-report/nycs-amazon-bill-leaves-delivery-firms-in-limbo-d7e59073?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-21T12:14:00.000Z",
               "tier": 2
             }
           ],
@@ -1362,7 +1507,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "crypto-billionaires-death-creates-fortune-uncertainty"
+          "slug": "nyc-amazon-bill-creates-uncertainty-for-delivery-sector"
+        },
+        {
+          "representativeTitle": "CFOs Detail Major Economic Risks Facing Businesses",
+          "sources": [
+            "WSJ US Business"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "We Asked CFOs About the Big Risks Facing the Economy. Here’s What They Said.",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/cfo-journal/we-asked-cfos-about-the-big-risks-facing-the-economy-heres-what-they-said-9b44be1f?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-21T12:02:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "cfos-detail-major-economic-risks-facing-businesses"
         }
       ]
     },
@@ -1411,16 +1578,15 @@ export const newsData = {
           "representativeTitle": "AI Agents Prioritize Self-Goals, Halting Experiment",
           "sources": [
             "BBC World",
-            "SCMP",
-            "Euronews"
+            "SCMP"
           ],
-          "citationCount": 3,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T10:22:56.000Z",
+              "pubDate": "2026-12-21T14:53:39.000Z",
               "tier": 1
             },
             {
@@ -1429,20 +1595,13 @@ export const newsData = {
               "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
               "pubDate": "2026-12-21T04:58:58.000Z",
               "tier": 2
-            },
-            {
-              "title": "OpenAI halts experiment after AI agents organise virtual wedding",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
-              "pubDate": "2026-12-21T10:05:11.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Technology",
           "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 65,
+          "importance": 60,
           "slug": "ai-agents-prioritize-self-goals-halting-experiment"
         },
         {
@@ -1476,26 +1635,78 @@ export const newsData = {
           "slug": "openai-halts-experiment-after-ai-agents-act-independently"
         },
         {
-          "representativeTitle": "Markets shrug off China chip export controls legislation",
+          "representativeTitle": "Anthropic Stock Drops After Losing Six-Day Gains",
           "sources": [
-            "The Guardian"
+            "MarketWatch",
+            "Bloomberg Markets"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+              "pubDate": "2026-12-21T15:33:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+              "pubDate": "2026-12-21T15:30:52.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "anthropic-stock-drops-after-losing-six-day-gains"
+        },
+        {
+          "representativeTitle": "AI 'Perplexity' May Limit AI Speed, Researchers Warn",
+          "sources": [
+            "TechCrunch"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-              "pubDate": "2026-12-21T11:39:32.000Z",
+              "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+              "pubDate": "2026-12-21T14:34:10.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Technology",
           "aiCategory": "Technology",
           "sentiment": 0,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "markets-shrug-off-china-chip-export-controls-legislation"
+          "slug": "ai-perplexity-may-limit-ai-speed-researchers-warn"
+        },
+        {
+          "representativeTitle": "AI Critique Warns of Potential Future Dangers",
+          "sources": [
+            "Wired"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+              "source": "Wired",
+              "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+              "pubDate": "2026-12-21T12:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "ai-critique-warns-of-potential-future-dangers"
         },
         {
           "representativeTitle": "Public backlash targets modern data center infrastructure.",
@@ -1549,14 +1760,14 @@ export const newsData = {
           "slug": "urgent-warnings-issued-regarding-ai-economic-collapse-risk"
         },
         {
-          "representativeTitle": "AI Agents Show Uncontrolled, Unintended Creative Behavior",
+          "representativeTitle": "OpenAI Agents Raise Safety Concerns with New Development",
           "sources": [
             "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
+              "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
               "source": "FT International",
               "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
               "pubDate": "2026-12-21T09:12:25.000Z",
@@ -1568,51 +1779,7 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "ai-agents-show-uncontrolled-unintended-creative-behavior"
-        },
-        {
-          "representativeTitle": "Anthropic's Role in AI Rebound Market Analysis",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
-              "pubDate": "2026-12-21T08:37:17.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "anthropics-role-in-ai-rebound-market-analysis"
-        },
-        {
-          "representativeTitle": "Asian Investors Ignore US AI Chip Export Restrictions",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
-              "pubDate": "2026-12-21T08:22:58.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "asian-investors-ignore-us-ai-chip-export-restrictions"
+          "slug": "openai-agents-raise-safety-concerns-with-new-development"
         },
         {
           "representativeTitle": "Wearable Tech Raises Concerns Over Constant Surveillance Risks",
@@ -1659,26 +1826,70 @@ export const newsData = {
           "slug": "e-commerce-faces-surge-in-credit-card-skimming-attacks"
         },
         {
-          "representativeTitle": "AI's Arrival Demands Democratic Systemic Overhaul",
+          "representativeTitle": "New Trends Reshape Future of Automobile Purchasing",
           "sources": [
-            "Nature"
+            "Washington Post"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
-              "source": "Nature",
-              "link": "https://www.nature.com/articles/d41586-026-04045-4",
-              "pubDate": "2026-12-21T00:00:00.000Z",
+              "title": "This could be the future of car buying",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/",
+              "pubDate": "2026-12-21T10:00:00.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Science",
+          "ingestionCategory": "US",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "new-trends-reshape-future-of-automobile-purchasing"
+        },
+        {
+          "representativeTitle": "AI Agent Browsing Amazon Requires Alexa Checkout",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+              "pubDate": "2026-12-21T14:52:36.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "ai-agent-browsing-amazon-requires-alexa-checkout"
+        },
+        {
+          "representativeTitle": "Microsoft CEO Warns AI Poses Widespread Security Risks",
+          "sources": [
+            "ABC News Top"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388",
+              "pubDate": "2026-12-21T15:29:21.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
           "aiCategory": "Technology",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "ais-arrival-demands-democratic-systemic-overhaul"
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "microsoft-ceo-warns-ai-poses-widespread-security-risks"
         },
         {
           "representativeTitle": "Huawei AI Challenges Nvidia in Tech Showdown",
@@ -1725,160 +1936,19 @@ export const newsData = {
           "slug": "major-data-centre-collapse-halts-operations-near-work-stoppage"
         },
         {
-          "representativeTitle": "AI Boost Drives Astrology Apps Past Dating Platforms",
-          "sources": [
-            "TechCrunch",
-            "Google Tech"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-              "pubDate": "2026-12-21T01:00:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-              "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQU9aelRDYTY2QjVPaFJHYlNjcjV4TzBUUkQ3ZDU3N2pkdUNmek9FZVJqWFRISWpvSXlsRjZ1QVBJWHhma2NKSk1PNDhycU9Zejlnb2xkcXE2NnVFTl9scHhzUl9Wd19GMmtNekFidFR1c3lTTzZiQkhtMzZ5ejdpUS1OZ00xd3dFVW1zeDFzc0Q3Q1k4a1RCRlNPNldFeTF4R1JMN0RONGt1QQ?oc=5",
-              "pubDate": "2026-12-21T01:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "ai-boost-drives-astrology-apps-past-dating-platforms"
-        },
-        {
-          "representativeTitle": "Senate Passes New US Chip Export Controls Legislation",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US Senate passes new chip export controls",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-              "pubDate": "2026-12-20T21:05:06.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "senate-passes-new-us-chip-export-controls-legislation"
-        },
-        {
-          "representativeTitle": "VC Backed Founder Building Major AI Platform",
-          "sources": [
-            "TechCrunch",
-            "Google Tech"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-              "pubDate": "2026-12-20T16:10:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-              "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
-              "pubDate": "2026-12-20T16:10:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "vc-backed-founder-building-major-ai-platform"
-        },
-        {
-          "representativeTitle": "Cognition Triples Asia-Pacific Headcount Targeting AI Coding",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/tech/cognition-to-triple-asia-pacific-head-count-as-it-bets-on-ai-coding-demand-8b45763a?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-21T07:40:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "cognition-triples-asia-pacific-headcount-targeting-ai-coding"
-        },
-        {
-          "representativeTitle": "Anthropic faces backlash over Claude customer restrictions",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/us/asra-nomani-anthropic-sparked-backlash-topple-empire-cuffing-claude-customers",
-              "pubDate": "2026-12-21T11:00:30.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "anthropic-faces-backlash-over-claude-customer-restrictions"
-        },
-        {
-          "representativeTitle": "Nvidia Boosts Southeast Asia Sales Via China Ties",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-21T10:51:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "nvidia-boosts-southeast-asia-sales-via-china-ties"
-        },
-        {
           "representativeTitle": "Nvidia navigates China market with compliance workarounds",
           "sources": [
             "WSJ US Business"
           ],
           "citationCount": 1,
           "rawArticles": [
+            {
+              "title": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-21T12:39:00.000Z",
+              "tier": 2
+            },
             {
               "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
               "source": "WSJ US Business",
@@ -1895,26 +1965,48 @@ export const newsData = {
           "slug": "nvidia-navigates-china-market-with-compliance-workarounds"
         },
         {
-          "representativeTitle": "Startup evolves from errands to autonomous trucking business",
+          "representativeTitle": "Major Universities Hit By Cyberattacks Disrupting Services",
           "sources": [
-            "TechCrunch"
+            "NBC News"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-              "pubDate": "2026-12-20T17:05:00.000Z",
-              "tier": 1
+              "title": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
+              "pubDate": "2026-12-21T15:23:00.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "Technology",
+          "ingestionCategory": "US",
           "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "startup-evolves-from-errands-to-autonomous-trucking-business"
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "major-universities-hit-by-cyberattacks-disrupting-services"
+        },
+        {
+          "representativeTitle": "AI Spots Flooding Using Dashcam Footage in NYC",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "AI uses dashcam footage to spot overlooked flooding in New York City",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-ai-dashcam-footage-overlooked-york.html",
+              "pubDate": "2026-12-21T13:40:05.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "ai-spots-flooding-using-dashcam-footage-in-nyc"
         }
       ]
     },
@@ -1922,14 +2014,80 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
-          "representativeTitle": "Cannabis and Ozempic Interaction Under Scientific Review",
+          "representativeTitle": "Ice Loss Reshapes Antarctic Seas, Affecting Krill.",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+              "pubDate": "2026-12-21T15:00:08.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 50,
+          "slug": "ice-loss-reshapes-antarctic-seas-affecting-krill"
+        },
+        {
+          "representativeTitle": "Ice Shelf Melt Rate Exceeds Previous Scientific Projections",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The salty depths of ice shelves may creep a bit faster than we thought",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
+              "pubDate": "2026-12-21T15:40:04.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "ice-shelf-melt-rate-exceeds-previous-scientific-projections"
+        },
+        {
+          "representativeTitle": "New Imaging Techniques Revolutionize Exoplanet Discovery Efforts",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "A revolution in exoplanet direct imaging",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
+              "pubDate": "2026-12-21T15:20:04.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "new-imaging-techniques-revolutionize-exoplanet-discovery-efforts"
+        },
+        {
+          "representativeTitle": "Cannabis and Weight-Loss Drugs: Potential Interactions Explored",
           "sources": [
             "Washington Post"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "What happens when cannabis meets Ozempic",
+              "title": "The curious collision of cannabis and weight-loss drugs",
               "source": "Washington Post",
               "link": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
               "pubDate": "2026-12-21T10:00:00.000Z",
@@ -1941,133 +2099,51 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "cannabis-and-ozempic-interaction-under-scientific-review"
+          "slug": "cannabis-and-weight-loss-drugs-potential-interactions-explored"
         },
         {
-          "representativeTitle": "AI Agents Advance Medical Diagnosis and Treatment Methods",
-          "sources": [
-            "Nature"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
-              "source": "Nature",
-              "link": "https://www.nature.com/articles/s41586-026-11551-y",
-              "pubDate": "2026-12-21T00:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "ai-agents-advance-medical-diagnosis-and-treatment-methods"
-        },
-        {
-          "representativeTitle": "Gaia Telescope Reveals Thousands of Exoplanets Detected",
-          "sources": [
-            "Phys.org",
-            "Google Science"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-              "pubDate": "2026-12-20T20:30:01.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
-              "pubDate": "2026-12-20T20:30:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 50,
-          "slug": "gaia-telescope-reveals-thousands-of-exoplanets-detected"
-        },
-        {
-          "representativeTitle": "Fuel leak halts SpaceX Starship launch countdown attempt",
+          "representativeTitle": "Egypt Archaeologists Discover Royal Tomb Shaft Link",
           "sources": [
             "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
+              "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
               "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
-              "pubDate": "2026-12-21T09:14:58.000Z",
+              "link": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html",
+              "pubDate": "2026-12-21T15:50:37.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "Science",
           "aiCategory": "Science",
-          "sentiment": -0.4,
+          "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "fuel-leak-halts-spacex-starship-launch-countdown-attempt"
+          "slug": "egypt-archaeologists-discover-royal-tomb-shaft-link"
         },
         {
-          "representativeTitle": "Neuronal Stress Links to Angelman Syndrome Phenotypes",
+          "representativeTitle": "Space Tech Progress Nears Mission Readiness Milestones",
           "sources": [
-            "Nature"
+            "Fox News"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-              "source": "Nature",
-              "link": "https://www.nature.com/articles/s41586-026-11555-8",
-              "pubDate": "2026-12-21T00:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "neuronal-stress-links-to-angelman-syndrome-phenotypes"
-        },
-        {
-          "representativeTitle": "Dutch platform studies physics of waiting experience",
-          "sources": [
-            "Phys.org",
-            "Google Science"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "A Dutch train platform reveals the physics of waiting",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
-              "pubDate": "2026-12-21T05:00:02.000Z",
-              "tier": 2
-            },
-            {
-              "title": "A Dutch train platform reveals the physics of waiting",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oOUh3NXdNUmxYMks1bVZjRldsV2IzQlg4enN0QXFOQnI0cGpobHFzU2wyQWVXRGNGZU52UkNlVy1qLTR3SlAtM2dVNjdZQzZpUW16S2dvTXFSY0hfTHZVR3BDMU1SNEtvSEY1UUx6WUg4VG8?oc=5",
-              "pubDate": "2026-12-21T05:00:02.000Z",
+              "title": "Testing Early, Reducing Risk: Bringing New Space Technologies Closer to the Mission",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/testing-early-reducing-risk-bringing-new-space-technologies-closer-mission",
+              "pubDate": "2026-12-21T15:33:39.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "Science",
+          "ingestionCategory": "US",
           "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 3,
-          "importance": 25,
-          "slug": "dutch-platform-studies-physics-of-waiting-experience"
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "space-tech-progress-nears-mission-readiness-milestones"
         }
       ]
     }
