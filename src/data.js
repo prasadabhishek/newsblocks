@@ -1,6 +1,6 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-22T16:30:07.340Z",
+  "lastUpdated": "2026-12-22T20:36:30.883Z",
   "children": [
     {
       "name": "World",
@@ -663,6 +663,44 @@ export const newsData = {
           "slug": "us-sells-ballistic-warning-system-to-saudi-arabia"
         },
         {
+          "representativeTitle": "Lebanon arrests officials over 2020 Beirut blast.",
+          "sources": [
+            "BBC World",
+            "SCMP",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-21T17:38:19.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Lebanon arrests former top officials over deadly 2020 Beirut port blast",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
+              "pubDate": "2026-12-21T17:38:11.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+              "pubDate": "2026-12-21T19:07:51.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 60,
+          "slug": "lebanon-arrests-officials-over-2020-beirut-blast"
+        },
+        {
           "representativeTitle": "Democrat warns US invasion of Cuba risks disaster",
           "sources": [
             "BBC US"
@@ -713,44 +751,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 50,
           "slug": "china-threatens-film-release-over-religious-reference"
-        },
-        {
-          "representativeTitle": "Lebanon arrests officials over 2020 Beirut blast.",
-          "sources": [
-            "BBC World",
-            "SCMP",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-21T17:38:19.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Lebanon arrests former top officials over deadly 2020 Beirut port blast",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
-              "pubDate": "2026-12-21T17:38:11.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
-              "pubDate": "2026-12-21T19:07:51.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 60,
-          "slug": "lebanon-arrests-officials-over-2020-beirut-blast"
         },
         {
           "representativeTitle": "Middle East Risks Drive Oil Prices Upward Concerns",
