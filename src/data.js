@@ -1,10 +1,56 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-24T17:33:11.670Z",
+  "lastUpdated": "2026-12-24T21:38:55.857Z",
   "children": [
     {
       "name": "World",
       "children": [
+        {
+          "representativeTitle": "Ukraine Allies Urge Russia to Extend Christmas Truce",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T17:14:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+              "pubDate": "2026-12-24T13:52:43.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+              "pubDate": "2026-12-24T19:54:09.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+              "pubDate": "2026-12-24T12:47:15.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 8,
+          "importance": 90,
+          "slug": "ukraine-allies-urge-russia-to-extend-christmas-truce"
+        },
         {
           "representativeTitle": "Suicide Bomber Kills At Least Twenty-Seven At Funeral",
           "sources": [
@@ -52,42 +98,34 @@ export const newsData = {
           "slug": "suicide-bomber-kills-at-least-twenty-seven-at-funeral"
         },
         {
-          "representativeTitle": "Ukraine Allies Urge Russia to Extend Christmas Truce",
+          "representativeTitle": "Combat Alert Lingers Near Ukraine Front Line Despite Ceasefire",
           "sources": [
             "BBC World",
-            "The Guardian",
-            "Euronews"
+            "France 24"
           ],
-          "citationCount": 3,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+              "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T17:14:35.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T20:56:02.000Z",
               "tier": 1
             },
             {
-              "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-              "pubDate": "2026-12-24T13:52:43.000Z",
+              "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+              "pubDate": "2026-12-24T11:03:44.000Z",
               "tier": 1
-            },
-            {
-              "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-              "pubDate": "2026-12-24T12:47:15.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
+          "sentiment": -0.4,
+          "relevance_score": 9,
           "importance": 75,
-          "slug": "ukraine-allies-urge-russia-to-extend-christmas-truce"
+          "slug": "combat-alert-lingers-near-ukraine-front-line-despite-ceasefire"
         },
         {
           "representativeTitle": "Ousted PM's Planned Return Sparks Political Speculation",
@@ -128,94 +166,49 @@ export const newsData = {
           "slug": "ousted-pms-planned-return-sparks-political-speculation"
         },
         {
-          "representativeTitle": "US-China Trade Truce Continues Amid AI Chip Debate",
+          "representativeTitle": "Damascus car explosion kills three, injures seven",
           "sources": [
-            "BBC US",
-            "NBC News",
-            "ABC News US",
-            "Google US"
+            "Al Jazeera",
+            "Euronews",
+            "Google World"
           ],
-          "citationCount": 4,
+          "citationCount": 3,
           "rawArticles": [
             {
-              "title": "US-China trade truce extended by six months",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T14:25:11.000Z",
+              "title": "Three killed, several injured in Damascus taxi explosion",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+              "pubDate": "2026-12-24T19:28:18.000Z",
               "tier": 1
             },
             {
-              "title": "U.S., China extend trade truce as Trump weighs AI chip export bill",
-              "source": "NBC News",
-              "link": "https://www.today.com/video/u-s-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill-275840069526",
-              "pubDate": "2026-12-24T14:12:04.000Z",
+              "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+              "pubDate": "2026-12-24T15:00:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Three dead, seven injured in Damascus taxi explosion",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+              "pubDate": "2026-12-24T16:29:22.000Z",
               "tier": 2
             },
             {
-              "title": "US and China agree to extend their trade truce for 6 months",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-              "pubDate": "2026-12-24T10:58:14.000Z",
-              "tier": 2
-            },
-            {
-              "title": "US, China agree to extend trade truce for six months despite chip tensions",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-              "pubDate": "2026-12-24T17:06:59.000Z",
+              "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr?oc=5",
+              "pubDate": "2026-12-24T18:19:14.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "us-china-trade-truce-continues-amid-ai-chip-debate"
-        },
-        {
-          "representativeTitle": "Market Awaits US-China Trade Truce Extension Signals",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-              "pubDate": "2026-12-24T05:28:41.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Stocks edge higher following US-China trade truce extension",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-              "pubDate": "2026-12-24T16:16:58.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-              "pubDate": "2026-12-24T03:02:48.000Z",
-              "tier": 1
-            },
-            {
-              "title": "China urges US not to implement chip bill, confirms trade truce extension",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UdIBwgFBVV95cUxQNFRhNERGeExxcWU0c2NTQURhb1pHc1JIb29kemNtVk5tcmJfUUlYaUh3VXlSUWxRN0pISDBaZVRDTEd4Znc2X2o2TGt4VGlEWlJRanBPeURkX1NpQ3ZSZmthb0JKQ2VUN0lJRDhfU0Y3eWplcFZrRG9LNFRYbmppUmZTMmhuU3lJeXRNaTMwaW1tQ1B2MExFeHVfc3F5T3RDSzZwV19BTXBNcmV5UjVDalQ2TGJrWERkMmpQLTVTZFJPUQ?oc=5",
-              "pubDate": "2026-12-24T04:40:49.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": 0,
+          "sentiment": -0.9,
           "relevance_score": 7,
-          "importance": 75,
-          "slug": "market-awaits-us-china-trade-truce-extension-signals"
+          "importance": 70,
+          "slug": "damascus-car-explosion-kills-three-injures-seven"
         },
         {
           "representativeTitle": "Ukraine-Russia Blame Over Violations Amid Truce",
@@ -244,7 +237,7 @@ export const newsData = {
               "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
               "source": "Google World",
               "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-              "pubDate": "2026-12-24T16:14:48.000Z",
+              "pubDate": "2026-12-24T19:10:33.000Z",
               "tier": 2
             }
           ],
@@ -254,6 +247,50 @@ export const newsData = {
           "relevance_score": 9,
           "importance": 70,
           "slug": "ukraine-russia-blame-over-violations-amid-truce"
+        },
+        {
+          "representativeTitle": "Market Awaits US-China Trade Truce Extension Signals",
+          "sources": [
+            "Bloomberg Markets",
+            "BBC Business"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+              "pubDate": "2026-12-24T10:31:09.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+              "pubDate": "2026-12-24T05:28:41.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Stocks edge higher following US-China trade truce extension",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+              "pubDate": "2026-12-24T16:16:58.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US and China agree to extend trade truce by six months",
+              "source": "BBC Business",
+              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T14:25:11.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 75,
+          "slug": "market-awaits-us-china-trade-truce-extension-signals"
         },
         {
           "representativeTitle": "SpaceX limits satellite speeds over Ukraine conflict zone",
@@ -294,6 +331,81 @@ export const newsData = {
           "slug": "spacex-limits-satellite-speeds-over-ukraine-conflict-zone"
         },
         {
+          "representativeTitle": "US, China Extend Trade Truce Amid Chip Tensions",
+          "sources": [
+            "BBC US",
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "US-China trade truce extended by six months",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T14:25:11.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US and China agree to extend their trade truce for 6 months",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+              "pubDate": "2026-12-24T10:58:14.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US, China agree to extend trade truce for six months despite chip tensions",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+              "pubDate": "2026-12-24T18:42:23.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 65,
+          "slug": "us-china-extend-trade-truce-amid-chip-tensions"
+        },
+        {
+          "representativeTitle": "Palestinians observe subdued Christmas Eve observance",
+          "sources": [
+            "Al Jazeera",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+              "pubDate": "2026-12-24T20:30:39.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+              "pubDate": "2026-12-24T15:55:10.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+              "pubDate": "2026-12-24T15:13:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "palestinians-observe-subdued-christmas-eve-observance"
+        },
+        {
           "representativeTitle": "Peru mudslide claims 61 lives, linked to El Nino.",
           "sources": [
             "BBC World",
@@ -322,35 +434,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 65,
           "slug": "peru-mudslide-claims-61-lives-linked-to-el-nino"
-        },
-        {
-          "representativeTitle": "Christmas Truce Begins Amid Intense Ukrainian Strikes",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-              "pubDate": "2026-12-24T15:27:23.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Christmas truce takes effect in war-weary Ukraine",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-              "pubDate": "2026-12-24T09:53:20.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 65,
-          "slug": "christmas-truce-begins-amid-intense-ukrainian-strikes"
         },
         {
           "representativeTitle": "US-China Trade Truce Extended Despite Chip Tensions",
@@ -383,6 +466,36 @@ export const newsData = {
           "slug": "us-china-trade-truce-extended-despite-chip-tensions"
         },
         {
+          "representativeTitle": "Hezbollah Pauses Protests Amid Lebanese Political Tension",
+          "sources": [
+            "Al Jazeera",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+              "pubDate": "2026-12-24T18:38:02.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Hezbollah announces Christmas pause on Lebanon protests",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/24/hezbollah-announces-christmas-pause-on-lebanon-protests_6812104_4.html",
+              "pubDate": "2026-12-24T17:04:37.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "hezbollah-pauses-protests-amid-lebanese-political-tension"
+        },
+        {
           "representativeTitle": "Sovereignty Questioned Amid Global Power Shifts",
           "sources": [
             "Bloomberg Markets"
@@ -405,79 +518,26 @@ export const newsData = {
           "slug": "sovereignty-questioned-amid-global-power-shifts"
         },
         {
-          "representativeTitle": "Travel Chaos Meets Ceasefire Amid Global Uncertainty",
+          "representativeTitle": "Talk of US military action against Cuba grows",
           "sources": [
-            "NBC News",
-            "NPR",
-            "ABC News Top"
+            "BBC World"
           ],
-          "citationCount": 3,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Ukraine and Russia both claim violations to Christmas ceasefire",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
-              "pubDate": "2026-12-24T15:29:23.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-              "pubDate": "2026-12-24T14:40:34.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-              "pubDate": "2026-12-24T11:30:18.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
-              "pubDate": "2026-12-24T14:02:15.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "travel-chaos-meets-ceasefire-amid-global-uncertainty"
-        },
-        {
-          "representativeTitle": "Damascus car explosion kills three, injures seven",
-          "sources": [
-            "Al Jazeera",
-            "Euronews"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-              "pubDate": "2026-12-24T15:00:34.000Z",
+              "title": "Why talk of US military action against Cuba is growing",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T19:30:36.000Z",
               "tier": 1
-            },
-            {
-              "title": "Three dead, seven injured in Damascus taxi explosion",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-              "pubDate": "2026-12-24T16:29:22.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
+          "sentiment": -0.4,
+          "relevance_score": 8,
           "importance": 55,
-          "slug": "damascus-car-explosion-kills-three-injures-seven"
+          "slug": "talk-of-us-military-action-against-cuba-grows"
         },
         {
           "representativeTitle": "Macron Condemns Tehran Over Hostile Actions Against France",
@@ -510,137 +570,56 @@ export const newsData = {
           "slug": "macron-condemns-tehran-over-hostile-actions-against-france"
         },
         {
-          "representativeTitle": "UN Warns Haiti Faces Critical Humanitarian Crisis Now",
+          "representativeTitle": "Travel Snarls Contrast With Ceasefire Start",
           "sources": [
-            "France 24",
-            "Google World"
+            "BBC US",
+            "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-              "pubDate": "2026-12-24T09:34:10.000Z",
+              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T14:53:43.000Z",
               "tier": 1
             },
             {
-              "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX09CX0tsX3lQdTN2bFZsNTJYc3YwVEhBTkoxOERIU1N3dlh0d09Cek9ncXVfNmhCTkF6b0pEN3BPMW96Yk5uUXFiRFhqTExLWUZUX05JVWNXenI2NWg0ZzA4THlwNFpQUGRjQzRkN1pha0U0aUpHR2drbG1jMlduOGFOTTNEOXM3TldrZ21qWjRIU2s5QWkxeC1aTC1jSEdWU2FiMVNaQ0NwUQ?oc=5",
-              "pubDate": "2026-12-24T09:34:10.000Z",
+              "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVhZc1RuTnpiY0JNMlE0eFFfalM4XzRTcXE4M2xOb2p3Qm9HbGtOQWJmQ0wzUDZhbTFtX1VYWnIteUtDQmM0UVhrTVV5dkxGLXNCVkdZVjMyRzlVR0lqb1luYUVXc19nVFNwNWpxOXI4X2ZNMkZzbmt4TmF5YzVVSGdfeklvbExaazhwVWdrbXB2aWt3V1ctVnBiV2d1Z1pIRm1rTnhTQXFvVm1XQTVXWXd0RUM?oc=5",
+              "pubDate": "2026-12-24T12:06:37.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "un-warns-haiti-faces-critical-humanitarian-crisis-now"
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "travel-snarls-contrast-with-ceasefire-start"
         },
         {
-          "representativeTitle": "Indian Crew Missing After Tanker Strikes Off Oman",
+          "representativeTitle": "Explosion hits vehicles in Iraqi Hezbollah stronghold",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Two Indian crew missing after tankers struck off Oman coast",
+              "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-              "pubDate": "2026-12-24T16:04:11.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+              "pubDate": "2026-12-24T19:36:19.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "indian-crew-missing-after-tanker-strikes-off-oman"
-        },
-        {
-          "representativeTitle": "Election length impacts candidate visibility in France",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-              "pubDate": "2026-12-24T15:51:46.000Z",
-              "tier": 1
-            },
-            {
-              "title": "France: 2027 presidential election dates changed",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-              "pubDate": "2026-12-24T09:59:54.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 55,
-          "slug": "election-length-impacts-candidate-visibility-in-france"
-        },
-        {
-          "representativeTitle": "Palestinians Gather in Bethlehem for Christmas Eve",
-          "sources": [
-            "Al Jazeera",
-            "Sky News"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-              "pubDate": "2026-12-24T13:35:54.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-              "pubDate": "2026-12-24T15:13:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 6,
+          "sentiment": -0.4,
+          "relevance_score": 7,
           "importance": 50,
-          "slug": "palestinians-gather-in-bethlehem-for-christmas-eve"
-        },
-        {
-          "representativeTitle": "Ceasefire Observed Between Russia and Ukraine Holidays",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Russia and Ukraine largely observe holiday ceasefire",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-              "pubDate": "2026-12-24T14:02:45.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "ceasefire-observed-between-russia-and-ukraine-holidays"
+          "slug": "explosion-hits-vehicles-in-iraqi-hezbollah-stronghold"
         },
         {
           "representativeTitle": "Storm Disrupts Travel, Canceling Flights Across Region",
@@ -665,100 +644,85 @@ export const newsData = {
           "slug": "storm-disrupts-travel-canceling-flights-across-region"
         },
         {
-          "representativeTitle": "Bethlehem Celebrates Amid Hopes for West Bank Future",
+          "representativeTitle": "Travel Chaos Meets Ceasefire Amid Global Uncertainty",
           "sources": [
-            "France 24",
-            "Google World"
+            "NPR",
+            "ABC News Top"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-              "pubDate": "2026-12-24T13:07:40.000Z",
-              "tier": 1
+              "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+              "pubDate": "2026-12-24T14:40:34.000Z",
+              "tier": 2
             },
             {
-              "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FHcUxwQU5qRl9QNEdsMFRlTmROdmhCSWpvNG5GVVFObGI5SGRvOWlOLU1uaGRhVjFtM2EwaHFUdUpPUEkyWXdGYUZaazJIWk9nYkNxLWo3eHpHbFJnQ1ZUbjFURHpuaWJKcV9ITVpSYnhnSklVSXRMelRIRF95S0RiRWxtQQ?oc=5",
-              "pubDate": "2026-12-24T12:07:41.000Z",
+              "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+              "pubDate": "2026-12-24T11:30:18.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+              "pubDate": "2026-12-24T14:02:15.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
+          "sentiment": -0.4,
+          "relevance_score": 8,
           "importance": 50,
-          "slug": "bethlehem-celebrates-amid-hopes-for-west-bank-future"
+          "slug": "travel-chaos-meets-ceasefire-amid-global-uncertainty"
         },
         {
-          "representativeTitle": "Belgian King Appeals for End to Political Strife",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Belgium's king uses Christmas message to call for end to political crisis",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T16:58:08.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "belgian-king-appeals-for-end-to-political-strife"
-        },
-        {
-          "representativeTitle": "Miners rescued from flooded Bolivian gold mine",
+          "representativeTitle": "Reporter Spends Christmas Eve in Bethlehem Hometown",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+              "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-              "pubDate": "2026-12-24T16:36:17.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+              "pubDate": "2026-12-24T19:52:23.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
+          "sentiment": 0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "miners-rescued-from-flooded-bolivian-gold-mine"
+          "slug": "reporter-spends-christmas-eve-in-bethlehem-hometown"
         },
         {
-          "representativeTitle": "US-China Trade Talks Stall, Pausing Commerce for Six Months",
+          "representativeTitle": "UNESCO Warns Mediterranean Tsunami Threat Is Inevitable",
           "sources": [
-            "WSJ US Business"
+            "Science Daily"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-24T12:43:00.000Z",
+              "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+              "pubDate": "2026-12-24T17:40:53.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "Science",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "us-china-trade-talks-stall-pausing-commerce-for-six-months"
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "unesco-warns-mediterranean-tsunami-threat-is-inevitable"
         },
         {
           "representativeTitle": "Suicide bombing at funeral kills twenty-seven in Pakistan",
@@ -811,34 +775,42 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "mining-town-faces-decline-amid-success-overload"
-        },
-        {
-          "representativeTitle": "US and China Extend Trade Truce Through July",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "U.S., China Extend Trade Truce to July",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-24T11:56:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "us-and-china-extend-trade-truce-through-july"
         }
       ]
     },
     {
       "name": "US",
       "children": [
+        {
+          "representativeTitle": "Severe Weather Causes Flight Chaos, Flood Warnings Across US",
+          "sources": [
+            "BBC US",
+            "BBC World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T21:22:33.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T21:22:33.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "severe-weather-causes-flight-chaos-flood-warnings-across-us"
+        },
         {
           "representativeTitle": "Police Shoot Driver Following Prolonged Expressway Pursuit",
           "sources": [
@@ -878,64 +850,48 @@ export const newsData = {
           "slug": "police-shoot-driver-following-prolonged-expressway-pursuit"
         },
         {
-          "representativeTitle": "Christmas Storm Threatens Holiday Travel Across US",
+          "representativeTitle": "Storm knocks out power to hundreds of US homes",
           "sources": [
-            "The Guardian",
-            "France 24"
+            "Al Jazeera"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-              "pubDate": "2026-12-24T16:56:34.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-              "pubDate": "2026-12-24T07:39:57.000Z",
+              "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+              "pubDate": "2026-12-24T20:24:59.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "christmas-storm-threatens-holiday-travel-across-us"
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "storm-knocks-out-power-to-hundreds-of-us-homes"
         },
         {
-          "representativeTitle": "Storm Threatens East Coast, Midwest Faces Blizzard Conditions",
+          "representativeTitle": "Warm Storm Hits Northeast US With Weather Impacts",
           "sources": [
-            "NBC News",
-            "ABC News Top"
+            "Bloomberg Markets"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
-              "source": "NBC News",
-              "link": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
-              "pubDate": "2026-12-24T13:06:59.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-              "pubDate": "2026-12-24T16:29:20.000Z",
-              "tier": 2
+              "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+              "pubDate": "2026-12-24T19:06:12.000Z",
+              "tier": 1
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Stocks",
           "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
+          "sentiment": -0.4,
+          "relevance_score": 7,
           "importance": 50,
-          "slug": "storm-threatens-east-coast-midwest-faces-blizzard-conditions"
+          "slug": "warm-storm-hits-northeast-us-with-weather-impacts"
         },
         {
           "representativeTitle": "Democrats Vow Opposition to US Military Action in Cuba",
@@ -960,51 +916,81 @@ export const newsData = {
           "slug": "democrats-vow-opposition-to-us-military-action-in-cuba"
         },
         {
-          "representativeTitle": "Reform includes children's commissioner, Shelter on blocklist",
+          "representativeTitle": "Teen Dies After Being Struck By Police Vehicle",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+              "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
-              "pubDate": "2026-12-24T16:00:27.000Z",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+              "pubDate": "2026-12-24T20:47:19.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "reform-includes-childrens-commissioner-shelter-on-blocklist"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "teen-dies-after-being-struck-by-police-vehicle"
         },
         {
-          "representativeTitle": "Stormy Christmas Eve Brings Widespread Travel Disruptions Nationally",
+          "representativeTitle": "Man arrested after fatal stabbing in London",
           "sources": [
-            "BBC US"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T14:53:43.000Z",
+              "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+              "pubDate": "2026-12-24T18:55:36.000Z",
               "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "man-arrested-after-fatal-stabbing-in-london"
+        },
+        {
+          "representativeTitle": "Judge rules ICE detention rights violated at airport",
+          "sources": [
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/judge-rules-man-arrested-ice-seattle-tacoma-airport-139173139",
+              "pubDate": "2026-12-24T20:41:05.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDBVdzdDY1hWS0laeUNNRFFVMVpMTWVMMUpoVzN3d1QwaDQwZUdTdHl1Mm1iRnlwS3JCbENlVlFjVlgyLVlYY1BBaXlESjRoeV9jWWpQc2FraUoxMHpTdFEwV21hNEVZSTI0OEk0V0YtVDR2WlVONTJ4NlI3eU5NQlQ0MUVwWDhtVmh3cmhKVDN6amNJcENNZkxJZnJkcFU3SGc?oc=5",
+              "pubDate": "2026-12-24T20:16:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "stormy-christmas-eve-brings-widespread-travel-disruptions-nationally"
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "judge-rules-ice-detention-rights-violated-at-airport"
         },
         {
-          "representativeTitle": "Woman Fatally Shot by Police in Oregon Parking Lot",
+          "representativeTitle": "Woman Fatally Shot By Police in Oregon Parking Lot",
           "sources": [
             "NBC News",
             "Google US"
@@ -1012,17 +998,17 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
+              "title": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
               "source": "NBC News",
               "link": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
               "pubDate": "2026-12-24T15:39:28.000Z",
               "tier": 2
             },
             {
-              "title": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
+              "title": "Oregon store receives threats after police fatally shoot Utah woman in parking lot",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbno5SzRhMEV3SmJZUnAtdmVfT0hzVHRUUm9ONTN5RmFsckRQMURrRjNJU3NpV2Rmb0pOc0Z1WERsTVNrNTE0bzBqRjc5bTI2T21kMXFkSzRlZTdFVHBWdTFhbFZfUmUtQjBMU3FIVjZuX0s1WEd4d1loRU9WVWpEaUJramstaTJ2bmYxRWxLRFVtWXczazQ4clhudWpyTWE4T3c?oc=5",
-              "pubDate": "2026-12-24T16:13:15.000Z",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBxUi1rbkpXT2lJeXFNQ2JGTnVLMWk3MHVsanQ1LWVDUnpjcDA4c0hsX2tmYVJwblVnNE9GV2tFNGNOdm5HUXdDc2h4UkZyMGZSYUIzUzdMRXFLdEYzNmxOUEVEaDdSYy1zbDNVVHJUMDdoZFdfR0txdlREVXJvMERCM0ZJOEd3UGtwem1aX2xpTlNtZ0ctbld3OXZtYjQ4cTBiOWlLUDRfYm9nUmNz?oc=5",
+              "pubDate": "2026-12-24T13:50:10.000Z",
               "tier": 2
             }
           ],
@@ -1032,44 +1018,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 45,
           "slug": "woman-fatally-shot-by-police-in-oregon-parking-lot"
-        },
-        {
-          "representativeTitle": "Construction Collapse Kills Three Workers in Texas",
-          "sources": [
-            "NBC News",
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Watch: Texas warehouse collapses with workers inside",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
-              "pubDate": "2026-12-23T22:26:15.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
-              "pubDate": "2026-12-24T06:58:14.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
-              "pubDate": "2026-12-24T01:33:20.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "construction-collapse-kills-three-workers-in-texas"
         },
         {
           "representativeTitle": "Trump seeks UN backing for deportation efforts.",
@@ -1116,64 +1064,34 @@ export const newsData = {
           "slug": "campus-republicans-focus-shifts-toward-christian-nationalism"
         },
         {
-          "representativeTitle": "Man Found Dead Near Brooklyn Nightclub Site",
+          "representativeTitle": "Judge dismisses lawsuit over Trump's Miami library tower",
           "sources": [
-            "Washington Post",
-            "NBC News"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "NYPD says no indication of pattern after missing man found dead in creek",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/23/nypd-says-no-indication-pattern-after-missing-man-found-dead-creek/",
-              "pubDate": "2026-12-23T21:45:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/missing-man-found-dead-creek-brooklyn-nightclub-rcna616129",
-              "pubDate": "2026-12-23T17:51:34.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "man-found-dead-near-brooklyn-nightclub-site"
-        },
-        {
-          "representativeTitle": "Subway Punch Marks Eleventh Transit Homicide in 2026",
-          "sources": [
-            "Fox News",
+            "ABC News Top",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Brooklyn man's death after single subway punch marks 11th transit homicide of 2026 with killer at large",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large",
-              "pubDate": "2026-12-24T15:22:10.000Z",
+              "title": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
+              "pubDate": "2026-12-24T17:50:24.000Z",
               "tier": 2
             },
             {
-              "title": "Brooklyn subway punch victim's death ruled homicide",
+              "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDZsNUFqV3Z2d3VLd29MVnowNHZsZVlXb21acTBDeVpVenFQWm9uTkc5dldsc3N4dUlmQUlKYkJoWjdvYl9BdUZhdTJjbFVDbWV4bDY3Y3ozblB6M2Y2TXNiS2x2TTg2SEtxR193UF9vTURoZ2FfdjUxV2RBYXluWkVhVjZzVXdYYTRyR9IBkgFBVV95cUxPTXkxVmRpTWVwYlZ2QkYwa0dJZmE3OXRuZG84Z3dUYkp3VVJsTktPaXVhU2NtQkJvY0NxUEFTSWF6R1htS3dVa0tGT1drVmp0M3lrVVNUalhxZHZmU0dDMXlBRml4SnhGSmdnQVhaLVY5MlFLWWpSMVpIX01NOHZLX2gyNGo5eXRiemJTcVByQU1sZw?oc=5",
-              "pubDate": "2026-12-24T12:44:06.000Z",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
+              "pubDate": "2026-12-24T18:32:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 40,
-          "slug": "subway-punch-marks-eleventh-transit-homicide-in-2026"
+          "slug": "judge-dismisses-lawsuit-over-trumps-miami-library-tower"
         },
         {
           "representativeTitle": "Maryland upholds in-state tuition for undocumented students",
@@ -1247,34 +1165,26 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "S&P 500 Rises Amid Tech Sector Year-End Gains",
+          "representativeTitle": "Market Uncertainty Persists; Investors Divided on 2027 Outlook",
           "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
+            "Bloomberg Markets"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+              "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-              "pubDate": "2026-12-23T22:23:07.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+              "pubDate": "2026-12-24T18:14:50.000Z",
               "tier": 1
-            },
-            {
-              "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-              "pubDate": "2026-12-24T16:17:15.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
-          "sentiment": 0.4,
+          "sentiment": 0,
           "relevance_score": 7,
-          "importance": 55,
-          "slug": "sp-500-rises-amid-tech-sector-year-end-gains"
+          "importance": 50,
+          "slug": "market-uncertainty-persists-investors-divided-on-2027-outlook"
         },
         {
           "representativeTitle": "Stocks dip following year's final inflation data",
@@ -1348,6 +1258,50 @@ export const newsData = {
           "slug": "quest-global-files-for-major-indian-ipo-funding"
         },
         {
+          "representativeTitle": "Canadian Banks Address Cash Shortages After Cyber Warning",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T19:16:27.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "canadian-banks-address-cash-shortages-after-cyber-warning"
+        },
+        {
+          "representativeTitle": "KPMG Approves Bailout for Scandal-Hit Australian Firm",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T18:13:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "kpmg-approves-bailout-for-scandal-hit-australian-firm"
+        },
+        {
           "representativeTitle": "Ares Fund Acquires Clean Energy Backer XPLR for Billion",
           "sources": [
             "Bloomberg Markets"
@@ -1370,26 +1324,26 @@ export const newsData = {
           "slug": "ares-fund-acquires-clean-energy-backer-xplr-for-billion"
         },
         {
-          "representativeTitle": "Bond Spreads Signal Recession Fears Are Overblown",
+          "representativeTitle": "Former BP Executive Joins Mercuria Trading House Board",
           "sources": [
-            "Bloomberg Markets"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-              "pubDate": "2026-12-24T13:00:00.000Z",
+              "title": "Former BP boss lined up as chair of trading house Mercuria",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T16:27:17.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "Business",
           "aiCategory": "Business",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "bond-spreads-signal-recession-fears-are-overblown"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "former-bp-executive-joins-mercuria-trading-house-board"
         },
         {
           "representativeTitle": "LME Intervenes in Aluminum Market to Ease Supply Crunch",
@@ -1434,28 +1388,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "mufg-sets-higher-revenue-goals-following-morgan-stanley-report"
-        },
-        {
-          "representativeTitle": "Imperial Brands Considering Potential Takeover Bid",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
-              "pubDate": "2026-12-24T13:03:23.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "imperial-brands-considering-potential-takeover-bid"
         },
         {
           "representativeTitle": "Asset Managers Report Record Dealmaking Activity Levels",
@@ -1546,28 +1478,6 @@ export const newsData = {
           "slug": "trump-family-crypto-ventures-face-digital-asset-losses"
         },
         {
-          "representativeTitle": "Oil Prices Fall Amid Easing Middle East Supply Fears",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-24T12:59:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "oil-prices-fall-amid-easing-middle-east-supply-fears"
-        },
-        {
           "representativeTitle": "Chelsea Clock Company Targets Heritage Goods Market",
           "sources": [
             "Bloomberg Markets"
@@ -1599,9 +1509,11 @@ export const newsData = {
           "sources": [
             "BBC World",
             "The Guardian",
-            "Le Monde"
+            "Le Monde",
+            "BBC Business",
+            "Google Stocks"
           ],
-          "citationCount": 3,
+          "citationCount": 5,
           "rawArticles": [
             {
               "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -1623,13 +1535,27 @@ export const newsData = {
               "link": "https://www.lemonde.fr/en/international/article/2026/12/24/dutch-court-bans-sales-of-meta-smart-glasses-over-privacy-concerns_6812071_4.html",
               "pubDate": "2026-12-24T16:44:05.000Z",
               "tier": 2
+            },
+            {
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "source": "BBC Business",
+              "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T16:40:54.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5",
+              "pubDate": "2026-12-24T16:40:54.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Technology",
           "sentiment": 0,
           "relevance_score": 6,
-          "importance": 65,
+          "importance": 75,
           "slug": "netherlands-bans-sale-of-meta-smart-glasses-devices"
         },
         {
@@ -1671,48 +1597,26 @@ export const newsData = {
           "slug": "dutch-court-bans-meta-smart-glasses-over-privacy-concerns"
         },
         {
-          "representativeTitle": "Chip Slowdown Hits Rally; ASML Warns of Shortages",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-              "pubDate": "2026-12-24T13:23:26.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "chip-slowdown-hits-rally-asml-warns-of-shortages"
-        },
-        {
-          "representativeTitle": "Mind warns vulnerable groups using AI chatbots",
+          "representativeTitle": "OpenAI Chief Urges Greater Oversight on AI Development",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+              "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-              "pubDate": "2026-12-24T17:00:28.000Z",
+              "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+              "pubDate": "2026-12-24T18:55:21.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Technology",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "mind-warns-vulnerable-groups-using-ai-chatbots"
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "openai-chief-urges-greater-oversight-on-ai-development"
         },
         {
           "representativeTitle": "AI Weaponization Drives Cybersecurity Focus Through 2027",
@@ -1869,66 +1773,6 @@ export const newsData = {
           "slug": "dutch-court-bans-metas-pervert-glasses-over-privacy"
         },
         {
-          "representativeTitle": "Dutch Court Bans Meta Glasses Over Privacy Fears",
-          "sources": [
-            "BBC Business",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Sale of Meta smart glasses banned in Netherlands",
-              "source": "BBC Business",
-              "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T16:40:54.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
-              "pubDate": "2026-12-24T15:31:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "dutch-court-bans-meta-glasses-over-privacy-fears"
-        },
-        {
-          "representativeTitle": "Tesla Delivers Wheel-less Cybercab to Private Buyer",
-          "sources": [
-            "TechCrunch",
-            "The Verge"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Tesla delivers its first Cybercab to a private customer",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-              "pubDate": "2026-12-23T19:27:01.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-              "source": "The Verge",
-              "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-              "pubDate": "2026-12-23T21:09:22.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "tesla-delivers-wheel-less-cybercab-to-private-buyer"
-        },
-        {
           "representativeTitle": "Pet Vitals Tracking Merges With Artificial Intelligence",
           "sources": [
             "TechCrunch"
@@ -1978,6 +1822,98 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
+          "representativeTitle": "ISS spacewalk delayed by equipment malfunction.",
+          "sources": [
+            "BBC US",
+            "ABC News Top",
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T20:54:43.000Z",
+              "tier": 1
+            },
+            {
+              "title": "WATCH:  Astronauts conduct Christmas Eve spacewalk",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/video/139170557/",
+              "pubDate": "2026-12-24T17:32:09.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T20:54:43.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+              "pubDate": "2026-12-24T18:51:14.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 80,
+          "slug": "iss-spacewalk-delayed-by-equipment-malfunction"
+        },
+        {
+          "representativeTitle": "Astronauts Repair ISS Cooling Pump During Spacewalk",
+          "sources": [
+            "France 24",
+            "SCMP",
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+              "pubDate": "2026-12-24T15:29:38.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+              "pubDate": "2026-12-24T16:40:33.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+              "pubDate": "2026-12-24T17:12:28.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDhWWVI3VGJ0QzBvc2ZJX0NjN3pOTXJrZlJ2Z3dBOEhNUHZ0b3FtZzFJMXhGd1NMaFlUSWgwWmtvRmJGcFZ5aXdleTJVVllJeVhHRWtyMHQ2YkJBRF9NMTdsVDNIUUZPMVo5Ni1Qekt0R2dBRWtBbk1aUzVULUo1R0NUU2JHZUNEYzFweW1GYzljY085ams5RHlIaXpVclFMOUFyUQ?oc=5",
+              "pubDate": "2026-12-24T20:25:34.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 60,
+          "slug": "astronauts-repair-iss-cooling-pump-during-spacewalk"
+        },
+        {
           "representativeTitle": "Deep Space Radio Burst Arrives After Billions of Years",
           "sources": [
             "Wired",
@@ -2015,34 +1951,34 @@ export const newsData = {
           "slug": "deep-space-radio-burst-arrives-after-billions-of-years"
         },
         {
-          "representativeTitle": "Astronauts Repair ISS Cooling Pump During Spacewalk",
+          "representativeTitle": "Macron Secures Cancer Drug Access for France",
           "sources": [
             "France 24",
-            "SCMP"
+            "Euronews"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+              "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
               "source": "France 24",
-              "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-              "pubDate": "2026-12-24T15:29:38.000Z",
+              "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+              "pubDate": "2026-12-24T18:59:47.000Z",
               "tier": 1
             },
             {
-              "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-              "pubDate": "2026-12-24T16:40:33.000Z",
+              "title": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+              "pubDate": "2026-12-24T17:33:09.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Science",
           "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "astronauts-repair-iss-cooling-pump-during-spacewalk"
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "macron-secures-cancer-drug-access-for-france"
         },
         {
           "representativeTitle": "Earthrise image profoundly shifted human perspective.",
@@ -2089,39 +2025,17 @@ export const newsData = {
           "slug": "fda-permits-bleach-cancer-trial-experts-warn"
         },
         {
-          "representativeTitle": "SpaceX Moon Ambitions Highlight Future Exploration Potential",
+          "representativeTitle": "JWST Spots Early Galaxies Forming Cluster Core",
           "sources": [
-            "FT International"
+            "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "The SpaceX moonshot | FT Film",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-              "pubDate": "2026-12-24T05:01:35.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "spacex-moon-ambitions-highlight-future-exploration-potential"
-        },
-        {
-          "representativeTitle": "Webb Telescope Spots Massive, Early Stars",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Webb spots possible first-generation stars 100 times the sun's mass",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zUkk2eXRmR3ZYRnlSYmdKazFyOWpRSnlqaF8tc3pQZGpXV0M0Z3MxbVduX1hYb1hpaU9GYWpqZlN4Z3JCWUtGcHEzMHZKRmpKY2JIcTVWOVBaWk1DNFZiLTRZOTVGM1hpM2U1SEdFLTlxMFJacktNTWhUeko?oc=5",
-              "pubDate": "2026-12-24T15:37:37.000Z",
+              "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+              "pubDate": "2026-12-24T20:20:05.000Z",
               "tier": 2
             }
           ],
@@ -2130,7 +2044,95 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 8,
           "importance": 45,
-          "slug": "webb-telescope-spots-massive-early-stars"
+          "slug": "jwst-spots-early-galaxies-forming-cluster-core"
+        },
+        {
+          "representativeTitle": "New Satellites Offer Solution to Space Sustainability",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejlEY1lfTHlhRWZ3OU43SENrRU5XVG1VSTE0UTc1UWwtY3RVN0RRUXVaNDZnX0wtRDVtRzhUZngzWnhGSVJ2RmRRbzRQc1JhakJrbk5adHpXWTNMd2JuaUNYTGdRY0FQOEJrX3h0ZmJ3OVY0WmdJX3lhaFBKQ2NxNFpYSE8yZEVyUDVCc3hqTG5NNVVDT1pMeFpwTHotZjV5WERRMnk3dGQ4S0xsalNJek4zZ0FCRFhraE1xVUZ0QVNpd2hNVWs1QWxua1Z2RFotaUN1Uks5RmgyOURLQl9YY3ktUDBCbUJjWGhHR0s5RjVTTXhsMkk1OEhqSjcwVUFsb2M0?oc=5",
+              "pubDate": "2026-12-24T18:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "new-satellites-offer-solution-to-space-sustainability"
+        },
+        {
+          "representativeTitle": "Scaffolds guide crystal growth with atomic precision",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+              "pubDate": "2026-12-24T19:00:05.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "scaffolds-guide-crystal-growth-with-atomic-precision"
+        },
+        {
+          "representativeTitle": "Inside Moderna's Cancer Vaccine Manufacturing Facility Tour",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Inside Moderna’s cancer vaccine factory",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T05:00:09.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "inside-modernas-cancer-vaccine-manufacturing-facility-tour"
+        },
+        {
+          "representativeTitle": "Parasite alters protein production mechanisms in research",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How a parasite rewrites the rules of protein production",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+              "pubDate": "2026-12-24T18:00:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "parasite-alters-protein-production-mechanisms-in-research"
         },
         {
           "representativeTitle": "Laser Color Controls Electron Movement in Molecules",
@@ -2155,28 +2157,6 @@ export const newsData = {
           "slug": "laser-color-controls-electron-movement-in-molecules"
         },
         {
-          "representativeTitle": "Crew Repairs Space Station During Christmas Eve Mission",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Urgent Christmas Eve spacewalk kicks off critical space station repair",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUtKdDdPUG5ySDVIdWZVcGpIMXdnWG54aF9BeVVzYndyZ3d3UDdIYXRjOXRtb0RTT0E1UDlQSTZhc1ZBNlpOV2k5dFpsbHFBRl9iVEZpakppbkJfaVFqVWNDT0xkZkRDQ1dtNThFQ1NPcUlnd0c5dEkwZ2FuUm8?oc=5",
-              "pubDate": "2026-12-24T16:23:55.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "crew-repairs-space-station-during-christmas-eve-mission"
-        },
-        {
           "representativeTitle": "Model Speeds Up CO2 Storage Scenario Analysis Significantly",
           "sources": [
             "Phys.org"
@@ -2197,72 +2177,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 40,
           "slug": "model-speeds-up-co2-storage-scenario-analysis-significantly"
-        },
-        {
-          "representativeTitle": "Bacteria sharing defenses challenge phage therapy progress",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
-              "pubDate": "2026-12-24T16:00:06.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "bacteria-sharing-defenses-challenge-phage-therapy-progress"
-        },
-        {
-          "representativeTitle": "Hubble Spots Star Field Siphoning Planet Atmosphere",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
-              "pubDate": "2026-12-24T15:47:12.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "hubble-spots-star-field-siphoning-planet-atmosphere"
-        },
-        {
-          "representativeTitle": "Baryon Number Links to Cosmic Antihelium Puzzle",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-              "pubDate": "2026-12-24T15:40:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "baryon-number-links-to-cosmic-antihelium-puzzle"
         }
       ]
     }
