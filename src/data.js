@@ -1,30 +1,23 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-24T05:16:17.670Z",
+  "lastUpdated": "2026-12-24T09:22:13.476Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Truce Begins Amid Deadly Russian Strikes in Ukraine",
+          "representativeTitle": "Russia Attacks Ukraine Before Ceasefire; Casualties Reported",
           "sources": [
-            "BBC World",
             "The Guardian",
-            "Al Jazeera",
             "France 24",
             "SCMP",
             "Euronews",
+            "Le Monde",
+            "IBTimes",
             "Google World"
           ],
           "citationCount": 7,
           "rawArticles": [
-            {
-              "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-23T18:43:15.000Z",
-              "tier": 1
-            },
             {
               "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
               "source": "The Guardian",
@@ -33,28 +26,7 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-              "pubDate": "2026-12-23T23:23:27.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-              "pubDate": "2026-12-23T20:45:07.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-              "pubDate": "2026-12-23T20:42:49.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+              "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
               "source": "France 24",
               "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
               "pubDate": "2026-12-23T23:38:15.000Z",
@@ -75,19 +47,33 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+              "title": "Ukraine truce begins after day of massive Russian attacks",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/24/ukraine-truce-begins-after-day-of-massive-russian-attacks_6811576_4.html",
+              "pubDate": "2026-12-23T23:30:50.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Russia Attacks Ukraine Just Before a Planned Ceasefire. At Least 19 Killed.",
+              "source": "IBTimes",
+              "link": "https://www.ibtimes.com/russia-attacks-ukraine-just-before-planned-ceasefire-least-19-killed-3811249",
+              "pubDate": "2026-12-23T14:47:19.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-              "pubDate": "2026-12-23T21:51:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+              "pubDate": "2026-12-24T03:08:34.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
+          "sentiment": -0.9,
+          "relevance_score": 10,
           "importance": 100,
-          "slug": "truce-begins-amid-deadly-russian-strikes-in-ukraine"
+          "slug": "russia-attacks-ukraine-before-ceasefire-casualties-reported"
         },
         {
           "representativeTitle": "SpaceX Limits Starlink Service Use in Ukraine",
@@ -111,7 +97,7 @@ export const newsData = {
               "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-              "pubDate": "2026-12-23T19:28:27.000Z",
+              "pubDate": "2026-12-24T05:02:56.000Z",
               "tier": 1
             },
             {
@@ -144,58 +130,42 @@ export const newsData = {
           "slug": "spacex-limits-starlink-service-use-in-ukraine"
         },
         {
-          "representativeTitle": "US, China Extend Trade Truce for Six Months",
+          "representativeTitle": "Ceasefire Holds Between Ukraine and Russia Amid Bombardment",
           "sources": [
-            "BBC US",
-            "NBC News",
-            "ABC News US",
-            "Google US",
-            "FT International"
+            "BBC World",
+            "The Guardian",
+            "Al Jazeera"
           ],
-          "citationCount": 5,
+          "citationCount": 3,
           "rawArticles": [
             {
-              "title": "US-China trade truce extended by six months",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T04:50:47.000Z",
+              "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T08:44:03.000Z",
               "tier": 1
             },
             {
-              "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-              "pubDate": "2026-12-23T21:03:54.000Z",
-              "tier": 2
+              "title": "Zelenskyy calls for two-week Christmas ceasfire between Ukraine and Russia",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+              "pubDate": "2026-12-24T09:18:34.000Z",
+              "tier": 1
             },
             {
-              "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-              "pubDate": "2026-12-23T21:47:12.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump administration extends China trade truce",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
-              "pubDate": "2026-12-24T04:34:54.000Z",
-              "tier": 2
-            },
-            {
-              "title": "US and China agree 6-month extension to trade truce",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-              "pubDate": "2026-12-23T23:07:50.000Z",
+              "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+              "pubDate": "2026-12-24T05:45:04.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 80,
-          "slug": "us-china-extend-trade-truce-for-six-months"
+          "relevance_score": 8,
+          "importance": 85,
+          "slug": "ceasefire-holds-between-ukraine-and-russia-amid-bombardment"
         },
         {
           "representativeTitle": "US-China Trade Truce Extended Six Months, Tariffs Frozen",
@@ -214,7 +184,7 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "US and China extend trade truce by 6 months, Trump administration says",
+              "title": "US and China extend trade truce by 6 months",
               "source": "Al Jazeera",
               "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
               "pubDate": "2026-12-24T00:30:20.000Z",
@@ -236,7 +206,7 @@ export const newsData = {
           "slug": "us-china-trade-truce-extended-six-months-tariffs-frozen"
         },
         {
-          "representativeTitle": "US and China Extend Trade Truce Amid Global Tensions",
+          "representativeTitle": "US-China Trade Truce, UAE Crypto Investment Shift Noted",
           "sources": [
             "MarketWatch",
             "Bloomberg Markets",
@@ -248,14 +218,21 @@ export const newsData = {
               "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
               "source": "MarketWatch",
               "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-              "pubDate": "2026-12-23T22:03:00.000Z",
+              "pubDate": "2026-12-24T08:03:00.000Z",
               "tier": 2
             },
             {
-              "title": "US and China Agree to Extend Trade Truce",
+              "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-              "pubDate": "2026-12-24T00:49:59.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
+              "pubDate": "2026-12-24T07:05:37.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US Says China Trade Truce Extended for Six Months",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
+              "pubDate": "2026-12-24T05:36:00.000Z",
               "tier": 1
             },
             {
@@ -268,10 +245,124 @@ export const newsData = {
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 8,
+          "importance": 75,
+          "slug": "us-china-trade-truce-uae-crypto-investment-shift-noted"
+        },
+        {
+          "representativeTitle": "US-China Trade Truce Extended Six Months Until July",
+          "sources": [
+            "BBC US",
+            "NBC News",
+            "NPR",
+            "ABC News US"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "US-China trade truce extended by six months",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T04:50:47.000Z",
+              "tier": 1
+            },
+            {
+              "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+              "pubDate": "2026-12-23T21:03:54.000Z",
+              "tier": 2
+            },
+            {
+              "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+              "pubDate": "2026-12-24T06:33:05.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+              "pubDate": "2026-12-23T21:47:12.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
           "sentiment": 0.4,
-          "relevance_score": 9,
+          "relevance_score": 8,
           "importance": 70,
-          "slug": "us-and-china-extend-trade-truce-amid-global-tensions"
+          "slug": "us-china-trade-truce-extended-six-months-until-july"
+        },
+        {
+          "representativeTitle": "Police Shoot Driver After Expressway Rampage Injures Many",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-24T04:06:39.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+              "pubDate": "2026-12-24T04:17:18.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5",
+              "pubDate": "2026-12-24T02:28:22.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "police-shoot-driver-after-expressway-rampage-injures-many"
+        },
+        {
+          "representativeTitle": "Peru mudslide death toll rises amid El Nino",
+          "sources": [
+            "Al Jazeera",
+            "France 24"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Death toll from Nepal flood disaster rises to 4,568",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+              "pubDate": "2026-12-24T08:57:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+              "pubDate": "2026-12-23T21:29:40.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "peru-mudslide-death-toll-rises-amid-el-nino"
         },
         {
           "representativeTitle": "Kenya Declares Ebola Free After Forty-Two Days",
@@ -350,90 +441,6 @@ export const newsData = {
           "slug": "ousted-pms-planned-return-sparks-political-speculation"
         },
         {
-          "representativeTitle": "Trump downplays Iran strikes after meeting.",
-          "sources": [
-            "BBC World",
-            "The Guardian",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-23T15:26:37.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-              "pubDate": "2026-12-23T14:22:17.000Z",
-              "tier": 1
-            },
-            {
-              "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-              "pubDate": "2026-12-23T20:11:16.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 70,
-          "slug": "trump-downplays-iran-strikes-after-meeting"
-        },
-        {
-          "representativeTitle": "Finland intercepts object, claims Russian origin.",
-          "sources": [
-            "BBC World",
-            "SCMP",
-            "Euronews",
-            "Google World"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-23T16:54:36.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Finnish fighter jet shoots down unmanned object that crossed border",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-              "pubDate": "2026-12-23T14:47:34.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Finland's military says the object it shot down over central region came from Russia",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
-              "pubDate": "2026-12-23T12:52:54.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Finland's military says shot down object came from Russia",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmd6X3hEdG93RTZ5WG94UVNZT2NMbU5rdnBWNFN6QjdlY0VjWnJ3ekpxZkFIN01WNllTQ185MkNpR25yTm1ZY2gwTEZhZlVOajRNbkpJMlIwM3VVWTFhN3BrRVRkeWQyT3h1aU1HZmRxU3ZyNEUyOXA5ZmR5UzR3ZnRRWU5SZGc4bDByMVdEUGVRRndXYkJoSWctMjNXV2VILUVYeWxILXoybEI3?oc=5",
-              "pubDate": "2026-12-23T12:52:54.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "finland-intercepts-object-claims-russian-origin"
-        },
-        {
           "representativeTitle": "Guyanese Diplomat Takes Helm of UN Leadership",
           "sources": [
             "Al Jazeera",
@@ -468,7 +475,7 @@ export const newsData = {
               "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
               "source": "Le Monde",
               "link": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
-              "pubDate": "2026-12-23T22:28:53.000Z",
+              "pubDate": "2026-12-23T22:28:51.000Z",
               "tier": 2
             }
           ],
@@ -483,8 +490,8 @@ export const newsData = {
           "representativeTitle": "France moves 2027 election date, avoiding May Day.",
           "sources": [
             "France 24",
-            "Euronews",
-            "Le Monde"
+            "Le Monde",
+            "Google World"
           ],
           "citationCount": 3,
           "rawArticles": [
@@ -503,17 +510,17 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "France reschedules 2027 presidential election following May Day concerns",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-              "pubDate": "2026-12-23T15:46:57.000Z",
-              "tier": 2
-            },
-            {
               "title": "France's 2027 presidential election brought forward by a week to April 11 and 25",
               "source": "Le Monde",
               "link": "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html",
               "pubDate": "2026-12-23T15:23:29.000Z",
+              "tier": 2
+            },
+            {
+              "title": "France advances 2027 presidential election by a week",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
+              "pubDate": "2026-12-23T16:28:40.000Z",
               "tier": 2
             }
           ],
@@ -525,94 +532,129 @@ export const newsData = {
           "slug": "france-moves-2027-election-date-avoiding-may-day"
         },
         {
-          "representativeTitle": "Russia Attacks Ukraine Before Ceasefire; Casualties Reported",
+          "representativeTitle": "Bombing kills eighteen at Pakistani funeral ceremony",
           "sources": [
-            "Sky News",
-            "Le Monde",
-            "IBTimes"
+            "Al Jazeera"
           ],
-          "citationCount": 3,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Two-day Ukraine-Russia ceasefire begins",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-              "pubDate": "2026-12-23T22:56:00.000Z",
-              "tier": 2
+              "title": "Suicide attack kills several at funeral in Pakistan",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+              "pubDate": "2026-12-24T08:46:50.000Z",
+              "tier": 1
             },
             {
-              "title": "Ukraine truce begins after day of massive Russian attacks",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/24/ukraine-truce-begins-after-day-of-massive-russian-attacks_6811576_4.html",
-              "pubDate": "2026-12-23T23:30:50.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Russia Attacks Ukraine Just Before a Planned Ceasefire. At Least 19 Killed.",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/russia-attacks-ukraine-just-before-planned-ceasefire-least-19-killed-3811249",
-              "pubDate": "2026-12-23T14:47:19.000Z",
-              "tier": 2
+              "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+              "pubDate": "2026-12-24T07:41:07.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.9,
-          "relevance_score": 10,
-          "importance": 65,
-          "slug": "russia-attacks-ukraine-before-ceasefire-casualties-reported"
+          "relevance_score": 7,
+          "importance": 60,
+          "slug": "bombing-kills-eighteen-at-pakistani-funeral-ceremony"
         },
         {
-          "representativeTitle": "US-China Truce Boosts Tech Sector Optimism",
+          "representativeTitle": "US-China Tech Rivalry Intensifies Over Key Resources",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
+              "title": "US and China Play Truce or Dare With Chips and Rare Earths",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video",
-              "pubDate": "2026-12-24T04:21:15.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+              "pubDate": "2026-12-24T07:10:58.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "World",
-          "sentiment": 0.4,
+          "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 60,
-          "slug": "us-china-truce-boosts-tech-sector-optimism"
+          "slug": "us-china-tech-rivalry-intensifies-over-key-resources"
         },
         {
-          "representativeTitle": "Police Shoot Driver After Expressway Rampage Injures Many",
+          "representativeTitle": "Trump Signals No Immediate Military Action Against Iran",
           "sources": [
-            "The Guardian",
-            "Google World"
+            "BBC World",
+            "The Guardian"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-              "pubDate": "2026-12-24T04:17:18.000Z",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-23T15:26:37.000Z",
               "tier": 1
             },
             {
-              "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDA1VmJlVjN1cnJZelRGcmsyRHhSUzZrQi0yZmVTZlN1NzczODU4cFlIeUk4VWNQa21PamVTX1NSNTlUc1M5S1pGNUdNWVFrclEwY01NcWFKOFgwLVp0U0dQcEFXSUs0S2lrT2puU0dQcU5hcnA4cktRQWVJdlhsMXdVUkplUjBMZW9jc213WGthSUVZS1hqaGJMR1QtV0JjMXFWLWtucDlVamNxR3dkNDdn?oc=5",
-              "pubDate": "2026-12-24T04:17:00.000Z",
-              "tier": 2
+              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+              "pubDate": "2026-12-23T14:22:17.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "trump-signals-no-immediate-military-action-against-iran"
+        },
+        {
+          "representativeTitle": "Arab World Faces Identity Challenges, Requires Taming",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The Arab world must tame the panther of identity",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+              "pubDate": "2026-12-24T08:04:35.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 55,
-          "slug": "police-shoot-driver-after-expressway-rampage-injures-many"
+          "slug": "arab-world-faces-identity-challenges-requires-taming"
+        },
+        {
+          "representativeTitle": "Rohingya Seek Genocide Ruling at ICJ Court",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+              "pubDate": "2026-12-24T07:33:27.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "rohingya-seek-genocide-ruling-at-icj-court"
         },
         {
           "representativeTitle": "Mudslide Kills Dozens in Second Andes Tragedy",
@@ -645,190 +687,108 @@ export const newsData = {
           "slug": "mudslide-kills-dozens-in-second-andes-tragedy"
         },
         {
-          "representativeTitle": "US-China Tech Tensions Flare Over AI Chips, Rare Earths",
-          "sources": [
-            "The Guardian",
-            "IBTimes"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-              "pubDate": "2026-12-23T17:14:53.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Congress Targets China's Access To AI Chips. Beijing Could Hit Back With An Outright Rare Earth Export Ban.",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/china-rare-earth-controls-us-ai-chip-restrictions-3811264",
-              "pubDate": "2026-12-23T17:28:22.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 65,
-          "slug": "us-china-tech-tensions-flare-over-ai-chips-rare-earths"
-        },
-        {
-          "representativeTitle": "El Nino Fuels Deadly Flooding Across South America",
-          "sources": [
-            "Al Jazeera",
-            "Google World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-              "pubDate": "2026-12-23T21:32:01.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3NTdEk2ajVnTDUzSDJzYW82c1RMWHNQamxiUmNpQWhESnVvX21sYVkyV3JJWXkxV3dOa0pOT2RyeC0zTXVhYmg0MDJmN1NKZzhUdWprZWEyYW9iTnh0THZ3MEx6UXdIN2VWLUZXcXZTTjB2V3VkZjR6N1lHbGtvUktfOEhjOUw0VzY5MmJ3bnZWejJoSnVFRkplWnhTZ2JDNFljSTVwZmEtTTRVUnF0dkdrY9IBuAFBVV95cUxNRWxFRjJja0c2cHFUX1VJa3AyZ3JEZTlYXy1lNjVNSkhzTjNwa0pvcVN5dXpLRjR2UHZycVNFQkR3Q2VLZ002c0NZY2R4YXFXZU11NnU0N1RmalcwX2dlT1pJZExXU2R6clBzaUJzSVB6TFhLd1VqdklVWVd4c21McjNQMHJERnA3bWZXTk1zOWk0cF90UjJaMi1DeWFXSGg0dEplMnNQbWc4VTZmQlFsVlhnZlg5UHdW?oc=5",
-              "pubDate": "2026-12-23T21:34:51.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "el-nino-fuels-deadly-flooding-across-south-america"
-        },
-        {
-          "representativeTitle": "Protests Halt Beirut Amid Escalating Political Tensions",
+          "representativeTitle": "Finland Shoots Down Unmanned Object Near Russia Border",
           "sources": [
             "BBC World",
+            "SCMP",
             "Google World"
           ],
-          "citationCount": 2,
+          "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+              "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-23T16:56:28.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-23T16:54:36.000Z",
               "tier": 1
             },
             {
-              "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+              "title": "Finnish fighter jet shoots down unmanned object that crossed border",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+              "pubDate": "2026-12-23T14:47:34.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Finland's military says shot down object came from Russia",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5",
-              "pubDate": "2026-12-23T20:25:24.000Z",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmd6X3hEdG93RTZ5WG94UVNZT2NMbU5rdnBWNFN6QjdlY0VjWnJ3ekpxZkFIN01WNllTQ185MkNpR25yTm1ZY2gwTEZhZlVOajRNbkpJMlIwM3VVWTFhN3BrRVRkeWQyT3h1aU1HZmRxU3ZyNEUyOXA5ZmR5UzR3ZnRRWU5SZGc4bDByMVdEUGVRRndXYkJoSWctMjNXV2VILUVYeWxILXoybEI3?oc=5",
+              "pubDate": "2026-12-23T12:52:54.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
+          "relevance_score": 7,
           "importance": 60,
-          "slug": "protests-halt-beirut-amid-escalating-political-tensions"
+          "slug": "finland-shoots-down-unmanned-object-near-russia-border"
         },
         {
-          "representativeTitle": "Saudi Forces Engage Houthis Over Energy Sites",
+          "representativeTitle": "US Gains $45 Billion From EU Russian Energy Ban",
           "sources": [
-            "Al Jazeera"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-              "pubDate": "2026-12-24T04:36:40.000Z",
+              "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T05:00:27.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "World",
-          "sentiment": -0.4,
+          "sentiment": 0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "saudi-forces-engage-houthis-over-energy-sites"
+          "slug": "us-gains-45-billion-from-eu-russian-energy-ban"
         },
         {
-          "representativeTitle": "Pakistani Strikes Kill People Amid Escalating Border Fighting",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-              "pubDate": "2026-12-24T04:19:44.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "pakistani-strikes-kill-people-amid-escalating-border-fighting"
-        },
-        {
-          "representativeTitle": "Two Indigenous People Die in Custody in WA",
+          "representativeTitle": "Three Children Found After Missing Boat Search",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Two Indigenous people die in custody on the same day in Western Australia",
+              "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-              "pubDate": "2026-12-24T03:43:01.000Z",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+              "pubDate": "2026-12-24T08:50:31.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "two-indigenous-people-die-in-custody-in-wa"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "three-children-found-after-missing-boat-search"
         },
         {
-          "representativeTitle": "UN Appoints Pollard as Interim Secretary-General",
+          "representativeTitle": "Syrian church vandalized before Christmas holiday.",
           "sources": [
-            "France 24",
-            "Google World"
+            "Al Jazeera"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-              "pubDate": "2026-12-23T21:05:23.000Z",
+              "title": "Church vandalised ahead of Christmas in Syria",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+              "pubDate": "2026-12-24T08:22:59.000Z",
               "tier": 1
-            },
-            {
-              "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
-              "pubDate": "2026-12-23T20:38:04.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 55,
-          "slug": "un-appoints-pollard-as-interim-secretary-general"
+          "importance": 50,
+          "slug": "syrian-church-vandalized-before-christmas-holiday"
         },
         {
           "representativeTitle": "SpaceX slows satellite comms system in Ukraine",
@@ -853,70 +813,70 @@ export const newsData = {
           "slug": "spacex-slows-satellite-comms-system-in-ukraine"
         },
         {
-          "representativeTitle": "India's Oil Fuels Boost Global Demand Influence",
+          "representativeTitle": "UK Politician Discusses Support for Childbearing Women",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Bridget Phillipson says it should be easier for women to have more babies – UK politics live",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+              "pubDate": "2026-12-24T09:16:56.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "uk-politician-discusses-support-for-childbearing-women"
+        },
+        {
+          "representativeTitle": "Zimbabwe reviews lithium export permits for miners",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
+              "title": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
-              "pubDate": "2026-12-24T04:14:22.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/zimbabwe-considers-lithium-export-permits-for-certain-miners",
+              "pubDate": "2026-12-24T08:11:48.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "World",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "indias-oil-fuels-boost-global-demand-influence"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "zimbabwe-reviews-lithium-export-permits-for-miners"
         },
         {
-          "representativeTitle": "Finland Shoots Down Object, Probes Airspace Violation",
+          "representativeTitle": "South Korean Students Protest Against Chief Justice Impeachment",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Finland shoots down flying object, probes suspected airspace violation",
+              "title": "South Korean students protest against chief justice’s impeachment",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-              "pubDate": "2026-12-24T03:46:57.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+              "pubDate": "2026-12-24T08:07:24.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "finland-shoots-down-object-probes-airspace-violation"
-        },
-        {
-          "representativeTitle": "Peru landslide claims lives; rescue operations ongoing.",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Peru landslide death toll jumps as rescue efforts continue",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T03:38:18.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "peru-landslide-claims-lives-rescue-operations-ongoing"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "south-korean-students-protest-against-chief-justice-impeachment"
         },
         {
           "representativeTitle": "Trump Administration Revokes Visas for Guatemalan Officials",
@@ -961,66 +921,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "trump-pushes-cuba-leader-castro-heir-emerges"
-        },
-        {
-          "representativeTitle": "Russian Strikes Hit Ukraine Amid Truce Talk",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-              "pubDate": "2026-12-23T14:37:33.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "russian-strikes-hit-ukraine-amid-truce-talk"
-        },
-        {
-          "representativeTitle": "UAE Investors Back Crypto Amid Democratic Oversight Fears",
-          "sources": [
-            "NBC News",
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
-              "pubDate": "2026-12-23T17:58:35.000Z",
-              "tier": 2
-            },
-            {
-              "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/uae-investors-pulling-stake-trump-family-linked-crypto-139150786",
-              "pubDate": "2026-12-23T18:13:18.000Z",
-              "tier": 2
-            },
-            {
-              "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUJPTzFDendYcXhucVFSMWFwQ09waU54clFkYWJDdzFGc1p2Qy1hWVlDakVBQk41Z0xtX0JmczF2Q0IwRkJaZVBVR2FRclVwMVhKcTJvaWhjX1Z4Q1Y4ZXRKWEctNktpdWRHdmdEZzZBcG0zTDl5Y1Y4X1RoMG1ueHYzMW9hN1Jzc2NpbnZSVWEtT1M0SzVDaHNuOHVBeEYwdzB6aFJ0bw?oc=5",
-              "pubDate": "2026-12-23T18:42:37.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "uae-investors-back-crypto-amid-democratic-oversight-fears"
         },
         {
           "representativeTitle": "Cyber Conflict Threatens Global Digital Infrastructure Stability",
@@ -1075,77 +975,17 @@ export const newsData = {
           "slug": "court-drops-charges-against-vampire-author-in-mexico"
         },
         {
-          "representativeTitle": "Australia faces poor weather before Christmas Day",
+          "representativeTitle": "UN Approves Caretaker SG After Long Stalemate",
           "sources": [
-            "The Guardian"
+            "ABC News US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-              "pubDate": "2026-12-24T04:56:33.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 5,
-          "importance": 40,
-          "slug": "australia-faces-poor-weather-before-christmas-day"
-        },
-        {
-          "representativeTitle": "South Korea Settlement Concludes Major Legal Dispute",
-          "sources": [
-            "BBC Business",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-              "source": "BBC Business",
-              "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T03:20:17.000Z",
-              "tier": 2
-            },
-            {
-              "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYmZ2dFo3d2hLcjVIcGh0Mi01OXIzR01mTVNpeWdUbWlGVnlMLXNHRHpLams4bVlyU09XeHhmRldJYjF4Y0lWcGNTWjBtQ3c1N19qWTNuVVJGSlU?oc=5",
-              "pubDate": "2026-12-24T03:20:17.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "south-korea-settlement-concludes-major-legal-dispute"
-        },
-        {
-          "representativeTitle": "Trump meets Israeli official; diplomatic talks expected.",
-          "sources": [
-            "NPR",
-            "ABC News US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-              "pubDate": "2026-12-23T12:14:37.000Z",
-              "tier": 2
-            },
-            {
-              "title": "What to know about the meeting between Trump and Israel's Eisenkot",
+              "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
               "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
-              "pubDate": "2026-12-23T18:13:15.000Z",
+              "link": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
+              "pubDate": "2026-12-24T06:58:14.000Z",
               "tier": 2
             }
           ],
@@ -1153,30 +993,8 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": 0,
           "relevance_score": 7,
-          "importance": 45,
-          "slug": "trump-meets-israeli-official-diplomatic-talks-expected"
-        },
-        {
-          "representativeTitle": "Long-serving worker vital to Mexico City infrastructure.",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-              "pubDate": "2026-12-23T15:47:29.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "long-serving-worker-vital-to-mexico-city-infrastructure"
+          "importance": 40,
+          "slug": "un-approves-caretaker-sg-after-long-stalemate"
         }
       ]
     },
@@ -1214,6 +1032,44 @@ export const newsData = {
           "slug": "trump-admin-blocked-deporting-somali-refugee-immigrants"
         },
         {
+          "representativeTitle": "Three Workers Killed at Texas Construction Site",
+          "sources": [
+            "NBC News",
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Watch: Texas warehouse collapses with workers inside",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
+              "pubDate": "2026-12-23T22:26:15.000Z",
+              "tier": 2
+            },
+            {
+              "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
+              "pubDate": "2026-12-24T06:58:14.000Z",
+              "tier": 2
+            },
+            {
+              "title": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
+              "pubDate": "2026-12-24T01:33:20.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "three-workers-killed-at-texas-construction-site"
+        },
+        {
           "representativeTitle": "Severe Weather Disrupts US Travel Before Christmas Holiday",
           "sources": [
             "BBC US"
@@ -1241,6 +1097,28 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 60,
           "slug": "severe-weather-disrupts-us-travel-before-christmas-holiday"
+        },
+        {
+          "representativeTitle": "Weather Disrupts Holiday Air Travel Across Eastern US",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+              "pubDate": "2026-12-24T07:39:57.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "weather-disrupts-holiday-air-travel-across-eastern-us"
         },
         {
           "representativeTitle": "Man Found Dead Near Brooklyn Nightclub Site",
@@ -1273,44 +1151,6 @@ export const newsData = {
           "slug": "man-found-dead-near-brooklyn-nightclub-site"
         },
         {
-          "representativeTitle": "Construction Collapse Kills Three Workers in Texas",
-          "sources": [
-            "NBC News",
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Watch: Texas warehouse collapses with workers inside",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
-              "pubDate": "2026-12-23T22:26:15.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
-              "pubDate": "2026-12-23T23:47:11.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
-              "pubDate": "2026-12-24T01:33:20.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "construction-collapse-kills-three-workers-in-texas"
-        },
-        {
           "representativeTitle": "White House Property Sale to Trump Foundation Under Scrutiny",
           "sources": [
             "BBC US"
@@ -1340,26 +1180,56 @@ export const newsData = {
           "slug": "white-house-property-sale-to-trump-foundation-under-scrutiny"
         },
         {
-          "representativeTitle": "Trump signs massive farm bill into federal law",
+          "representativeTitle": "Political rhetoric criticized for perceived religious overtones",
           "sources": [
-            "Al Jazeera"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump signs $1.4 trillion farm bill into law",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-              "pubDate": "2026-12-24T03:43:41.000Z",
+              "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T05:00:09.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "trump-signs-massive-farm-bill-into-federal-law"
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "political-rhetoric-criticized-for-perceived-religious-overtones"
+        },
+        {
+          "representativeTitle": "Severe Weather Expected Across Eastern United States",
+          "sources": [
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547",
+              "pubDate": "2026-12-24T08:38:41.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+              "pubDate": "2026-12-24T05:01:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "severe-weather-expected-across-eastern-united-states"
         },
         {
           "representativeTitle": "Work Permit Delays Threaten International Graduates' Futures",
@@ -1382,6 +1252,36 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "work-permit-delays-threaten-international-graduates-futures"
+        },
+        {
+          "representativeTitle": "Woman Killed By Oregon Police Officer Traveling Home",
+          "sources": [
+            "ABC News Top",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Utah woman traveling home for Christmas fatally shot by Oregon police officer",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/US/utah-woman-traveling-home-christmas-fatally-shot-oregon/story?id=139152688",
+              "pubDate": "2026-12-23T23:56:11.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Utah woman traveling home for Christmas fatally shot by Oregon police officer - ABC News",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmxZVlBPZVV4UUdsZkx4bThlcjhHZGlfR3RwRC1sd2NpTHRoR0pKY0d2UEVsV01rRE5CWjJoaVQ0aEdrMXNvUnhsN09ndXVlVFRFelczbWx2b0tXRW9QV3FVSVN3azlRb3otM1QxVEpYUENrWURkcEFTMHVQS21RcXRHNmlNNVVKa3VKTEs5blprUjhpcGFxcE5yVlhtUdIBowFBVV95cUxQRWJpWFFmS3lKV2s5Y29ZWkE0QVV2NGRkQU1PRGVraDZQdTdUeXlkWTgxX1NDaVVzSm9BcGg2RjV4SzdzV1c5VmFnTmpqMEhveF9JVDdTRk1yUFRiZkV0bFFxYUlhazRmc0xVWGs3VWs0aFhuVnZ5dlZzemZsMkRsUEsxbEdocmM1bktNMzByWjh6NlFIWjk1cHlndFYzRmxHd3VR?oc=5",
+              "pubDate": "2026-12-23T23:39:50.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "woman-killed-by-oregon-police-officer-traveling-home"
         },
         {
           "representativeTitle": "Arkansas Lawyers Get Reprieve From Bar Exam Scandal",
@@ -1412,36 +1312,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 40,
           "slug": "arkansas-lawyers-get-reprieve-from-bar-exam-scandal"
-        },
-        {
-          "representativeTitle": "DHS Fires ICE Officer After Fatal Maine Shooting",
-          "sources": [
-            "NBC News",
-            "ABC News US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
-              "pubDate": "2026-12-23T17:33:45.000Z",
-              "tier": 2
-            },
-            {
-              "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/department-homeland-security-fired-ice-officer-fatally-shot-139150426",
-              "pubDate": "2026-12-23T18:13:19.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 50,
-          "slug": "dhs-fires-ice-officer-after-fatal-maine-shooting"
         },
         {
           "representativeTitle": "Ohio Governor Urges Reforms After Abuse Allegations",
@@ -1494,36 +1364,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "judge-overturns-election-victory-of-young-democrat"
-        },
-        {
-          "representativeTitle": "Democrats challenge Trump's agency overhaul plans.",
-          "sources": [
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/democrats-seek-halt-trumps-overhaul-agencies-oversee-national-139154404",
-              "pubDate": "2026-12-23T21:03:30.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVkyUk9CQzJ2a1dBWWtTOTNGN2VTQzBVSEdSSVZJaW1WRTAyb2dMRFoyNkxiR2I2SEZ6dHc4bGphYWRieXVEeWtSd0M0a2NWb09TRWhsc09jcjdaaDg1N1R5SWlobS02eTZFNDh0T2Z2LWlxUEwzWmxBUTBCNWhhdmJjeVVMWWxidXZMcWdVTFVJZWlFRjNsdVJlZ2tnQkU4U1dTdTVlZHJ4a3pMamdOazJ5MS1DYkZwTDEw?oc=5",
-              "pubDate": "2026-12-23T20:56:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "democrats-challenge-trumps-agency-overhaul-plans"
         },
         {
           "representativeTitle": "Man Shot by Officer Released After Assault Plea",
@@ -1584,36 +1424,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 40,
           "slug": "ma-gov-healey-joins-trump-backed-tax-credit-program"
-        },
-        {
-          "representativeTitle": "NYC pledges safety improvements for transit users",
-          "sources": [
-            "NBC News",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/new-pledge-help-new-york-city-residents-get-home-safe-trains-sidewalks-rcna616138",
-              "pubDate": "2026-12-23T19:16:44.000Z",
-              "tier": 2
-            },
-            {
-              "title": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUh5MDlCTG5ORmFhUkNaeTlLb0g1enVqLUNzbTFmWFJOcjMyU2JtUHpsVXFJdHJib0ZNenFLSFZJOUpWaDZaUm9HVVhaaC04clBUZ0pKVzhRVmhjYTJEWEVpVVFZUUFad0JlYzhodkdyYkRCdUFvWTlFcXJIelA4X1ZmZnd2UWZiTXRQZXppbURZZ19hMFVIeFR5a2F4ZHY5YmxLek1FclNnaHNuMHd3YTV3dmFncFd5QWc?oc=5",
-              "pubDate": "2026-12-23T19:16:44.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "nyc-pledges-safety-improvements-for-transit-users"
         }
       ]
     },
@@ -1621,127 +1431,237 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "Rare-Earth Stocks Dip Following US-China Truce Extension",
+          "representativeTitle": "Analysts Assess Stock Valuation: No Extreme Overvaluation Found",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+              "title": "Stocks Aren't Egregiously Overvalued: Market Analysis",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-              "pubDate": "2026-12-24T03:02:48.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-              "pubDate": "2026-12-23T13:22:28.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 60,
-          "slug": "rare-earth-stocks-dip-following-us-china-truce-extension"
-        },
-        {
-          "representativeTitle": "Foreign Selling Pressure Hits Vietnam Stock Market Hard",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/foreigners-sell-vietnam-stocks-at-record-pace-to-chase-ai-gains",
-              "pubDate": "2026-12-24T04:38:33.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "foreign-selling-pressure-hits-vietnam-stock-market-hard"
-        },
-        {
-          "representativeTitle": "Indian Stock Turnover Trails Record Amid Investor Caution",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
-              "pubDate": "2026-12-24T02:34:18.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "indian-stock-turnover-trails-record-amid-investor-caution"
-        },
-        {
-          "representativeTitle": "Brokers Use AI Bots to Boost Retail Trading Activity",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
-              "pubDate": "2026-12-24T01:00:09.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-aren-t-egregiously-overvalued-3-min-mliv-video",
+              "pubDate": "2026-12-24T08:24:56.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
           "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "brokers-use-ai-bots-to-boost-retail-trading-activity"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "analysts-assess-stock-valuation-no-extreme-overvaluation-found"
         },
         {
-          "representativeTitle": "Carlsberg India Stock Jumps Amid IPO Optimism",
+          "representativeTitle": "Asian Stocks Expected to Rise on Trade Truce",
           "sources": [
-            "Bloomberg Markets"
+            "Google US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Carlsberg India Shares Pop 24% on Debut In Boost for Peer IPOs",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
-              "pubDate": "2026-12-24T01:30:00.000Z",
-              "tier": 1
+              "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+              "pubDate": "2026-12-24T05:57:00.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "US",
           "aiCategory": "Stocks",
           "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "carlsberg-india-stock-jumps-amid-ipo-optimism"
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "asian-stocks-expected-to-rise-on-trade-truce"
         }
       ]
     },
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Major £30B Bid Nears Completion for FTSE 100",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "£30 Billion Imperial Brands Bid Brings FTSE 100’s Biggest Deal Since 2018 Closer",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer",
+              "pubDate": "2026-12-24T07:35:20.000Z",
+              "tier": 1
+            },
+            {
+              "title": "FTSE 100 Extends Festive Rally as Imperial Brands Bounces",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today",
+              "pubDate": "2026-12-24T06:44:58.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 60,
+          "slug": "major-30b-bid-nears-completion-for-ftse-100"
+        },
+        {
+          "representativeTitle": "European Gas Prices Face Extended Downtrend Period",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+              "pubDate": "2026-12-24T07:38:19.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "european-gas-prices-face-extended-downtrend-period"
+        },
+        {
+          "representativeTitle": "SpiceJet Faces Boeing Fleet Loss Amid Operational Crisis",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Grounded SpiceJet Faces Loss of All Its Boeing Jets Within Weeks",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks",
+              "pubDate": "2026-12-24T06:24:38.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "spicejet-faces-boeing-fleet-loss-amid-operational-crisis"
+        },
+        {
+          "representativeTitle": "India's Bank Reforms Depend on Investor Confidence Levels",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "India's Bank Reforms Hinge on Investor Confidence",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
+              "pubDate": "2026-12-24T05:58:25.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "indias-bank-reforms-depend-on-investor-confidence-levels"
+        },
+        {
+          "representativeTitle": "Wall Street Buybacks Hit Record High Despite AI Spending",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+              "pubDate": "2026-12-24T05:00:18.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "wall-street-buybacks-hit-record-high-despite-ai-spending"
+        },
+        {
+          "representativeTitle": "Investment Bank Forecasts US Inflation Outlook for 2027",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-24/neuberger-berman-optimistic-about-us-inflation-in-2027-video",
+              "pubDate": "2026-12-24T08:19:46.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "investment-bank-forecasts-us-inflation-outlook-for-2027"
+        },
+        {
+          "representativeTitle": "Tobacco Group Eyes Fifth Takeover Bid From Rivals",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+              "pubDate": "2026-12-24T07:55:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "tobacco-group-eyes-fifth-takeover-bid-from-rivals"
+        },
+        {
+          "representativeTitle": "Imperial Brands Considers Major £30 Billion Takeover Bid",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T07:17:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "imperial-brands-considers-major-30-billion-takeover-bid"
+        },
         {
           "representativeTitle": "Gold Moves Amid Fed Rate Path Uncertainty After Data",
           "sources": [
@@ -1750,7 +1670,7 @@ export const newsData = {
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Gold Fluctuates as Traders Assess Fed Rate Path After US Data",
+              "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
               "source": "Bloomberg Markets",
               "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
               "pubDate": "2026-12-24T00:06:52.000Z",
@@ -1765,48 +1685,48 @@ export const newsData = {
           "slug": "gold-moves-amid-fed-rate-path-uncertainty-after-data"
         },
         {
-          "representativeTitle": "Nissan reacts to reported Honda merger discussions.",
+          "representativeTitle": "Trump Family Crypto Ventures Face Digital Asset Losses",
           "sources": [
-            "Bloomberg Markets"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Nissan Jumps on Reports of Honda Merger Talk",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
-              "pubDate": "2026-12-24T05:05:55.000Z",
+              "title": "Trump family crypto ventures hard hit in digital assets slump",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+              "pubDate": "2026-12-24T05:00:18.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "Business",
           "aiCategory": "Business",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "nissan-reacts-to-reported-honda-merger-discussions"
+          "slug": "trump-family-crypto-ventures-face-digital-asset-losses"
         },
         {
-          "representativeTitle": "Japan Bond Auction Proceeds Despite Higher Yields",
+          "representativeTitle": "Diesel Prices Drop Below Five Dollars Per Gallon",
           "sources": [
-            "Bloomberg Markets"
+            "NPR"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Japan’s Two-Year Bond Auction Passes Smoothly on Elevated Yields",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
-              "pubDate": "2026-12-24T03:41:17.000Z",
-              "tier": 1
+              "title": "Diesel falls below $5 a gallon for the first time in months",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+              "pubDate": "2026-12-24T08:43:50.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "US",
           "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "japan-bond-auction-proceeds-despite-higher-yields"
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "diesel-prices-drop-below-five-dollars-per-gallon"
         },
         {
           "representativeTitle": "UAE Royal Backing Pulls From Trump Crypto Firm",
@@ -1831,26 +1751,26 @@ export const newsData = {
           "slug": "uae-royal-backing-pulls-from-trump-crypto-firm"
         },
         {
-          "representativeTitle": "Oil Market Analysis Provided for December Twenty-Fourth",
+          "representativeTitle": "Oil Prices Fall Amid Easing Middle East Supply Fears",
           "sources": [
-            "Bloomberg Markets"
+            "WSJ US Business"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Latest Oil Market News and Analysis for Dec. 24",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-              "pubDate": "2026-12-23T23:10:41.000Z",
-              "tier": 1
+              "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-24T07:53:00.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "Business",
           "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "oil-market-analysis-provided-for-december-twenty-fourth"
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "oil-prices-fall-amid-easing-middle-east-supply-fears"
         },
         {
           "representativeTitle": "Palo Alto acquires Terra Security for AI defense",
@@ -1873,28 +1793,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "palo-alto-acquires-terra-security-for-ai-defense"
-        },
-        {
-          "representativeTitle": "PwC Boss and Huang Interact Publicly at Event",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-              "pubDate": "2026-12-23T11:00:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 4,
-          "importance": 35,
-          "slug": "pwc-boss-and-huang-interact-publicly-at-event"
         },
         {
           "representativeTitle": "Major Carriers Compare Unlimited Phone Plans for Consumers",
@@ -1924,36 +1822,6 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "AI Agents Risk Bypassing Safety Protocols, Report Warns",
-          "sources": [
-            "BBC World",
-            "IBTimes"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-23T12:36:17.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Rogue Anthropic AI Agents Could Go Undetected Internally and Create 'Catastrophic Risks': Report",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/metr-report-anthropic-ai-agents-evade-detection-3811268",
-              "pubDate": "2026-12-23T18:17:31.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 65,
-          "slug": "ai-agents-risk-bypassing-safety-protocols-report-warns"
-        },
-        {
           "representativeTitle": "Tesla Delivers Wheel-less Cybercab to Private Buyer",
           "sources": [
             "TechCrunch",
@@ -1982,28 +1850,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 55,
           "slug": "tesla-delivers-wheel-less-cybercab-to-private-buyer"
-        },
-        {
-          "representativeTitle": "Jobseeker Medical Data Exposed in Cyber Breach",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-              "pubDate": "2026-12-24T04:10:09.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "jobseeker-medical-data-exposed-in-cyber-breach"
         },
         {
           "representativeTitle": "AI Leader Proposes New Federal Agency Oversight",
@@ -2202,6 +2048,80 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
+          "representativeTitle": "SpaceX Moon Ambitions Highlight Future Exploration Potential",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The SpaceX moonshot | FT Film",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+              "pubDate": "2026-12-24T05:01:35.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "spacex-moon-ambitions-highlight-future-exploration-potential"
+        },
+        {
+          "representativeTitle": "Astronomical event visible globally tonight, celestial display.",
+          "sources": [
+            "France 24",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "The last supermoon of the year lights up skies around the world",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
+              "pubDate": "2026-12-24T08:17:22.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Biggest supermoon of the year lights up night sky",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/biggest-supermoon-of-the-year-lights-up-night-sky-see-stunning-pictures-13627082",
+              "pubDate": "2026-12-23T13:34:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 3,
+          "importance": 35,
+          "slug": "astronomical-event-visible-globally-tonight-celestial-display"
+        },
+        {
+          "representativeTitle": "Reviewing Top Scientific Achievements of 2026",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The 26 Coolest Scientific Achievements of 2026",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
+              "pubDate": "2026-12-24T08:32:42.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "reviewing-top-scientific-achievements-of-2026"
+        },
+        {
           "representativeTitle": "Arizona plans facility for screwworm rapid response",
           "sources": [
             "Fox News",
@@ -2259,6 +2179,36 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 55,
           "slug": "stratospheric-airships-nearing-operational-readiness-milestone"
+        },
+        {
+          "representativeTitle": "Graphene surfaces show unusual magnetic, superconducting states",
+          "sources": [
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+              "pubDate": "2026-12-23T20:20:05.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yOFV2dGhSQURsam9HeXllV3J1RGxCMHBLSWlIY0dzUWtQUkcydW5oZndNQTdsbFZzM1I5NFg4OWNQVGppcDNia29TV2F4TjNjbFFsamw5YnhYTXFvWnFLNmpiZkV3VE03X20wYllCc3FhZEljUVJlZHhnZ1kwSDg?oc=5",
+              "pubDate": "2026-12-23T20:20:05.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "graphene-surfaces-show-unusual-magnetic-superconducting-states"
         },
         {
           "representativeTitle": "Curiosity Rover Marks Longest Mars Exploration Record",
@@ -2333,6 +2283,36 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "new-drug-class-promises-breakthrough-for-blood-cancer"
+        },
+        {
+          "representativeTitle": "Physicists use light to image atoms non-invasively",
+          "sources": [
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+              "pubDate": "2026-12-23T21:40:03.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nR043eXliR0JDZXNJTUlIR3RhYkdta3B5Y3NGcjlxM2I5S3FmRnNIVE5OQ09INnFvSjZBUzY0djRONWRxeF9kaWdwc0xIUUtTODVwV0pET3pWWnV5YWV3Q1BBUWxwOVh5dXlieHhyc28?oc=5",
+              "pubDate": "2026-12-23T21:40:03.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "physicists-use-light-to-image-atoms-non-invasively"
         },
         {
           "representativeTitle": "Rock Addition to Farms May Remove Atmospheric CO₂",
