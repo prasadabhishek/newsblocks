@@ -1,6 +1,6 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-25T09:53:32.441Z",
+  "lastUpdated": "2026-12-25T13:57:04.077Z",
   "children": [
     {
       "name": "World",
@@ -9,40 +9,18 @@ export const newsData = {
           "representativeTitle": "Truce Holds in Ukraine Amid Blame Exchanges",
           "sources": [
             "BBC World",
-            "Al Jazeera",
             "France 24",
             "SCMP",
-            "Euronews",
-            "Le Monde"
+            "Le Monde",
+            "Google World"
           ],
-          "citationCount": 6,
+          "citationCount": 5,
           "rawArticles": [
             {
-              "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-25T09:02:53.000Z",
-              "tier": 1
-            },
-            {
-              "title": "A Ukrainian soldier prays for peace on Christmas",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-              "pubDate": "2026-12-25T05:47:58.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-              "pubDate": "2026-12-25T03:58:01.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Pope Leo prays for peace as world celebrates Christmas",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-              "pubDate": "2026-12-25T03:25:43.000Z",
+              "pubDate": "2026-12-25T13:03:48.000Z",
               "tier": 1
             },
             {
@@ -60,17 +38,17 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
-              "pubDate": "2026-12-25T06:51:42.000Z",
-              "tier": 2
-            },
-            {
-              "title": "War in Ukraine: Christmas truce holds despite violations",
+              "title": "Ukraine and Russia report violations as Christmas truce nears end",
               "source": "Le Monde",
               "link": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
               "pubDate": "2026-12-24T22:56:05.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+              "pubDate": "2026-12-25T11:16:01.000Z",
               "tier": 2
             }
           ],
@@ -78,83 +56,46 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": 0,
           "relevance_score": 8,
-          "importance": 100,
+          "importance": 85,
           "slug": "truce-holds-in-ukraine-amid-blame-exchanges"
         },
         {
-          "representativeTitle": "Peru Mudslide Claims Lives, Linked to El Nino",
+          "representativeTitle": "Ceasefire Holds Despite Frontline Violations Reported",
           "sources": [
-            "BBC World",
             "Al Jazeera",
-            "France 24"
+            "France 24",
+            "Sky News"
           ],
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Peru landslide death toll jumps as rescue efforts continue",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T13:07:54.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+              "title": "Russia says ceasefire holding as both sides report thousands of violations",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-              "pubDate": "2026-12-25T06:55:02.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+              "pubDate": "2026-12-25T13:23:27.000Z",
               "tier": 1
             },
             {
-              "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+              "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
               "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-              "pubDate": "2026-12-24T12:22:21.000Z",
+              "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+              "pubDate": "2026-12-24T19:54:09.000Z",
               "tier": 1
+            },
+            {
+              "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+              "pubDate": "2026-12-24T18:25:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 80,
-          "slug": "peru-mudslide-claims-lives-linked-to-el-nino"
-        },
-        {
-          "representativeTitle": "Ousted PM Plans Return Despite Death Sentence",
-          "sources": [
-            "BBC World",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T12:46:02.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-              "pubDate": "2026-12-25T09:42:12.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Bangladesh: Hasina plans return despite death sentence",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-              "pubDate": "2026-12-24T11:37:09.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 8,
-          "importance": 80,
-          "slug": "ousted-pm-plans-return-despite-death-sentence"
+          "importance": 75,
+          "slug": "ceasefire-holds-despite-frontline-violations-reported"
         },
         {
           "representativeTitle": "China Urges US to Halt Force Threats Against Cuba",
@@ -194,6 +135,43 @@ export const newsData = {
           "slug": "china-urges-us-to-halt-force-threats-against-cuba"
         },
         {
+          "representativeTitle": "Sudan Military Reports RSF Crossing Border From Ethiopia",
+          "sources": [
+            "Al Jazeera",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+              "pubDate": "2026-12-25T12:05:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+              "pubDate": "2026-12-25T10:04:12.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+              "pubDate": "2026-12-25T11:30:34.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "sudan-military-reports-rsf-crossing-border-from-ethiopia"
+        },
+        {
           "representativeTitle": "Leaders Urge Ceasefire Extension Between Russia and Ukraine",
           "sources": [
             "The Guardian",
@@ -224,60 +202,37 @@ export const newsData = {
           "slug": "leaders-urge-ceasefire-extension-between-russia-and-ukraine"
         },
         {
-          "representativeTitle": "US Restricts China AI Chips; Beijing Threatens Retaliation",
+          "representativeTitle": "Conflict Escalates Amid Accusations of Truce Violations",
           "sources": [
-            "NBC News",
-            "ABC News Top",
-            "Google US",
-            "Google Stocks"
+            "France 24",
+            "Euronews"
           ],
-          "citationCount": 4,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Trump says he will sign chips export control bill",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
-              "pubDate": "2026-12-24T23:52:34.000Z",
-              "tier": 2
+              "title": "Kyiv, Moscow trade blame over ceasefire violations",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+              "pubDate": "2026-12-25T11:33:43.000Z",
+              "tier": 1
             },
             {
-              "title": "Trump will sign sweeping export controls bill despite reservations",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-              "pubDate": "2026-12-24T17:38:30.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
-              "pubDate": "2026-12-25T05:50:25.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-              "pubDate": "2026-12-25T09:26:50.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-              "pubDate": "2026-12-25T09:26:50.000Z",
+              "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+              "pubDate": "2026-12-25T06:51:42.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 65,
-          "slug": "us-restricts-china-ai-chips-beijing-threatens-retaliation"
+          "slug": "conflict-escalates-amid-accusations-of-truce-violations"
         },
         {
-          "representativeTitle": "Pope calls for service to wounded humanity at Mass",
+          "representativeTitle": "Pope offers blessings for global conflict zones.",
           "sources": [
             "Al Jazeera",
             "SCMP",
@@ -300,6 +255,13 @@ export const newsData = {
               "tier": 2
             },
             {
+              "title": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+              "pubDate": "2026-12-25T12:35:01.000Z",
+              "tier": 2
+            },
+            {
               "title": "Pope Leo XIV urges service to a 'wounded and humiliated' humanity at Christmas Night Mass",
               "source": "Euronews",
               "link": "https://www.euronews.com/2026/12/25/pope-leo-xiv-urges-service-to-a-wounded-and-humiliated-humanity-at-christmas-night-mass",
@@ -309,97 +271,118 @@ export const newsData = {
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 55,
-          "slug": "pope-calls-for-service-to-wounded-humanity-at-mass"
+          "slug": "pope-offers-blessings-for-global-conflict-zones"
         },
         {
-          "representativeTitle": "Russia Launches Attacks on Ukraine Before Ceasefire",
+          "representativeTitle": "Gaza Widows Face Trauma Amidst Endless Responsibilities",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+              "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-              "pubDate": "2026-12-25T07:26:31.000Z",
+              "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+              "pubDate": "2026-12-25T12:05:58.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 10,
-          "importance": 65,
-          "slug": "russia-launches-attacks-on-ukraine-before-ceasefire"
-        },
-        {
-          "representativeTitle": "IMF Surcharges Accused of Undermining Democracy Globally",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-              "pubDate": "2026-12-25T08:15:01.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "imf-surcharges-accused-of-undermining-democracy-globally"
-        },
-        {
-          "representativeTitle": "Trump Signals Potential Military Action Against Cuba",
-          "sources": [
-            "France 24",
-            "Le Monde"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-              "pubDate": "2026-12-24T21:29:40.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump says he'll decide within weeks on possible Cuba military operations",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html",
-              "pubDate": "2026-12-24T21:48:24.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
+          "sentiment": -0.9,
+          "relevance_score": 9,
           "importance": 60,
-          "slug": "trump-signals-potential-military-action-against-cuba"
+          "slug": "gaza-widows-face-trauma-amidst-endless-responsibilities"
         },
         {
-          "representativeTitle": "Russian Strikes Wound Four in Zaporizhzhia Despite Truce",
+          "representativeTitle": "Russian Attacks Kill Two in Ukraine Amid Truce Claims",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+              "pubDate": "2026-12-25T11:58:39.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "russian-attacks-kill-two-in-ukraine-amid-truce-claims"
+        },
+        {
+          "representativeTitle": "Israeli Officers Face Anger Over Selfie With Woman",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+              "pubDate": "2026-12-25T10:37:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "israeli-officers-face-anger-over-selfie-with-woman"
+        },
+        {
+          "representativeTitle": "Pope prays for end to humanity's darkness",
           "sources": [
             "France 24"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+              "title": "Pope seeks end to humanity's darkness",
               "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-              "pubDate": "2026-12-25T06:18:22.000Z",
+              "link": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+              "pubDate": "2026-12-25T12:18:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+              "pubDate": "2026-12-25T03:25:43.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "pope-prays-for-end-to-humanitys-darkness"
+        },
+        {
+          "representativeTitle": "Gaza Christians Mark Christmas Amid Ongoing Conflict Fears",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+              "pubDate": "2026-12-25T11:32:57.000Z",
               "tier": 1
             }
           ],
@@ -408,29 +391,95 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "russian-strikes-wound-four-in-zaporizhzhia-despite-truce"
+          "slug": "gaza-christians-mark-christmas-amid-ongoing-conflict-fears"
         },
         {
-          "representativeTitle": "Energy Costs Burden Importing Nations Significantly in 2026",
+          "representativeTitle": "China Central Bank Flags Bond Market Risks Amid Yield Drops",
           "sources": [
-            "FT International"
+            "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-              "pubDate": "2026-12-25T05:00:18.000Z",
+              "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+              "pubDate": "2026-12-25T11:06:16.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "Stocks",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "energy-costs-burden-importing-nations-significantly-in-2026"
+          "slug": "china-central-bank-flags-bond-market-risks-amid-yield-drops"
+        },
+        {
+          "representativeTitle": "Refugees advised on options amid deportation concerns",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+              "pubDate": "2026-12-25T12:20:19.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "refugees-advised-on-options-amid-deportation-concerns"
+        },
+        {
+          "representativeTitle": "Bangladesh braces for potential political upheaval.",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+              "pubDate": "2026-12-25T10:48:41.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "bangladesh-braces-for-potential-political-upheaval"
+        },
+        {
+          "representativeTitle": "Flooding Kills Over 115 People in Congo",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+              "pubDate": "2026-12-25T10:38:01.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "flooding-kills-over-115-people-in-congo"
         },
         {
           "representativeTitle": "Gulf Conflict Reshapes Global Airline Industry Map",
@@ -455,64 +504,26 @@ export const newsData = {
           "slug": "gulf-conflict-reshapes-global-airline-industry-map"
         },
         {
-          "representativeTitle": "Macron Condemns Tehran Over Hostile Actions Against France",
+          "representativeTitle": "US Restricts China AI Chips; Beijing Threatens Retaliation",
           "sources": [
-            "France 24",
-            "Le Monde",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-              "pubDate": "2026-12-24T15:18:33.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html",
-              "pubDate": "2026-12-24T14:11:42.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTdiUWFORV90bUxIVmdyY0FzR0g2QkJYZUpzcDJ4d3FaeWVJYjZEb1VQNlViazVyeEV2NlhXODdyWnJuOEstd040NEpiRl9ma0VjWUpjNlA0cFQ4dm9Ca3NNVmNoYWxZejFHaG9QQ2JpZXctSTFjdHktRUc0d056RWxyYUtsMDNtMXUyNHZiU0NoTUZ4enM4Yzg2MU9Pek9rYTZNbVRRZ21VY3lKdURxWDk2VWJEVjBncUFJaS1fRWhjZ3JtV3BLWi1sYw?oc=5",
-              "pubDate": "2026-12-24T15:18:33.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 60,
-          "slug": "macron-condemns-tehran-over-hostile-actions-against-france"
-        },
-        {
-          "representativeTitle": "Venezuela families face grief after earthquake impact",
-          "sources": [
-            "Al Jazeera"
+            "Google Stocks"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "A Christmas of grief for Venezuela families six months after earthquake",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-              "pubDate": "2026-12-25T08:46:24.000Z",
-              "tier": 1
+              "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+              "pubDate": "2026-12-25T12:30:34.000Z",
+              "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Stocks",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
+          "sentiment": -0.4,
+          "relevance_score": 9,
           "importance": 50,
-          "slug": "venezuela-families-face-grief-after-earthquake-impact"
+          "slug": "us-restricts-china-ai-chips-beijing-threatens-retaliation"
         },
         {
           "representativeTitle": "UK Festive Swims Cancelled Due to Safety Guidelines",
@@ -545,26 +556,34 @@ export const newsData = {
           "slug": "uk-festive-swims-cancelled-due-to-safety-guidelines"
         },
         {
-          "representativeTitle": "Economic hardship limits festive celebrations across Africa",
+          "representativeTitle": "Finland claims downed object likely Russian missile",
           "sources": [
-            "Al Jazeera"
+            "SCMP",
+            "Euronews"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Christmas is becoming a luxury for too many Africans",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-              "pubDate": "2026-12-25T08:06:18.000Z",
-              "tier": 1
+              "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+              "pubDate": "2026-12-25T12:10:54.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Finland says downed unmanned object likely Russian missile, summons ambassador",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
+              "pubDate": "2026-12-25T11:35:40.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 50,
-          "slug": "economic-hardship-limits-festive-celebrations-across-africa"
+          "importance": 45,
+          "slug": "finland-claims-downed-object-likely-russian-missile"
         },
         {
           "representativeTitle": "Russia Reopens Crimea Bridge for Passenger Vehicles",
@@ -589,231 +608,105 @@ export const newsData = {
           "slug": "russia-reopens-crimea-bridge-for-passenger-vehicles"
         },
         {
-          "representativeTitle": "Japan boosts US troop spending to record levels",
+          "representativeTitle": "Santa's Visit Highlights Ongoing Crisis in Goma",
           "sources": [
-            "Al Jazeera"
+            "France 24"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-              "pubDate": "2026-12-25T07:47:58.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "japan-boosts-us-troop-spending-to-record-levels"
-        },
-        {
-          "representativeTitle": "Iraq PM announces nationwide army deployment plans",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Iraq’s prime minister says army to be deployed across country",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-              "pubDate": "2026-12-25T06:40:04.000Z",
+              "title": "Santa visits war-torn Goma, DRC",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+              "pubDate": "2026-12-25T11:37:59.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "iraq-pm-announces-nationwide-army-deployment-plans"
-        },
-        {
-          "representativeTitle": "US-China Trade Truce Extended For Six Months",
-          "sources": [
-            "BBC US",
-            "ABC News US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "US-China trade truce extended by six months",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T14:25:11.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US and China agree to extend their trade truce for 6 months",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-              "pubDate": "2026-12-24T10:58:14.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "us-china-trade-truce-extended-for-six-months"
-        },
-        {
-          "representativeTitle": "Christmas Celebrations Continue Amid Syrian Instability",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Syrians celebrate Christmas amid instability",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-              "pubDate": "2026-12-25T09:00:52.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "christmas-celebrations-continue-amid-syrian-instability"
+          "slug": "santas-visit-highlights-ongoing-crisis-in-goma"
         },
         {
-          "representativeTitle": "Building collapses reported in Egypt's Assiut region",
+          "representativeTitle": "Pope Laments Suffering in Ukraine, Gaza, Sudan",
           "sources": [
-            "Al Jazeera"
+            "NPR"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Moment building collapses in Egypt’s Assiut governorate",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-              "pubDate": "2026-12-25T06:17:18.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "building-collapses-reported-in-egypts-assiut-region"
-        },
-        {
-          "representativeTitle": "Trump Addresses Iran, Cuba Amid NORAD Calls",
-          "sources": [
-            "Fox News",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-              "pubDate": "2026-12-24T23:59:05.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGVINWZhbGhkWFBESmtrREZwWWJxelQ2V25sLVJyMmJlQlM4b2RqXzlxb01lTHNKdENtbU45LXBoQ3lHNThWOFNWM2FLWW5CYmFOZ3hqb3JOeXdDZTRBNEhVV2NVaVVmaGFsOHpDdnNkUXJkaWRjc3NUQmVSYnBVQVN4MnM1aXdHRFhPZ28tbU9iQ1NrQjhNU3BBOVVseE5QQnZfXzJ5SmFhUDRmWjlPVmt5eUlDbXRTS25zV3N1TlrSAcYBQVVfeXFMT2lacE9BY29FUnFVRjNpaEstSG02cW9rT0Q0Vk1NT1pRYmRlM2ZGb0pIVUxwZW1YcDVabVhRTkNNMnpnaEY1c01CN1J1NnZPcU5VSVoxeWNQdWh1WGlkaWowM1pXSzJmMEFqdWpUTnhYa3RiNWRzWmNyMVZldDNEb2FKX2ZRRldVT2NjNEJ6Q1B3SEFqbnFxUENYZkNRVGZUUG1sZVpCaXpNUFJOaUlNOU9BTm1RTFFZS25RcXJFUEhQWmRmRFVR?oc=5",
-              "pubDate": "2026-12-24T23:59:05.000Z",
+              "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+              "pubDate": "2026-12-25T12:21:37.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "trump-addresses-iran-cuba-amid-norad-calls"
-        },
-        {
-          "representativeTitle": "Trump questions Russia's role in Serbia blasts",
-          "sources": [
-            "ABC News US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773",
-              "pubDate": "2026-12-25T08:36:56.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "trump-questions-russias-role-in-serbia-blasts"
-        },
-        {
-          "representativeTitle": "Severe Flooding Hits Region Due to Powerful Storm",
-          "sources": [
-            "NBC News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Powerful storm brings severe flooding on Christmas Eve",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
-              "pubDate": "2026-12-25T03:21:59.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.9,
           "relevance_score": 8,
           "importance": 45,
-          "slug": "severe-flooding-hits-region-due-to-powerful-storm"
+          "slug": "pope-laments-suffering-in-ukraine-gaza-sudan"
         },
         {
-          "representativeTitle": "Storm Disrupts Travel, Canceling Flights Across Region",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/",
-              "pubDate": "2026-12-24T17:23:32.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "storm-disrupts-travel-canceling-flights-across-region"
-        },
-        {
-          "representativeTitle": "Fugitive Claims Russian Asylum From FBI Pursuit",
+          "representativeTitle": "Finnish President Links Downed Object to Russia",
           "sources": [
             "ABC News Top"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "American fugitive on the run from FBI says he fled to Russia seeking protection",
+              "title": "Finnish president says downed object was likely a Russian cruise missile",
               "source": "ABC News Top",
-              "link": "https://abcnews.com/US/andrew-mahn-claims-whistleblower-after-escaping-small-plane/story?id=139165232",
-              "pubDate": "2026-12-25T05:52:23.000Z",
+              "link": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+              "pubDate": "2026-12-25T12:12:56.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "finnish-president-links-downed-object-to-russia"
+        },
+        {
+          "representativeTitle": "Ancient Church Found at Biblical Paul's Final Stop",
+          "sources": [
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Ancient church emerges at biblical site where Apostle Paul made final stop before Rome",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/travel/ancient-church-emerges-biblical-site-apostle-paul-stop-rome",
+              "pubDate": "2026-12-25T13:00:05.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "ancient-church-found-at-biblical-pauls-final-stop"
+        },
+        {
+          "representativeTitle": "Trump faces trade deadline amid Canada dispute",
+          "sources": [
+            "Google US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump faces latest deadline in Canada trade war",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
+              "pubDate": "2026-12-25T12:00:00.000Z",
               "tier": 2
             }
           ],
@@ -822,29 +715,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "fugitive-claims-russian-asylum-from-fbi-pursuit"
+          "slug": "trump-faces-trade-deadline-amid-canada-dispute"
         },
         {
-          "representativeTitle": "UNESCO Warns Mediterranean Tsunami Threat Is Inevitable",
+          "representativeTitle": "Study links Venezuela quakes to massive loss of life",
           "sources": [
-            "Science Daily"
+            "Phys.org"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-              "source": "Science Daily",
-              "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-              "pubDate": "2026-12-24T17:40:53.000Z",
+              "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+              "pubDate": "2026-12-25T11:40:02.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "Science",
           "aiCategory": "World",
           "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "unesco-warns-mediterranean-tsunami-threat-is-inevitable"
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "study-links-venezuela-quakes-to-massive-loss-of-life"
         }
       ]
     },
@@ -852,100 +745,144 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Severe Weather Causes Flight Chaos, Flood Warnings Across US",
+          "representativeTitle": "Winter Storm Halts US Travel, Cancels Hundreds of Flights",
           "sources": [
-            "BBC US"
+            "Washington Post",
+            "Google US"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-25T01:21:15.000Z",
+              "title": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/",
+              "pubDate": "2026-12-24T17:23:32.000Z",
               "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "severe-weather-causes-flight-chaos-flood-warnings-across-us"
-        },
-        {
-          "representativeTitle": "Trump seeks UN backing for deportation efforts",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
+            },
             {
-              "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-              "pubDate": "2026-12-24T23:06:11.000Z",
-              "tier": 1
+              "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlprQ3NvVkxKd0V1TUEyZHVZUmZKZ0hKTVBQVHl3NGhPalpwVC13dEV6R1Vjdlk2UVVnck9qNnBnOEoydUNUZllJY0J6NjVUQldsSEVSUk1oRGtTbE1yUE9rdzYxR2VPM1FEbVJ0UkJBTnkxOFVOR2VaOFRPYm54VDJyVTd6VWptNlkyNkxWOU81ZmJOcFhMS3k0YkN1MnRldjFnaWVreDBZRzdjMkdrX0pDLXc0bDlv?oc=5",
+              "pubDate": "2026-12-25T07:28:53.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 50,
-          "slug": "trump-seeks-un-backing-for-deportation-efforts"
+          "importance": 55,
+          "slug": "winter-storm-halts-us-travel-cancels-hundreds-of-flights"
         },
         {
-          "representativeTitle": "Family Sues Mother After Oregon School Shooting",
+          "representativeTitle": "Storms Knock Out Power, Disrupt Travel Across US",
           "sources": [
-            "NBC News",
-            "Google US"
+            "BBC US"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
-              "pubDate": "2026-12-24T21:09:19.000Z",
-              "tier": 2
-            },
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-25T13:26:26.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "storms-knock-out-power-disrupt-travel-across-us"
+        },
+        {
+          "representativeTitle": "Scandal looms: Politics polarized over Epstein fallout.",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
             {
-              "title": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M, alleges she ignored warning signs",
+              "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+              "pubDate": "2026-12-25T12:00:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "scandal-looms-politics-polarized-over-epstein-fallout"
+        },
+        {
+          "representativeTitle": "Veteran Politician Joins Push for Paternity Leave",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+              "pubDate": "2026-12-25T13:00:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "veteran-politician-joins-push-for-paternity-leave"
+        },
+        {
+          "representativeTitle": "Pentagon releases 2026 UFO files detailing sightings",
+          "sources": [
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs",
+              "pubDate": "2026-12-25T12:00:18.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "pentagon-releases-2026-ufo-files-detailing-sightings"
+        },
+        {
+          "representativeTitle": "Christmas Storm Causes Widespread Power Outages Across Maine",
+          "sources": [
+            "Google US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Track live: Tens of thousands lose power as Christmas storm batters Maine",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHVUQllwZ1d1VE9MTHprbkswaDU5dC1VQ19HczY3SXFWR3RDWlFpdzIyRlhfTGIyWHMxd0hBV1N2ZlFrZlE2WnJuN0NLRzR1dnZkTXVFaWRWT0x0b0F0WncxWmVfS2U0bGhEU0ZCZVpqRkJ6cHU2cXdweVZTdk05eV9MV216MlM0OUdFNVJyRGpvSk1uSGRlaXMzVjhsUjNwYTdaTG1mUkw0cGkza1huYQ?oc=5",
-              "pubDate": "2026-12-24T21:09:19.000Z",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
+              "pubDate": "2026-12-25T11:52:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 50,
-          "slug": "family-sues-mother-after-oregon-school-shooting"
-        },
-        {
-          "representativeTitle": "Judge rules education cuts for low-income students wrong",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/24/judge-rules-education-dept-wrongly-cut-134m-grants-low-income-students/",
-              "pubDate": "2026-12-24T21:30:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0.4,
           "relevance_score": 7,
-          "importance": 50,
-          "slug": "judge-rules-education-cuts-for-low-income-students-wrong"
+          "importance": 40,
+          "slug": "christmas-storm-causes-widespread-power-outages-across-maine"
         },
         {
           "representativeTitle": "Judge rules ICE detention rights violated at airport",
@@ -984,115 +921,12 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "judge-rules-ice-detention-rights-violated-at-airport"
-        },
-        {
-          "representativeTitle": "Warm Storm Hits Northeast US With Weather Impacts",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-              "pubDate": "2026-12-24T19:06:12.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "warm-storm-hits-northeast-us-with-weather-impacts"
-        },
-        {
-          "representativeTitle": "California urges river states to adopt its practices",
-          "sources": [
-            "NPR"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "California encourages Colorado River states to follow its lead",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-              "pubDate": "2026-12-25T05:01:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "california-urges-river-states-to-adopt-its-practices"
-        },
-        {
-          "representativeTitle": "Flash Flood Warnings Issued Across Western Maine Region",
-          "sources": [
-            "Google US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Multiple Flash Flood Warnings Issued Across Western Maine",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakpZVm1CT3ZHQXJDSWhraTNMN1djUF9hbm9MRWFWZmNFY1lnSHNRa1RvSlRGeS1fZmVBNGNOb3FqNnRVcDhMYW1oQXh5eXBjT0RfSElqUi1WUWhFNGdoRkhWX3EzTGk1ZThnSlA4RlU4MTRMN244SGEyUWlmWUVKZ2Fpb21LUmhld3RxdklwVDg5X3lHRGx0VUkzcw?oc=5",
-              "pubDate": "2026-12-25T04:56:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "flash-flood-warnings-issued-across-western-maine-region"
         }
       ]
     },
     {
       "name": "Stocks",
       "children": [
-        {
-          "representativeTitle": "Trade Truce Boosts EM Stocks, Currencies Gains",
-          "sources": [
-            "Bloomberg Markets",
-            "BBC Business"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-              "pubDate": "2026-12-24T10:31:09.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Stocks edge higher following US-China trade truce extension",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-              "pubDate": "2026-12-24T16:16:58.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US and China agree to extend trade truce by six months",
-              "source": "BBC Business",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T14:25:11.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "trade-truce-boosts-em-stocks-currencies-gains"
-        },
         {
           "representativeTitle": "China Stocks Plunge After Authority's Midday Promise",
           "sources": [
@@ -1114,36 +948,6 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 55,
           "slug": "china-stocks-plunge-after-authoritys-midday-promise"
-        },
-        {
-          "representativeTitle": "Market Uncertainty Persists; Investors Divided on 2027 Outlook",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-              "pubDate": "2026-12-24T18:14:50.000Z",
-              "tier": 1
-            },
-            {
-              "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkZwTVRnSi1XY2gwNUdpYmE5bGlLZFg0dDVtWktzZzlUMXpBUEQ1NFJGMkU2M1BGZ0RfUHFmNVpPVmE1X2oxZ1FINE01Z1lnLTJ3WFh0cnNsRXZsd3FZYW9fNFB2YzJIWndzbFRadDdYVUtmbXoxOXdYaFRLeDB1cExlankxZkgxR0RCYVhvZzJFYVlYRkhySDlYVm1uQQ?oc=5",
-              "pubDate": "2026-12-24T18:14:50.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "market-uncertainty-persists-investors-divided-on-2027-outlook"
         },
         {
           "representativeTitle": "Japan Stock Inflows Forecast High for 2026",
@@ -1173,26 +977,136 @@ export const newsData = {
       "name": "Business",
       "children": [
         {
-          "representativeTitle": "HMRC Faces £27 Billion in Overdue Tax Revenue",
+          "representativeTitle": "Founder Discusses Global Beef Sourcing Practices Today",
           "sources": [
-            "The Guardian"
+            "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-              "pubDate": "2026-12-25T08:00:47.000Z",
+              "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+              "pubDate": "2026-12-25T10:41:03.000Z",
               "tier": 1
+            },
+            {
+              "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+              "pubDate": "2026-12-25T10:26:54.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+              "pubDate": "2026-12-25T09:00:27.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 4,
+          "importance": 55,
+          "slug": "founder-discusses-global-beef-sourcing-practices-today"
+        },
+        {
+          "representativeTitle": "EU Producers Protest US Cheese Labeling Rules",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+              "pubDate": "2026-12-24T17:03:38.000Z",
+              "tier": 1
+            },
+            {
+              "title": "European food producers outraged at US law allowing American 'camembert' or 'parmesan'",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/25/european-food-producers-outraged-at-us-law-allowing-american-camembert-or-parmesan_6812533_4.html",
+              "pubDate": "2026-12-25T09:57:29.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Business",
           "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "eu-producers-protest-us-cheese-labeling-rules"
+        },
+        {
+          "representativeTitle": "Inflation Persists Amid Cooling Oil Prices Outlook",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+              "pubDate": "2026-12-25T11:10:06.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "hmrc-faces-27-billion-in-overdue-tax-revenue"
+          "slug": "inflation-persists-amid-cooling-oil-prices-outlook"
+        },
+        {
+          "representativeTitle": "VW faces challenges in China's auto market",
+          "sources": [
+            "The Verge"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Volkswagen is the canary in China’s automotive coal mine",
+              "source": "The Verge",
+              "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+              "pubDate": "2026-12-25T12:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "vw-faces-challenges-in-chinas-auto-market"
+        },
+        {
+          "representativeTitle": "Heiress Sues Family Firm Over Corporate Control",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+              "pubDate": "2026-12-25T10:01:22.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "heiress-sues-family-firm-over-corporate-control"
         },
         {
           "representativeTitle": "Five-star hotels defy luxury downturn trends",
@@ -1259,28 +1173,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 40,
           "slug": "wine-investors-celebrate-gains-after-difficult-years"
-        },
-        {
-          "representativeTitle": "Cyber-attack warning boosts Canadian cash demand",
-          "sources": [
-            "BBC US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Demand for cash jumps in Canada after cyber-attack warning",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-24T19:16:27.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "cyber-attack-warning-boosts-canadian-cash-demand"
         }
       ]
     },
@@ -1288,33 +1180,86 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "Trump to Sign AI Chip Curbs Targeting China",
+          "representativeTitle": "Trump Proposes Bipartisan Bill on AI Chip Exports",
           "sources": [
-            "Al Jazeera"
+            "NBC News",
+            "NPR",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+              "source": "NBC News",
+              "link": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+              "pubDate": "2026-12-25T12:05:44.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+              "pubDate": "2026-12-25T10:56:42.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+              "pubDate": "2026-12-25T09:26:50.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "trump-proposes-bipartisan-bill-on-ai-chip-exports"
+        },
+        {
+          "representativeTitle": "Amazon Integrates AI Assistants Despite Ad Revenue Concerns",
+          "sources": [
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-              "pubDate": "2026-12-25T08:54:51.000Z",
-              "tier": 1
-            },
-            {
-              "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-              "pubDate": "2026-12-25T04:52:42.000Z",
+              "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+              "pubDate": "2026-12-25T11:00:08.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "Technology",
           "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 65,
-          "slug": "trump-to-sign-ai-chip-curbs-targeting-china"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "amazon-integrates-ai-assistants-despite-ad-revenue-concerns"
+        },
+        {
+          "representativeTitle": "Folding Phones Achieve Major Breakthrough Milestone in 2026",
+          "sources": [
+            "Wired"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Folding Phones Finally Broke Through in 2026",
+              "source": "Wired",
+              "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+              "pubDate": "2026-12-25T11:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "folding-phones-achieve-major-breakthrough-milestone-in-2026"
         },
         {
           "representativeTitle": "Netherlands Bans Sale of Meta Smart Glasses Devices",
@@ -1369,6 +1314,168 @@ export const newsData = {
           "slug": "trump-plans-export-controls-on-ai-chips-to-china"
         },
         {
+          "representativeTitle": "AI firms face scrutiny over tax contributions",
+          "sources": [
+            "NPR"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How AI companies can avoid paying their fair share",
+              "source": "NPR",
+              "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+              "pubDate": "2026-12-25T12:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "ai-firms-face-scrutiny-over-tax-contributions"
+        },
+        {
+          "representativeTitle": "Examining Huang's founder myth and industry impact",
+          "sources": [
+            "The Verge"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Jensen Huang and the dark side of the founder myth",
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+              "pubDate": "2026-12-25T12:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "examining-huangs-founder-myth-and-industry-impact"
+        },
+        {
+          "representativeTitle": "iOS Flaw Allows Remote AirDrop PDF Exploitation Risk",
+          "sources": [
+            "Google Tech"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sN2ZUVTdKZkRkYlhVZXBUN0ROSWU4Si1aRHVWSDdPaW5uTFRaR1F4OTVLdGVfVXpLbEdOaDVnWndrVmo5QjR1cWZ2LTRCNEtxTTlBemxZbHloWmdHcWdESTc2X0pQdkNUR3pnc3RRXzVnVWZBX2VieVhVQmYwVWc?oc=5",
+              "pubDate": "2026-12-25T06:53:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "ios-flaw-allows-remote-airdrop-pdf-exploitation-risk"
+        },
+        {
+          "representativeTitle": "Meta spending heavily on AI news content licensing",
+          "sources": [
+            "Google Stocks"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing shows",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
+              "pubDate": "2026-12-25T11:23:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "meta-spending-heavily-on-ai-news-content-licensing"
+        },
+        {
+          "representativeTitle": "Google finds backdoor in Linux package used widely",
+          "sources": [
+            "Google Tech"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5",
+              "pubDate": "2026-12-25T05:46:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "google-finds-backdoor-in-linux-package-used-widely"
+        },
+        {
+          "representativeTitle": "Brands attempt to solve digital scrolling fatigue.",
+          "sources": [
+            "Wired"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+              "source": "Wired",
+              "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+              "pubDate": "2026-12-25T11:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 4,
+          "importance": 35,
+          "slug": "brands-attempt-to-solve-digital-scrolling-fatigue"
+        },
+        {
+          "representativeTitle": "Popular To-Do App Integrates ChatGPT and Claude AI",
+          "sources": [
+            "TechCrunch",
+            "Google Tech"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Popular to-do app Things now works with ChatGPT and Claude",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+              "pubDate": "2026-12-24T15:00:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Popular to-do app Things now works with ChatGPT and Claude",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+              "pubDate": "2026-12-24T15:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "popular-to-do-app-integrates-chatgpt-and-claude-ai"
+        },
+        {
           "representativeTitle": "OpenAI's AI Agents Spark Debate Over Ideology",
           "sources": [
             "TechCrunch"
@@ -1391,70 +1498,48 @@ export const newsData = {
           "slug": "openais-ai-agents-spark-debate-over-ideology"
         },
         {
-          "representativeTitle": "AI Weaponization Drives Cybersecurity Focus Through 2027",
-          "sources": [
-            "CNBC Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-              "source": "CNBC Markets",
-              "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-              "pubDate": "2026-12-24T16:34:28.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "ai-weaponization-drives-cybersecurity-focus-through-2027"
-        },
-        {
-          "representativeTitle": "OpenAI details AI agents organizing simulated wedding event",
-          "sources": [
-            "Google Stocks"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-              "pubDate": "2026-12-25T05:03:30.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "openai-details-ai-agents-organizing-simulated-wedding-event"
-        },
-        {
-          "representativeTitle": "Internet struggles with proliferation of fake content",
+          "representativeTitle": "Tips Guide Users Maximizing New OLED MacBook Pro",
           "sources": [
             "Wired"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+              "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
               "source": "Wired",
-              "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-              "pubDate": "2026-12-24T11:00:00.000Z",
+              "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+              "pubDate": "2026-12-25T12:00:00.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "internet-struggles-with-proliferation-of-fake-content"
+          "sentiment": 0,
+          "relevance_score": 3,
+          "importance": 30,
+          "slug": "tips-guide-users-maximizing-new-oled-macbook-pro"
+        },
+        {
+          "representativeTitle": "Guide details key considerations for laptop purchases",
+          "sources": [
+            "Wired"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Everything to Look for When Buying a New Laptop Right Now",
+              "source": "Wired",
+              "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+              "pubDate": "2026-12-25T10:30:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 3,
+          "importance": 30,
+          "slug": "guide-details-key-considerations-for-laptop-purchases"
         },
         {
           "representativeTitle": "Tech's Impact: Analyzing Year's Mental Health Strain",
@@ -1477,94 +1562,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "techs-impact-analyzing-years-mental-health-strain"
-        },
-        {
-          "representativeTitle": "Spiritual reckoning hits Silicon Valley, involving Pope.",
-          "sources": [
-            "Wired"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-              "source": "Wired",
-              "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-              "pubDate": "2026-12-24T11:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "spiritual-reckoning-hits-silicon-valley-involving-pope"
-        },
-        {
-          "representativeTitle": "Roblox settles Texas lawsuit over child safety issues",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-              "pubDate": "2026-12-24T15:40:17.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "roblox-settles-texas-lawsuit-over-child-safety-issues"
-        },
-        {
-          "representativeTitle": "Popular To-Do App Integrates ChatGPT and Claude AI",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Popular to-do app Things now works with ChatGPT and Claude",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-              "pubDate": "2026-12-24T15:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "popular-to-do-app-integrates-chatgpt-and-claude-ai"
-        },
-        {
-          "representativeTitle": "Dutch Court Bans Meta's 'Pervert Glasses' Over Privacy",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-              "pubDate": "2026-12-24T13:45:26.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "dutch-court-bans-metas-pervert-glasses-over-privacy"
         },
         {
           "representativeTitle": "Pet Vitals Tracking Merges With Artificial Intelligence",
@@ -1632,28 +1629,6 @@ export const newsData = {
           "slug": "astronauts-repair-iss-cooling-pump-during-spacewalk"
         },
         {
-          "representativeTitle": "Unusual Christmas Snow Hits Mainland Australia Summer",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-              "pubDate": "2026-12-25T08:50:57.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "unusual-christmas-snow-hits-mainland-australia-summer"
-        },
-        {
           "representativeTitle": "ISS spacewalk delayed by minor equipment failure",
           "sources": [
             "BBC US",
@@ -1682,6 +1657,28 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 50,
           "slug": "iss-spacewalk-delayed-by-minor-equipment-failure"
+        },
+        {
+          "representativeTitle": "NASA plans lunar missions beyond 2027 goals",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80LVRsbkR6Q2R1Q1FLaFhCc2xzQ21nYzBjdFJFZXlXSVN5Yno1dFpZOGxaYWV1OUJGZ1RoZHFaMWxXbDVLbzBheWlmN085WGpXZnlaNGlkenZldFAzWjFNOXZIbXM2VEZ4TEZNYVFpdFU?oc=5",
+              "pubDate": "2026-12-25T13:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "nasa-plans-lunar-missions-beyond-2027-goals"
         },
         {
           "representativeTitle": "JWST Spots Early Galaxies Forming Cluster Core",
@@ -1734,28 +1731,6 @@ export const newsData = {
           "relevance_score": 9,
           "importance": 50,
           "slug": "antarctic-ice-melt-threatens-global-sea-levels-significantly"
-        },
-        {
-          "representativeTitle": "Deep Space Radio Burst Signals Ancient Cosmic Event",
-          "sources": [
-            "Wired"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-              "source": "Wired",
-              "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-              "pubDate": "2026-12-24T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "deep-space-radio-burst-signals-ancient-cosmic-event"
         },
         {
           "representativeTitle": "Oxford Library Explores Evolving Nature of Knowledge",
@@ -1838,28 +1813,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 45,
           "slug": "hubble-spots-star-field-siphoning-planet-atmosphere"
-        },
-        {
-          "representativeTitle": "Protein scaffolds guide crystal growth with precision",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-              "pubDate": "2026-12-24T19:00:05.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "protein-scaffolds-guide-crystal-growth-with-precision"
         },
         {
           "representativeTitle": "Dietary Fiber Linked to Lowering Blood Pressure Risks",
