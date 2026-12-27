@@ -1,27 +1,103 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-27T14:57:10.220Z",
+  "lastUpdated": "2026-12-27T19:02:52.352Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Israeli Strike Kills Senior Hezbollah Commander in Lebanon",
+          "representativeTitle": "Stampede Kills At Least Twenty-One Near Concert",
           "sources": [
             "BBC World",
             "The Guardian",
+            "Al Jazeera",
             "France 24",
+            "SCMP",
             "Euronews",
-            "Le Monde",
             "Google World"
           ],
-          "citationCount": 6,
+          "citationCount": 7,
           "rawArticles": [
             {
-              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+              "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T15:37:15.000Z",
+              "tier": 1
+            },
+            {
+              "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+              "pubDate": "2026-12-27T16:48:23.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+              "pubDate": "2026-12-27T15:21:37.000Z",
+              "tier": 1
+            },
+            {
+              "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+              "pubDate": "2026-12-27T15:41:04.000Z",
+              "tier": 1
+            },
+            {
+              "title": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+              "pubDate": "2026-12-27T10:08:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+              "pubDate": "2026-12-27T15:52:04.000Z",
+              "tier": 2
+            },
+            {
+              "title": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+              "pubDate": "2026-12-27T14:36:32.000Z",
+              "tier": 2
+            },
+            {
+              "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5",
+              "pubDate": "2026-12-27T15:53:12.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 100,
+          "slug": "stampede-kills-at-least-twenty-one-near-concert"
+        },
+        {
+          "representativeTitle": "Israel Strikes Lebanon Homes After Hezbollah Commander Killed",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "Al Jazeera",
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 5,
+          "rawArticles": [
+            {
+              "title": "Funeral held for Hezbollah commander killed in Israeli strike",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-27T12:53:59.000Z",
+              "pubDate": "2026-12-27T17:51:10.000Z",
               "tier": 1
             },
             {
@@ -29,6 +105,13 @@ export const newsData = {
               "source": "The Guardian",
               "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
               "pubDate": "2026-12-27T05:40:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+              "pubDate": "2026-12-27T16:17:30.000Z",
               "tier": 1
             },
             {
@@ -46,125 +129,65 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+              "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
               "source": "Euronews",
               "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
               "pubDate": "2026-12-27T07:00:36.000Z",
               "tier": 2
-            },
-            {
-              "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
-              "pubDate": "2026-12-27T09:42:14.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-              "pubDate": "2026-12-27T12:59:24.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
+          "relevance_score": 9,
           "importance": 100,
-          "slug": "israeli-strike-kills-senior-hezbollah-commander-in-lebanon"
+          "slug": "israel-strikes-lebanon-homes-after-hezbollah-commander-killed"
         },
         {
-          "representativeTitle": "Unrest Grows Near Bangladesh Border Ahead Of Return",
+          "representativeTitle": "Israel Strikes Hezbollah Leader in Lebanon Conflict",
           "sources": [
-            "BBC World",
-            "Al Jazeera",
-            "France 24",
+            "The Guardian",
+            "SCMP",
+            "IBTimes",
             "Google World"
           ],
           "citationCount": 4,
           "rawArticles": [
             {
-              "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-26T16:14:23.000Z",
+              "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+              "pubDate": "2026-12-27T18:18:58.000Z",
               "tier": 1
             },
             {
-              "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-              "pubDate": "2026-12-27T07:17:03.000Z",
-              "tier": 1
+              "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+              "pubDate": "2026-12-26T22:40:34.000Z",
+              "tier": 2
             },
             {
-              "title": "Ex PM Hasina to return to Bangladesh",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-              "pubDate": "2026-12-27T13:17:31.000Z",
-              "tier": 1
+              "title": "Israel Kills Hezbollah Military Chief in First Major Lebanon Strike of Eisenkot's Administration",
+              "source": "IBTimes",
+              "link": "https://www.ibtimes.com/idf-says-hezbollah-chief-killed-near-beirut-3811309",
+              "pubDate": "2026-12-27T12:05:09.000Z",
+              "tier": 2
             },
             {
-              "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+              "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaS1FZ2dCRVktYXctRTZ5VF9QNDJpMjJsdVpubDZZQ2tYUGFxdVFhTXZhS2NfUHhFcjg0OGlfUUsyY0VZR3pTT3RUNDVVWGRXYmxXeTczTEFxcWF5aEI3djJWQkdTMVc5Vk5lbm1Gb2pfLU5zRFhuNjBhb1BWeENzZHR6NTg2dThLTU5SLU5fTGpYdzNjSXh2Q25oUVF4ZU1SbkxYQzY3WTlISDlYa3d1NlRkT03SAboBQVVfeXFMT3lCUUprNWtMXzN5OThyZFUzdzBpbEhOTHVTZW1EWVlOR2tyM2VQd0QzVVBRcHVtNHNTS2VwQTVwMGR3ZmJGa3Y4OWE2Q3V4amhoNXpFem1JYWR2RE43djFhNjlXWlV5RGhvbUFSLWdNbXlLS2x4TXd4ek55eWIxOVc5Wno4ZTNMQll2X3J0aEF1NmRMcFI1TFZXMHgySUFqaWF3Y1pZSWdtXzNJNDZvYXp3V3pnMzZsNVl3?oc=5",
-              "pubDate": "2026-12-27T07:31:48.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
+              "pubDate": "2026-12-27T14:56:47.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 85,
-          "slug": "unrest-grows-near-bangladesh-border-ahead-of-return"
-        },
-        {
-          "representativeTitle": "Nine Killed in Cameroon Stadium Crush Before Concert",
-          "sources": [
-            "BBC World",
-            "France 24",
-            "Euronews",
-            "Google World"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-27T07:26:19.000Z",
-              "tier": 1
-            },
-            {
-              "title": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-              "pubDate": "2026-12-27T10:08:35.000Z",
-              "tier": 1
-            },
-            {
-              "title": "At least nine killed in crowd crush outside stadium ahead of concert in Cameroon",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
-              "pubDate": "2026-12-27T14:36:32.000Z",
-              "tier": 2
-            },
-            {
-              "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjIySHpaUi1nT3dscU9adjQwVzlYNlFLSjF6Z2VBbTZ3ZDE3cUk1MkNoN2dHOXZMdzdvWi1zTDVTLXVUWXNBT294MDJnYTdjeS1YcWJ5S2hsVTV5NWJIeHZxb1lsVmh4RnYxdXZVakhDU01PMkVHR3VLanltcjVaUGRJZ1VvMkJrSi1DWTN4TENLTEVJVUhnZEFnNEVJQ0owbXYyVmxmZkhaWGtBOTlmMk5IWWdfeDF1S25TbUVlMk1uR0p0bi0w?oc=5",
-              "pubDate": "2026-12-27T10:08:35.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
+          "relevance_score": 9,
           "importance": 75,
-          "slug": "nine-killed-in-cameroon-stadium-crush-before-concert"
+          "slug": "israel-strikes-hezbollah-leader-in-lebanon-conflict"
         },
         {
           "representativeTitle": "US Warship Near Cuba Amid Tense Standoff",
@@ -182,7 +205,7 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+              "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
               "source": "France 24",
               "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
               "pubDate": "2026-12-27T13:15:52.000Z",
@@ -197,42 +220,79 @@ export const newsData = {
           "slug": "us-warship-near-cuba-amid-tense-standoff"
         },
         {
-          "representativeTitle": "Israel Strikes Hezbollah Leader in Lebanon Conflict",
+          "representativeTitle": "Russian Attacks Kill At Least Twelve People in Ukraine",
           "sources": [
             "Al Jazeera",
             "SCMP",
-            "IBTimes"
+            "Google World"
           ],
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+              "title": "Russian attacks kill at least 12 across Ukraine",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-              "pubDate": "2026-12-27T09:15:20.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+              "pubDate": "2026-12-27T16:30:35.000Z",
               "tier": 1
             },
             {
-              "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+              "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
               "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-              "pubDate": "2026-12-26T22:40:34.000Z",
+              "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+              "pubDate": "2026-12-27T16:50:39.000Z",
               "tier": 2
             },
             {
-              "title": "Israel Kills Hezbollah Military Chief in First Major Lebanon Strike of Eisenkot's Administration",
-              "source": "IBTimes",
-              "link": "https://www.ibtimes.com/idf-says-hezbollah-chief-killed-near-beirut-3811309",
-              "pubDate": "2026-12-27T12:05:09.000Z",
+              "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
+              "pubDate": "2026-12-27T13:13:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 9,
+          "importance": 70,
+          "slug": "russian-attacks-kill-at-least-twelve-people-in-ukraine"
+        },
+        {
+          "representativeTitle": "Nurse Survives Attack Amid Rising Ebola Concerns",
+          "sources": [
+            "Al Jazeera",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Ebola cases soar to 14,000 in DR Congo",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+              "pubDate": "2026-12-27T18:01:45.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+              "pubDate": "2026-12-27T11:34:26.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+              "pubDate": "2026-12-27T17:22:03.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
+          "relevance_score": 8,
           "importance": 70,
-          "slug": "israel-strikes-hezbollah-leader-in-lebanon-conflict"
+          "slug": "nurse-survives-attack-amid-rising-ebola-concerns"
         },
         {
           "representativeTitle": "Protests Erupt; Clashes Occur With Israeli Police",
@@ -295,11 +355,12 @@ export const newsData = {
           "slug": "prosecutor-warns-hasina-of-arrest-upon-return"
         },
         {
-          "representativeTitle": "Israel Strikes Lebanon Following Hezbollah Leader's Death",
+          "representativeTitle": "Hezbollah action deepens Lebanon's volatile instability",
           "sources": [
-            "Al Jazeera"
+            "Al Jazeera",
+            "SCMP"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
@@ -309,48 +370,166 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-              "pubDate": "2026-12-27T11:24:35.000Z",
+              "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+              "pubDate": "2026-12-27T18:26:19.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "hezbollah-action-deepens-lebanons-volatile-instability"
+        },
+        {
+          "representativeTitle": "Hezbollah warns Israel over commander's killing",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+              "pubDate": "2026-12-27T06:03:18.000Z",
               "tier": 1
+            },
+            {
+              "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
+              "pubDate": "2026-12-27T09:42:14.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 9,
-          "importance": 70,
-          "slug": "israel-strikes-lebanon-following-hezbollah-leaders-death"
+          "importance": 65,
+          "slug": "hezbollah-warns-israel-over-commanders-killing"
         },
         {
-          "representativeTitle": "Brazil Retirement Home Fire Claims Fourteen Lives",
+          "representativeTitle": "US Military Buildup Near Cuba Sparks Strike Fears",
           "sources": [
-            "Al Jazeera",
-            "SCMP",
-            "Google World"
+            "FT International"
           ],
-          "citationCount": 3,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-              "pubDate": "2026-12-27T10:33:45.000Z",
+              "title": "US builds up military presence near Cuba as speculation of strike mounts",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+              "pubDate": "2026-12-27T18:13:58.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "us-military-buildup-near-cuba-sparks-strike-fears"
+        },
+        {
+          "representativeTitle": "Conflict Escalates: War Spills Beyond Ukrainian Borders",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Kremlin’s war against Ukraine spills across borders",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+              "pubDate": "2026-12-27T17:03:44.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "conflict-escalates-war-spills-beyond-ukrainian-borders"
+        },
+        {
+          "representativeTitle": "Burnham Pushes Europe to Release Frozen Russian Assets",
+          "sources": [
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+              "pubDate": "2026-12-27T12:44:01.000Z",
               "tier": 1
             },
             {
-              "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-              "pubDate": "2026-12-26T15:25:56.000Z",
+              "title": "Burnham urges Europe to release frozen Russian assets for Ukraine",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm9tc2ZwZkxuakVtR0pZejJyYlBYeGNGdlJudHFHeFFDazNRU0pOZ3Itdl9BVkprcVVISXR6WC03eWxlejJTa2dhaENxd1Q3cGJ1dGt2YXdPQUYtaHdJaXA2LTlBeW9lTUlBZFlUSjgtU2VWdjhtNndnSjdtdmZsMEU2SVdYSUFtZWJmY3ljNjMxZVU3eUhLUUtPWV9scGpsdGFCLU9B?oc=5",
+              "pubDate": "2026-12-27T10:51:00.000Z",
               "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "burnham-pushes-europe-to-release-frozen-russian-assets"
+        },
+        {
+          "representativeTitle": "Israel kills commander amid domestic protests flare",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+              "pubDate": "2026-12-27T15:37:27.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "israel-kills-commander-amid-domestic-protests-flare"
+        },
+        {
+          "representativeTitle": "Serbia Presidential Vote Marred by Deadly Explosion",
+          "sources": [
+            "France 24",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Serbia to choose a president",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/serbia-to-choose-a-president",
+              "pubDate": "2026-12-27T11:16:30.000Z",
+              "tier": 1
             },
             {
-              "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+              "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-              "pubDate": "2026-12-27T14:00:11.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+              "pubDate": "2026-12-27T14:37:21.000Z",
               "tier": 2
             }
           ],
@@ -358,38 +537,30 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": -0.9,
           "relevance_score": 7,
-          "importance": 60,
-          "slug": "brazil-retirement-home-fire-claims-fourteen-lives"
+          "importance": 55,
+          "slug": "serbia-presidential-vote-marred-by-deadly-explosion"
         },
         {
-          "representativeTitle": "Thousands Flee Sudan Amid Intense Border Fighting",
+          "representativeTitle": "Heavy Himalayan Weather Increases Avalanche, Landslide Risks",
           "sources": [
-            "Al Jazeera",
-            "Google World"
+            "BBC World"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-              "pubDate": "2026-12-27T08:23:42.000Z",
+              "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T18:18:37.000Z",
               "tier": 1
-            },
-            {
-              "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
-              "pubDate": "2026-12-27T08:30:13.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.9,
-          "relevance_score": 9,
-          "importance": 65,
-          "slug": "thousands-flee-sudan-amid-intense-border-fighting"
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "heavy-himalayan-weather-increases-avalanche-landslide-risks"
         },
         {
           "representativeTitle": "Prosecutors detail suspected Russian drone crash in Poland",
@@ -415,10 +586,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Poland says Russian drone crashed on its territory",
+              "title": "New details emerge after suspected Russian drone crashes in Poland",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-              "pubDate": "2026-12-26T21:40:08.000Z",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVld4WEdtX0Jjb0tGX1IxT3JOeWt6SWM2UnR4TDhxcmpkN2FvOUVGZFRXLU5QWGx1aTB2T25tMTdHMFhCX2FXaXhEZG12V0ZpQnhsc1dRV2dCX0JydFdkSGNtYXppUGpCUjM5cTJoeUFtRFo0aWNfMG1VMDZpSDd2S2pPVy1pRlZla203NUlHTmNMazMzNUdOcm5DdjJMUFVZbUVWdk8wbzhmQTBMUUV3aGw2cTVudw?oc=5",
+              "pubDate": "2026-12-27T12:05:06.000Z",
               "tier": 2
             }
           ],
@@ -430,157 +601,69 @@ export const newsData = {
           "slug": "prosecutors-detail-suspected-russian-drone-crash-in-poland"
         },
         {
-          "representativeTitle": "Israel kills commander amid domestic protests flare",
+          "representativeTitle": "Estonian FM Warns Putin Threatens European Stability",
           "sources": [
-            "FT International"
+            "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-              "pubDate": "2026-12-27T10:27:15.000Z",
+              "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+              "pubDate": "2026-12-27T17:00:00.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "israel-kills-commander-amid-domestic-protests-flare"
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "estonian-fm-warns-putin-threatens-european-stability"
         },
         {
-          "representativeTitle": "Zelenskyy Warns of Potential Major Russian Attack",
+          "representativeTitle": "Four Killed in Nepal Helicopter Crash Incident",
           "sources": [
-            "Euronews",
+            "Al Jazeera",
             "Google World"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-              "pubDate": "2026-12-27T08:14:37.000Z",
-              "tier": 2
+              "title": "Helicopter crash in Nepal kills all four on board",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+              "pubDate": "2026-12-27T17:59:10.000Z",
+              "tier": 1
             },
             {
-              "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+              "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
-              "pubDate": "2026-12-27T13:58:58.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+              "pubDate": "2026-12-27T09:21:44.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 55,
-          "slug": "zelenskyy-warns-of-potential-major-russian-attack"
+          "sentiment": -0.9,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "four-killed-in-nepal-helicopter-crash-incident"
         },
         {
-          "representativeTitle": "Israeli Forces Bombard Southern Syrian Areas Today",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Israeli forces bombard several areas of southern Syria",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-              "pubDate": "2026-12-27T13:09:16.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "israeli-forces-bombard-southern-syrian-areas-today"
-        },
-        {
-          "representativeTitle": "Iraq PM faces pressure amid Hezbollah tensions",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-              "pubDate": "2026-12-27T13:07:15.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "iraq-pm-faces-pressure-amid-hezbollah-tensions"
-        },
-        {
-          "representativeTitle": "Burnham Pledges Speeding Russian Asset Transfer to Kyiv",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-              "pubDate": "2026-12-27T12:44:01.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "burnham-pledges-speeding-russian-asset-transfer-to-kyiv"
-        },
-        {
-          "representativeTitle": "Two Killed by Intercepted Houthi Missile Debris",
+          "representativeTitle": "Hezbollah funeral procession signals ongoing regional tensions",
           "sources": [
             "BBC World"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+              "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-27T12:01:12.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "two-killed-by-intercepted-houthi-missile-debris"
-        },
-        {
-          "representativeTitle": "Nurse Survives Attack Amid Rising Ebola Concerns",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-              "pubDate": "2026-12-27T11:34:26.000Z",
+              "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T16:40:24.000Z",
               "tier": 1
             }
           ],
@@ -589,28 +672,50 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "nurse-survives-attack-amid-rising-ebola-concerns"
+          "slug": "hezbollah-funeral-procession-signals-ongoing-regional-tensions"
         },
         {
-          "representativeTitle": "Serbia election tests student movement's political future",
+          "representativeTitle": "Gaza Children Share Hopes Amid Ongoing Conflict",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gaza’s displaced children share their wishes for 2027",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+              "pubDate": "2026-12-27T16:31:03.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "gaza-children-share-hopes-amid-ongoing-conflict"
+        },
+        {
+          "representativeTitle": "Indian State Assures Security for Hasina's Return",
           "sources": [
             "France 24",
-            "Le Monde"
+            "Google World"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Serbia to hold presidential election",
+              "title": "Ex PM Hasina to return to Bangladesh",
               "source": "France 24",
-              "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-              "pubDate": "2026-12-26T17:00:48.000Z",
+              "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+              "pubDate": "2026-12-27T13:17:31.000Z",
               "tier": 1
             },
             {
-              "title": "Serbia's presidential election marks first test for student movement",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/27/serbia-s-presidential-election-marks-first-test-for-student-movement_6813952_4.html",
-              "pubDate": "2026-12-27T10:38:26.000Z",
+              "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+              "pubDate": "2026-12-27T17:17:21.000Z",
               "tier": 2
             }
           ],
@@ -619,42 +724,50 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 6,
           "importance": 50,
-          "slug": "serbia-election-tests-student-movements-political-future"
+          "slug": "indian-state-assures-security-for-hasinas-return"
         },
         {
-          "representativeTitle": "Bolivia heatwave linked to El Niño kills thirteen people",
+          "representativeTitle": "France Honors De Gaulle's Residence as Historic Site",
           "sources": [
-            "BBC World"
+            "France 24",
+            "Le Monde"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-27T13:34:38.000Z",
+              "title": "France designates de Gaulle home a historic monument",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
+              "pubDate": "2026-12-27T14:21:48.000Z",
               "tier": 1
+            },
+            {
+              "title": "France designates General de Gaulle's home a historic monument",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/france/article/2026/12/27/france-designates-general-de-gaulle-s-home-a-historic-monument_6814150_7.html",
+              "pubDate": "2026-12-27T14:43:13.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
+          "sentiment": 0.4,
+          "relevance_score": 6,
           "importance": 50,
-          "slug": "bolivia-heatwave-linked-to-el-nio-kills-thirteen-people"
+          "slug": "france-honors-de-gaulles-residence-as-historic-site"
         },
         {
-          "representativeTitle": "Afghan Minister Slams Pakistan's Demands as Unacceptable",
+          "representativeTitle": "Ethiopia Denies Launching Attack From Its Soil",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+              "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-              "pubDate": "2026-12-27T12:35:57.000Z",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+              "pubDate": "2026-12-27T18:04:36.000Z",
               "tier": 1
             }
           ],
@@ -663,29 +776,7 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "afghan-minister-slams-pakistans-demands-as-unacceptable"
-        },
-        {
-          "representativeTitle": "Israel Leader Escalates Conflict, Kills Hezbollah Commander",
-          "sources": [
-            "NBC News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Facing turmoil at home, Israel’s new leader escalates in Lebanon and kills Hezbollah commander",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
-              "pubDate": "2026-12-27T14:46:28.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "israel-leader-escalates-conflict-kills-hezbollah-commander"
+          "slug": "ethiopia-denies-launching-attack-from-its-soil"
         },
         {
           "representativeTitle": "Lawmakers Caution Trump Over Cuba Military Action",
@@ -713,7 +804,7 @@ export const newsData = {
               "title": "US Navy warship spotted near Cuba",
               "source": "ABC News Top",
               "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-              "pubDate": "2026-12-26T23:01:29.000Z",
+              "pubDate": "2026-12-27T17:02:31.000Z",
               "tier": 2
             }
           ],
@@ -725,48 +816,114 @@ export const newsData = {
           "slug": "lawmakers-caution-trump-over-cuba-military-action"
         },
         {
-          "representativeTitle": "Experts weigh China threats to Taiwan's security",
+          "representativeTitle": "Iran's wartime budget fuels worker inflation crisis",
           "sources": [
-            "Fox News"
+            "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
-              "pubDate": "2026-12-27T14:08:00.000Z",
-              "tier": 2
+              "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+              "pubDate": "2026-12-27T17:54:48.000Z",
+              "tier": 1
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
+          "relevance_score": 7,
           "importance": 50,
-          "slug": "experts-weigh-china-threats-to-taiwans-security"
+          "slug": "irans-wartime-budget-fuels-worker-inflation-crisis"
         },
         {
-          "representativeTitle": "Iran's Nuclear Program Activity Reported Increasing Strength",
+          "representativeTitle": "Eisenkot Vows Action Amid Violent Protests Escalation",
           "sources": [
-            "Google US"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
-              "pubDate": "2026-12-27T13:42:06.000Z",
+              "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+              "pubDate": "2026-12-27T17:13:32.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "eisenkot-vows-action-amid-violent-protests-escalation"
+        },
+        {
+          "representativeTitle": "Asia-Pacific Faces Elevated Cyber Security Threats",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Asia-Pacific ends 2026 on high cyber alert",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+              "pubDate": "2026-12-27T17:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "asia-pacific-faces-elevated-cyber-security-threats"
+        },
+        {
+          "representativeTitle": "Anti-drone netting installed at Kharkiv ice rink",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+              "pubDate": "2026-12-27T16:36:01.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "anti-drone-netting-installed-at-kharkiv-ice-rink"
+        },
+        {
+          "representativeTitle": "Congo Ebola Cases Exceed Fourteen Thousand Confirmed",
+          "sources": [
+            "ABC News Top"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+              "pubDate": "2026-12-27T18:02:27.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "irans-nuclear-program-activity-reported-increasing-strength"
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "congo-ebola-cases-exceed-fourteen-thousand-confirmed"
         },
         {
           "representativeTitle": "Gazans repay loans for damaged, destroyed homes",
@@ -813,28 +970,6 @@ export const newsData = {
           "slug": "food-supply-faces-risk-from-balkanization-concerns"
         },
         {
-          "representativeTitle": "China's EVs pose significant threat to US market",
-          "sources": [
-            "The Verge"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "How China’s EVs became an existential threat to the US",
-              "source": "The Verge",
-              "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-              "pubDate": "2026-12-27T12:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "chinas-evs-pose-significant-threat-to-us-market"
-        },
-        {
           "representativeTitle": "Ambassador Cites Instability Amid Cuba Military Activity",
           "sources": [
             "BBC US"
@@ -879,28 +1014,6 @@ export const newsData = {
           "slug": "arctic-port-utility-failures-highlight-infrastructure-weaknesses"
         },
         {
-          "representativeTitle": "Voting Underway in Serbia: Key Political Day",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Voting underway in Serbia",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/voting-underway-in-serbia",
-              "pubDate": "2026-12-27T13:16:36.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "voting-underway-in-serbia-key-political-day"
-        },
-        {
           "representativeTitle": "Trump Pushes Cuba Leader; Castro Heir Emerges",
           "sources": [
             "NY Times"
@@ -923,50 +1036,6 @@ export const newsData = {
           "slug": "trump-pushes-cuba-leader-castro-heir-emerges"
         },
         {
-          "representativeTitle": "Serbian vote selects successor to Vučić's leadership",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Serbs vote for president to succeed Vučić in new political era",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-              "pubDate": "2026-12-27T11:44:46.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "serbian-vote-selects-successor-to-vuis-leadership"
-        },
-        {
-          "representativeTitle": "Peace Laureate Criticizes Zuckerberg Over Dictatorial Claims",
-          "sources": [
-            "NBC News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
-              "pubDate": "2026-12-27T14:00:09.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "peace-laureate-criticizes-zuckerberg-over-dictatorial-claims"
-        },
-        {
           "representativeTitle": "Weather Impacts Peruvian Potato Harvest, Affecting Dining",
           "sources": [
             "NY Times"
@@ -977,7 +1046,7 @@ export const newsData = {
               "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
               "source": "NY Times",
               "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-              "pubDate": "2026-12-27T10:01:57.000Z",
+              "pubDate": "2026-12-27T10:01:58.000Z",
               "tier": 1
             }
           ],
@@ -1011,28 +1080,6 @@ export const newsData = {
           "slug": "investigating-ukraines-12-billion-call-center-industry"
         },
         {
-          "representativeTitle": "North Korea Uses AI for Crypto Hacking Schemes",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-              "pubDate": "2026-12-26T21:30:32.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "north-korea-uses-ai-for-crypto-hacking-schemes"
-        },
-        {
           "representativeTitle": "Japan's Aging Infrastructure Faces Critical Deterioration Risks",
           "sources": [
             "FT International"
@@ -1053,50 +1100,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "japans-aging-infrastructure-faces-critical-deterioration-risks"
-        },
-        {
-          "representativeTitle": "UK Forecasts Cold Weather, Possible Snowfall Nears",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cold end to 2026 expected in UK with snow possible in some areas",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
-              "pubDate": "2026-12-27T13:09:15.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 4,
-          "importance": 35,
-          "slug": "uk-forecasts-cold-weather-possible-snowfall-nears"
-        },
-        {
-          "representativeTitle": "El Niño Flooding, Landslides Kill Seventeen in Ecuador",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-              "pubDate": "2026-12-26T20:52:43.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "el-nio-flooding-landslides-kill-seventeen-in-ecuador"
         }
       ]
     },
@@ -1104,33 +1107,33 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Nor'easter Threatens Millions Amid Holiday Travel Week",
+          "representativeTitle": "DOJ Targets Judge Over DC Project Remarks",
           "sources": [
             "NBC News",
-            "NPR",
+            "Fox News",
             "Google US"
           ],
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
+              "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
               "source": "NBC News",
-              "link": "https://www.today.com/video/nor-easter-to-bring-heavy-rains-winds-to-millions-of-travelers-275920965807",
-              "pubDate": "2026-12-27T14:24:39.000Z",
+              "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+              "pubDate": "2026-12-26T23:35:44.000Z",
               "tier": 2
             },
             {
-              "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-              "pubDate": "2026-12-26T23:30:51.000Z",
+              "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
+              "pubDate": "2026-12-27T18:38:14.000Z",
               "tier": 2
             },
             {
-              "title": "Nor’easter could disrupt travel as millions head home after Christmas",
+              "title": "DOJ Wants Judge Trump Called ‘Crazed Lunatic’ Off DC Projects Case",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5",
-              "pubDate": "2026-12-26T23:30:51.000Z",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOG5od2J0YlRYR2Z6Y3J1eHNyQWxuTXhUV2xWd09FWndGTGJUd2dmeXNCS0NpTEU1NHJ6VTdncHNNbEQxYmJYM18yZkZEUTd5N0w5NGNmWEg2Ny1TWXpqeGxPcEhsZ1lWOTJqRHd4V2M5Qi1WSFZETGVzM0Q5N253LUZrNVpiSkNYX3V5eldKdjRmbEh0Vnc?oc=5",
+              "pubDate": "2026-12-27T12:24:00.000Z",
               "tier": 2
             }
           ],
@@ -1139,7 +1142,154 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "noreaster-threatens-millions-amid-holiday-travel-week"
+          "slug": "doj-targets-judge-over-dc-project-remarks"
+        },
+        {
+          "representativeTitle": "Man Charged With Teen Murder in South London",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+              "pubDate": "2026-12-27T18:34:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+              "pubDate": "2026-12-27T16:20:26.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "man-charged-with-teen-murder-in-south-london"
+        },
+        {
+          "representativeTitle": "Nor'easter threatens East Coast with severe weather",
+          "sources": [
+            "NBC News",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+              "pubDate": "2026-12-27T18:02:50.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+              "pubDate": "2026-12-27T18:02:50.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "noreaster-threatens-east-coast-with-severe-weather"
+        },
+        {
+          "representativeTitle": "Colorado Arrests Man Linked To 1970 Murder",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+              "pubDate": "2026-12-27T18:46:12.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "colorado-arrests-man-linked-to-1970-murder"
+        },
+        {
+          "representativeTitle": "Northeast Prepares for Incoming Powerful Winter Storm",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US northeast braces for another powerful winter storm",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T17:48:06.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "northeast-prepares-for-incoming-powerful-winter-storm"
+        },
+        {
+          "representativeTitle": "Gunshots at Major Mall Prompt Large Police Response",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gunshots at one of the biggest US malls prompts large police response",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+              "pubDate": "2026-12-27T17:14:56.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "gunshots-at-major-mall-prompt-large-police-response"
+        },
+        {
+          "representativeTitle": "Governor Addresses Plotters Who Targeted Her Safety",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+              "pubDate": "2026-12-27T16:55:38.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "governor-addresses-plotters-who-targeted-her-safety"
         },
         {
           "representativeTitle": "Trump's Judicial Influence Winding Down; Impact Lingers",
@@ -1186,50 +1336,6 @@ export const newsData = {
           "slug": "ice-recruits-accused-of-unlawful-arrests-deadly-force"
         },
         {
-          "representativeTitle": "Police Video Confirms Officer Shooting Woman Dead",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
-              "pubDate": "2026-12-27T14:30:26.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "police-video-confirms-officer-shooting-woman-dead"
-        },
-        {
-          "representativeTitle": "UK Party Faces Watchdog Over Petition Data Claims",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-              "pubDate": "2026-12-27T14:00:54.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "uk-party-faces-watchdog-over-petition-data-claims"
-        },
-        {
           "representativeTitle": "Congress to Counter Alleged Overuse of Subpoenas",
           "sources": [
             "Wired"
@@ -1252,72 +1358,34 @@ export const newsData = {
           "slug": "congress-to-counter-alleged-overuse-of-subpoenas"
         },
         {
-          "representativeTitle": "Florida stabbing kills four people in apartment attack",
+          "representativeTitle": "Gunfire Incident Causes Panic At Major Shopping Mall",
           "sources": [
-            "ABC News Top",
             "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Four killed, including three children, in stabbing in Florida apartment",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-              "pubDate": "2026-12-26T22:10:19.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Four killed, including three children, in stabbing in Florida apartment",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-              "pubDate": "2026-12-26T22:10:19.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Three children are among four killed in stabbing at apartment in Florida",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3pNOF9HbWZVTEZtYnUtVG50ZUczUU1DdXYwZGlmdXJBSnZoOGxPSG93Sk1UYnh2TXkyMDNER25GM3RfN1VoSk1ibzd6UFB6amQ1eEFoZ0J2emlnZmdDdy10dkFKQlFsVlp2bU5ESVFJZjRaR0xacDluT3BtTHdOSkhhQ1l4YVBsU1Y4OHJKOA?oc=5",
-              "pubDate": "2026-12-27T00:11:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "florida-stabbing-kills-four-people-in-apartment-attack"
-        },
-        {
-          "representativeTitle": "DOJ seeks judge over Trump projects dispute",
-          "sources": [
-            "NBC News",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-              "pubDate": "2026-12-26T23:35:44.000Z",
+              "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317",
+              "pubDate": "2026-12-27T16:02:29.000Z",
               "tier": 2
             },
             {
-              "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+              "title": "One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejNqZWczOURDalRxUFR3LXFQdkxic1RYdjgtLWs5REpuWUcwOTZPMV9jdUFXNlp6VFRyRmNSRHF5ak04QnF0QlNYUzJmQnMzYVpWaW5VTTNQOU9TUkxlbHQ3cDllYUVPRFU0cFdTUThvZXB1U1ZfblZiTnlHdlpUb1l6VVRvcUU2OWhsUDNXOFdJT09xMmVwaFVISGZNNE5RTzBQcEdBTWdzLW9GNW9kN1VfZw?oc=5",
-              "pubDate": "2026-12-27T06:24:46.000Z",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5",
+              "pubDate": "2026-12-27T16:36:18.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "doj-seeks-judge-over-trump-projects-dispute"
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "gunfire-incident-causes-panic-at-major-shopping-mall"
         },
         {
           "representativeTitle": "Personal Tributes Highlight Community Care and Loss",
@@ -1340,58 +1408,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 40,
           "slug": "personal-tributes-highlight-community-care-and-loss"
-        },
-        {
-          "representativeTitle": "Officer on Leave After Fatal Shooting Video Evidence",
-          "sources": [
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
-              "pubDate": "2026-12-27T01:27:18.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Video evidence exists in fatal shooting of Utah woman in Oregon, officer placed on leave",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkY1dTVRNHNPUmdtdDZHOHlYdlY3ZFJGY0Nmd2J1VWhwbUNYUWhzWXZpUGQ5aktScHFpM2ZjX3FlR0VVOXF3OTlTUXFLdVgzcDlBcUs1MHA0LVlTM01ETWF5MzRVaGVVZm8xTDF6LXlnNU1JRjlCdzNjNmZ6VjFkVlZsSmFUNUJvU04teGFlZFRxYVFmVTR4SFd1ZEFqQ2F4NVhsNGEtT18zd01mMElKM2dkTzJLUQ?oc=5",
-              "pubDate": "2026-12-27T04:26:58.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "officer-on-leave-after-fatal-shooting-video-evidence"
-        },
-        {
-          "representativeTitle": "Mall Shooting Sparks Major Police Response; Suspect Flees",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes",
-              "pubDate": "2026-12-27T13:02:10.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "mall-shooting-sparks-major-police-response-suspect-flees"
         },
         {
           "representativeTitle": "Man defines American Dream with personal example",
@@ -1471,12 +1487,88 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "value-stocks-outperform-growth-signaling-market-shift"
+        },
+        {
+          "representativeTitle": "Megacap Tech Leads Market Rally, Shifting Focus",
+          "sources": [
+            "WSJ US Business"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-27T16:49:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Stocks",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "megacap-tech-leads-market-rally-shifting-focus"
         }
       ]
     },
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Historic Paris Department Store BHV Permanently Closes Doors",
+          "sources": [
+            "BBC World",
+            "France 24",
+            "Le Monde",
+            "BBC Business",
+            "Google Stocks"
+          ],
+          "citationCount": 5,
+          "rawArticles": [
+            {
+              "title": "Historic Paris BHV department store closes after 170 years",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T16:09:39.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+              "pubDate": "2026-12-27T10:55:41.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Paris's historic BHV department store shuts for good after 170 years of business",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/france/article/2026/12/27/paris-s-historic-bhv-department-store-shuts-for-good_6814018_7.html",
+              "pubDate": "2026-12-27T11:30:51.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Historic Paris BHV department store closes after 170 years",
+              "source": "BBC Business",
+              "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-27T16:09:39.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb09fV2NXUFV1eVpuZzFnY0tfcjBLTDhIX0lRQzcyNUVFNUtuYjR0eFN1T2tNYzd1aDNWbWhFREpKUWVKXzZuRDlndERiYmowYnRaMjFqNU1PbUUwS1dEY253bmFfVy1LRDVORktKdjFiUURrNDQxMlpvdXljMkEydUllcTdNNU5waGVldHh6a0VkWkYwRHllYTNscTl1SF9PT2k5MHctTGxoQTZj?oc=5",
+              "pubDate": "2026-12-27T10:55:41.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 75,
+          "slug": "historic-paris-department-store-bhv-permanently-closes-doors"
+        },
         {
           "representativeTitle": "Rail Travel Advisories Issued For Northern England, Scotland",
           "sources": [
@@ -1489,7 +1581,7 @@ export const newsData = {
               "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-              "pubDate": "2026-12-27T11:36:38.000Z",
+              "pubDate": "2026-12-27T15:28:41.000Z",
               "tier": 1
             },
             {
@@ -1508,34 +1600,48 @@ export const newsData = {
           "slug": "rail-travel-advisories-issued-for-northern-england-scotland"
         },
         {
-          "representativeTitle": "Historic Paris Department Store BHV Permanently Closes Doors",
+          "representativeTitle": "AI Insurance Costs Hit Record High Levels Now",
           "sources": [
-            "France 24",
-            "Le Monde"
+            "FT International"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Bazar no more: Historic Paris department store BHV shuts for good",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-              "pubDate": "2026-12-27T10:55:41.000Z",
+              "title": "AI debt insurance cost surges to record level",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+              "pubDate": "2026-12-27T17:00:00.000Z",
               "tier": 1
-            },
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "ai-insurance-costs-hit-record-high-levels-now"
+        },
+        {
+          "representativeTitle": "National Debt Outpaces Defense Spending, Continues Rising",
+          "sources": [
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
             {
-              "title": "Paris's historic BHV department store shuts for good after 170 years of business",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/france/article/2026/12/27/paris-s-historic-bhv-department-store-shuts-for-good_6814018_7.html",
-              "pubDate": "2026-12-27T11:30:51.000Z",
+              "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
+              "pubDate": "2026-12-27T18:30:55.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
+          "sentiment": -0.9,
+          "relevance_score": 9,
           "importance": 50,
-          "slug": "historic-paris-department-store-bhv-permanently-closes-doors"
+          "slug": "national-debt-outpaces-defense-spending-continues-rising"
         },
         {
           "representativeTitle": "Affordable New Cars Face Potential Market Decline",
@@ -1558,50 +1664,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "affordable-new-cars-face-potential-market-decline"
-        },
-        {
-          "representativeTitle": "UK Boxing Day Shopping Slump Signals Consumer Weakness",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-              "pubDate": "2026-12-27T13:21:26.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "uk-boxing-day-shopping-slump-signals-consumer-weakness"
-        },
-        {
-          "representativeTitle": "UK Economy Shows Strength, Defying Pessimistic Forecasts",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-              "pubDate": "2026-12-27T12:00:52.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "uk-economy-shows-strength-defying-pessimistic-forecasts"
         },
         {
           "representativeTitle": "Analyzing Future Food and Dining Industry Trends Now",
@@ -1668,56 +1730,42 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 40,
           "slug": "luxury-growth-trend-now-unavailable-to-investors"
-        },
-        {
-          "representativeTitle": "Hemp Ban Linked to Business Closures, Job Losses",
-          "sources": [
-            "Google Stocks"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vbXZKU0h2WV9NbkpuWGVqRVNidldBOVVURHd5am1nbVkwUnNrOU04M2ZNSUNjZUtRQ2VfTldOSWRHVHBYN1diMkZDcldzeXdxYVZMNUdMaTNPR2hXNVFVUkgwX2RFeVd2UGFybGkxNlRPdw?oc=5",
-              "pubDate": "2026-12-27T09:00:20.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "hemp-ban-linked-to-business-closures-job-losses"
-        },
-        {
-          "representativeTitle": "Influencer Market Faces Economic Headwinds, Income Drops",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "It’s a tough time for influencers",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-              "pubDate": "2026-12-26T20:56:38.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 5,
-          "importance": 40,
-          "slug": "influencer-market-faces-economic-headwinds-income-drops"
         }
       ]
     },
     {
       "name": "Technology",
       "children": [
+        {
+          "representativeTitle": "Vodafone confirms limited customer data accessed in attack",
+          "sources": [
+            "The Guardian",
+            "Sky News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+              "pubDate": "2026-12-27T15:18:24.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Vodafone hit by cyber attack",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846",
+              "pubDate": "2026-12-27T14:20:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "vodafone-confirms-limited-customer-data-accessed-in-attack"
+        },
         {
           "representativeTitle": "AI Memory Feature Sparks Significant User Privacy Worries",
           "sources": [
@@ -1741,26 +1789,48 @@ export const newsData = {
           "slug": "ai-memory-feature-sparks-significant-user-privacy-worries"
         },
         {
-          "representativeTitle": "AI Expert Warns of Bleak Future Without Control",
+          "representativeTitle": "Vodafone reports cyberattack affected some customers",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+              "pubDate": "2026-12-27T17:18:49.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "vodafone-reports-cyberattack-affected-some-customers"
+        },
+        {
+          "representativeTitle": "AI Advances Beyond Prompts, Signaling New Era",
           "sources": [
             "Google Tech"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
+              "title": "AI is done waiting for your prompts, heralding a new era",
               "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-              "pubDate": "2026-12-27T10:09:38.000Z",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5",
+              "pubDate": "2026-12-27T14:12:15.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
-          "sentiment": -0.4,
+          "sentiment": 0.9,
           "relevance_score": 9,
           "importance": 50,
-          "slug": "ai-expert-warns-of-bleak-future-without-control"
+          "slug": "ai-advances-beyond-prompts-signaling-new-era"
         },
         {
           "representativeTitle": "Vibe Printing Positioned as Future Manufacturing Technology",
@@ -1783,72 +1853,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "vibe-printing-positioned-as-future-manufacturing-technology"
-        },
-        {
-          "representativeTitle": "AI Chatbots Fail on Medical Advice Under Pressure",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-              "pubDate": "2026-12-26T18:25:12.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "ai-chatbots-fail-on-medical-advice-under-pressure"
-        },
-        {
-          "representativeTitle": "OpenAI releases AI agent photos and findings",
-          "sources": [
-            "Google Stocks"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "OpenAI releases AI agent wedding photos and investigation findings",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-              "pubDate": "2026-12-27T11:48:45.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "openai-releases-ai-agent-photos-and-findings"
-        },
-        {
-          "representativeTitle": "Robotics Expert Shifts Focus From Humanoid Labor",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-              "pubDate": "2026-12-27T02:00:10.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "robotics-expert-shifts-focus-from-humanoid-labor"
         },
         {
           "representativeTitle": "Projector Review Finds XGody Gimbal Underperforming",
@@ -1929,6 +1933,35 @@ export const newsData = {
           "slug": "climate-change-threatens-global-coffee-supply-chain"
         },
         {
+          "representativeTitle": "Top Biotech Startups Featured in Startup Battlefield Showcase",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+              "pubDate": "2026-12-27T16:00:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+              "pubDate": "2026-12-27T15:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "top-biotech-startups-featured-in-startup-battlefield-showcase"
+        },
+        {
           "representativeTitle": "Cold Fusion Research Shows Signs of Revival Efforts",
           "sources": [
             "Wired"
@@ -1958,17 +1991,17 @@ export const newsData = {
           "slug": "cold-fusion-research-shows-signs-of-revival-efforts"
         },
         {
-          "representativeTitle": "AI Solves Math Mystery, Proof Remains Incomprehensible",
+          "representativeTitle": "Year's Top Scientific Discoveries Revealed For Public",
           "sources": [
-            "Science Daily"
+            "Google Science"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-              "source": "Science Daily",
-              "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-              "pubDate": "2026-12-26T17:47:54.000Z",
+              "title": "The Biggest Scientific Discoveries of the Year",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWV0RVdsTzZRenRJcV9tcHRqYTBKd2o1N1hqXzkwWXdESUhCbll2b0FFLUZGWGdrOWdHYXJNRWx1MUxvYk8tTVRDVnZuY05XTlpCcC1neElXQ041TEhRemxZYjR4b1lsUlVpN0JFVFYzRFFTMndfV1psUkhiWWFqaTctWDFQZGxRZzBqdTl4aFg?oc=5",
+              "pubDate": "2026-12-27T13:29:00.000Z",
               "tier": 2
             }
           ],
@@ -1977,20 +2010,42 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 9,
           "importance": 50,
-          "slug": "ai-solves-math-mystery-proof-remains-incomprehensible"
+          "slug": "years-top-scientific-discoveries-revealed-for-public"
         },
         {
-          "representativeTitle": "MIT Study Shows Brain Plasticity After Single Experience",
+          "representativeTitle": "AI Finds Nuclear Test Evidence in Old Space Photo",
           "sources": [
             "Google Science"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "MIT finds adults can strengthen brain connections after just one experience",
+              "title": "A new AI find in a 1968 photo from space: The flash of a nuclear test",
               "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnpSZWFJdlFUdGdCN1Y5OWd3MEk3QWd0WnBUeTJ3MTJqel9rTU1SR0hLd0RBNkdSSUhaSlVJWVJoODdYY0M2dWR1cUtpM0VIeVRhZUNiOW5uY0hIMkFHaEliMVFQSDB0OXRZbnFDUFY1R19NWWdJNGFheVJyeGJVUGQtZWNxa0JfNDFEM3F1Vm15YUFSdEl3?oc=5",
-              "pubDate": "2026-12-26T14:59:02.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWU1FdmJqdm11cHo3RVRmRURxZjNpYnQ0Smw1SV9rSzRmVzJfZU1uc3k0dzlxaGpKa1U5N185VkplMjV6cGUwTlo3MWR2anVRa3dZeWctR2JsX1BPMy1UWnRlbUdra0REVzJHNkk0VC1PdnFKV3FPdU9rOGwySGFHZHhaUnl6RkpCRkQyRThPMDA2TTNVWmRYMGVIV0o3R18yTFNuenJNb3o4Q3FpVUdvRS1uU1Z2aU9uOFFR?oc=5",
+              "pubDate": "2026-12-27T15:00:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "ai-finds-nuclear-test-evidence-in-old-space-photo"
+        },
+        {
+          "representativeTitle": "Astronauts Fix Spacecraft Pump, Mission Continues Successfully",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Spacewalkers free jammed ammonia line, successfully remove failed coolant pump",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHNhazBLdnp4a1ZJQ3RMSnJtVlZUTU9nZFpSV0o5TS1mbEpMMmdkUm9jcXpFUHgzM0JobjUxZHdrT2oyQTBrdEtQcXhsVmdPUGxFbndIMW5NU0YxYXlueVpBTENsV1hMUGphYm95T09BVUxNQlhfVWhidFFYVm9KZjlUcXdoX2Etb2w1bU5WUVZYRkxqNnQ0NHUySU55VXY3WnJUVEtzbk5BanNwVVZ5RUtMTQ?oc=5",
+              "pubDate": "2026-12-27T13:34:00.000Z",
               "tier": 2
             }
           ],
@@ -1999,7 +2054,73 @@ export const newsData = {
           "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "mit-study-shows-brain-plasticity-after-single-experience"
+          "slug": "astronauts-fix-spacecraft-pump-mission-continues-successfully"
+        },
+        {
+          "representativeTitle": "Skin-Inspired Coating Fights Fire, Repels Water",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+              "pubDate": "2026-12-27T11:04:16.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "skin-inspired-coating-fights-fire-repels-water"
+        },
+        {
+          "representativeTitle": "Protein Blockade Supercharges Immune System Against Cancer",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Blocking just one protein supercharges the immune system against cancer",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+              "pubDate": "2026-12-27T01:41:20.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "protein-blockade-supercharges-immune-system-against-cancer"
+        },
+        {
+          "representativeTitle": "Genetic links suggest shared biological basis for autism",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Autism’s many genetic causes may share a surprising biological connection",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+              "pubDate": "2026-12-27T00:46:06.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "genetic-links-suggest-shared-biological-basis-for-autism"
         }
       ]
     }
