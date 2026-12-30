@@ -1,10 +1,107 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-29T20:11:24.404Z",
+  "lastUpdated": "2026-12-30T00:17:37.149Z",
   "children": [
     {
       "name": "World",
       "children": [
+        {
+          "representativeTitle": "US, China Clash at UN Over Cuba Strikes",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "France 24",
+            "SCMP"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "US isolated as UN security council members condemn attack on Cuba",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+              "pubDate": "2026-12-29T21:44:29.000Z",
+              "tier": 1
+            },
+            {
+              "title": "UN Security Council members spar over US strike on Cuba, international law",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+              "pubDate": "2026-12-29T19:15:05.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+              "pubDate": "2026-12-29T18:50:03.000Z",
+              "tier": 1
+            },
+            {
+              "title": "US and China clash at UN Security Council over strikes on Cuba",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+              "pubDate": "2026-12-29T17:48:20.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 90,
+          "slug": "us-china-clash-at-un-over-cuba-strikes"
+        },
+        {
+          "representativeTitle": "Leaders Condemn Strike, Show Little Will to Change",
+          "sources": [
+            "BBC US",
+            "NY Times"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Trump chose a limited strike on Cuba",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-29T02:51:30.000Z",
+              "tier": 1
+            },
+            {
+              "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+              "pubDate": "2026-12-29T21:59:24.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Law Experts Condemn Strike on Cuba",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
+              "pubDate": "2026-12-29T14:11:25.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
+              "pubDate": "2026-12-29T12:44:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+              "pubDate": "2026-12-29T03:01:02.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 100,
+          "slug": "leaders-condemn-strike-show-little-will-to-change"
+        },
         {
           "representativeTitle": "Trump faces international backlash over Cuba strikes",
           "sources": [
@@ -44,13 +141,178 @@ export const newsData = {
           "slug": "trump-faces-international-backlash-over-cuba-strikes"
         },
         {
-          "representativeTitle": "Trump Warns After Strikes, Vows Continued Action",
+          "representativeTitle": "Migrant Deaths Reaching Spain Exceed Five Thousand",
           "sources": [
-            "BBC US",
+            "Al Jazeera",
+            "SCMP",
+            "Euronews"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+              "pubDate": "2026-12-29T21:06:31.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
+              "pubDate": "2026-12-29T14:26:03.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says",
+              "pubDate": "2026-12-29T13:18:30.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 9,
+          "importance": 70,
+          "slug": "migrant-deaths-reaching-spain-exceed-five-thousand"
+        },
+        {
+          "representativeTitle": "UN Council Criticizes U.S. Strike on Cuba",
+          "sources": [
             "NY Times",
+            "NPR",
             "Google US"
           ],
           "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+              "pubDate": "2026-12-29T22:45:09.000Z",
+              "tier": 1
+            },
+            {
+              "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+              "pubDate": "2026-12-29T11:20:54.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XN3NqRnJqUXViYTVfTHBXY2lSNUJ6S1d5S21jN2Y3TE5SOHFtaW1iRTlfOTV1T3J3XzEyaG93ZWFOLUphaVl0WkdkTGd5OVdhVy1aR0dpUExsRXM2a3RIdzNKT0I2S21yT3hTalk0TkxuM1JpdzBQUS15cw?oc=5",
+              "pubDate": "2026-12-30T00:05:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 65,
+          "slug": "un-council-criticizes-us-strike-on-cuba"
+        },
+        {
+          "representativeTitle": "Palestinian Casualties in Gaza Exceed Seventy-Five Thousand Mark",
+          "sources": [
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+              "pubDate": "2026-12-29T21:16:47.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanhub0dpRlprQzhFakU1ekVCRmZZMl82UU5OS0toMGp5TzJaOHNhamZGTFRXN3RNaGhkcnNUeFYzQ0N0NGNVb2lDcHBxUTN5cXdFMlNBZkduLUNvSWhzVDN4aWQzak90QVV0NHNpQkUyZE9uSDdNVDR0c1VyY1I1YjlmYjhkaUJsWE5vNGhYSFNBRmVFTWhTSEZuVWFBSU5PRjBVbVA4QWRqbjYxNnR1UQ?oc=5",
+              "pubDate": "2026-12-29T16:58:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 10,
+          "importance": 70,
+          "slug": "palestinian-casualties-in-gaza-exceed-seventy-five-thousand-mark"
+        },
+        {
+          "representativeTitle": "Zelenskyy Warns of Imminent Russian Missile Attack",
+          "sources": [
+            "Al Jazeera",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+              "pubDate": "2026-12-29T23:24:49.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+              "pubDate": "2026-12-29T15:41:53.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 65,
+          "slug": "zelenskyy-warns-of-imminent-russian-missile-attack"
+        },
+        {
+          "representativeTitle": "Protests Continue Over US Air Strikes Near Cuba",
+          "sources": [
+            "Al Jazeera",
+            "France 24"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+              "pubDate": "2026-12-29T20:01:36.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Cuba: Protests against US strikes held around the world",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+              "pubDate": "2026-12-29T15:45:19.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 65,
+          "slug": "protests-continue-over-us-air-strikes-near-cuba"
+        },
+        {
+          "representativeTitle": "Trump Warns After Strikes, Vows Continued Action",
+          "sources": [
+            "BBC US",
+            "NY Times"
+          ],
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -65,239 +327,14 @@ export const newsData = {
               "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
               "pubDate": "2026-12-29T09:18:35.000Z",
               "tier": 1
-            },
-            {
-              "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3ctSTFRYWN2cVhnR2JHTVNRODNHdTN0QWVNbmdYSWNFX1NYOEFPM1ltdTdqNXM0UFRoS0cxOGJhRUJ1Y3NzcVF3dlVWU0lVQWw5UE5LVHNtN3lHZmE2aThuOXB4WWJRNXYzT0dsLWlWNnI5TnNvTXBRN1hUTjZoMXlR?oc=5",
-              "pubDate": "2026-12-29T18:34:00.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 75,
-          "slug": "trump-warns-after-strikes-vows-continued-action"
-        },
-        {
-          "representativeTitle": "Experts Declare Attack on Cuba Unlawful, Condemn Action",
-          "sources": [
-            "BBC US",
-            "NY Times",
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Do the US strikes on Cuba violate international law?",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-28T22:38:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Law Experts Condemn Strike on Cuba",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
-              "pubDate": "2026-12-29T14:11:25.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/International/cubas-ambassador-denounces-us-strikes-justification/story?id=139218697",
-              "pubDate": "2026-12-28T21:44:53.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRZi1Xelp5QnBxUlhpMkFNQm9MVlU1ZVdPZU1FbERmQUNybGY1WWxnaW5oRGxRZG41TG5aazJxLVhaVkI1NHJ0MDFVVEI3LVRRMVBGWEUyLTM0QWoyYWlPdGg3SVBOV0NHN05xdFRGZzlfR1dkbUdJNk9n?oc=5",
-              "pubDate": "2026-12-29T13:30:22.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 75,
-          "slug": "experts-declare-attack-on-cuba-unlawful-condemn-action"
-        },
-        {
-          "representativeTitle": "Cuba Strike Linked to Trump's Hemispheric Vision",
-          "sources": [
-            "BBC US",
-            "NY Times"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump chose a limited strike on Cuba",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T02:51:30.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
-              "pubDate": "2026-12-29T12:44:40.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
-              "pubDate": "2026-12-29T03:01:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 80,
-          "slug": "cuba-strike-linked-to-trumps-hemispheric-vision"
-        },
-        {
-          "representativeTitle": "UN Council Debates US Strike, International Law Issues",
-          "sources": [
-            "The Guardian",
-            "Al Jazeera"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "US isolated as UN security council members condemn attack on Cuba",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-              "pubDate": "2026-12-29T19:06:27.000Z",
-              "tier": 1
-            },
-            {
-              "title": "UN Security Council members spar over US strike on Cuba, international law",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-              "pubDate": "2026-12-29T19:15:05.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 70,
-          "slug": "un-council-debates-us-strike-international-law-issues"
-        },
-        {
-          "representativeTitle": "Gaza death toll reported at 75,000 by health authority",
-          "sources": [
-            "SCMP",
-            "Euronews",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Gaza war death toll hits 75,000, health ministry says",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
-              "pubDate": "2026-12-29T04:21:57.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-              "pubDate": "2026-12-29T12:14:48.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Gaza death toll passes 75,000, Health Ministry says",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
-              "pubDate": "2026-12-29T19:31:22.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 10,
-          "importance": 65,
-          "slug": "gaza-death-toll-reported-at-75000-by-health-authority"
-        },
-        {
-          "representativeTitle": "Cuba's Limited Defense Capacity After U.S. Strikes",
-          "sources": [
-            "BBC US",
-            "NY Times"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T01:01:47.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-              "pubDate": "2026-12-28T23:00:02.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Unclear What Comes Next For Cuba’s Leaders",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-              "pubDate": "2026-12-28T21:02:41.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 80,
-          "slug": "cubas-limited-defense-capacity-after-us-strikes"
-        },
-        {
-          "representativeTitle": "India claims Hasina seeks voluntary return to Bangladesh",
-          "sources": [
-            "BBC World",
-            "Al Jazeera"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T00:02:30.000Z",
-              "tier": 1
-            },
-            {
-              "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-              "pubDate": "2026-12-29T18:51:11.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "india-claims-hasina-seeks-voluntary-return-to-bangladesh"
+          "slug": "trump-warns-after-strikes-vows-continued-action"
         },
         {
           "representativeTitle": "Ghana Urges UN Action After US Strikes Cuba",
@@ -330,66 +367,7 @@ export const newsData = {
           "slug": "ghana-urges-un-action-after-us-strikes-cuba"
         },
         {
-          "representativeTitle": "Protests Erupt Globally Against US Strikes",
-          "sources": [
-            "Al Jazeera",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Protests erupt across US against attack on Cuba",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-              "pubDate": "2026-12-29T15:07:20.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Cuba : Protests against US strikes held around the world",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-              "pubDate": "2026-12-29T15:45:19.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "protests-erupt-globally-against-us-strikes"
-        },
-        {
-          "representativeTitle": "Russian Attacks Kill Three in Ukraine's Zaporizhzhia",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Russian attack on Ukraine kills three people",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-              "pubDate": "2026-12-29T16:44:59.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-              "pubDate": "2026-12-29T13:11:16.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 65,
-          "slug": "russian-attacks-kill-three-in-ukraines-zaporizhzhia"
-        },
-        {
-          "representativeTitle": "US Attack Follows Cuba's Ongoing Crisis Year",
+          "representativeTitle": "US Attack on Cuba Follows Year of Crisis",
           "sources": [
             "NY Times",
             "Google US"
@@ -400,14 +378,14 @@ export const newsData = {
               "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
               "source": "NY Times",
               "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-              "pubDate": "2026-12-29T16:11:41.000Z",
+              "pubDate": "2026-12-29T21:17:53.000Z",
               "tier": 1
             },
             {
-              "title": "A Dramatic U.S. Attack, but Cuba Has Already Suffered a Year of Crisis",
+              "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
               "source": "Google US",
               "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09HNk5CczdrcmI5VFNNeldoa2xSazR6VWs1M2ZiaE1GRmtudzV5bmNRdjVyU0c4S1JIZkFIdXlyczN6bUhjbHNXZ3NacEtpRWs0X1RkSEhGbk1sVllwb2hUT1lOZ2wwaVUzSXJNOEtwR0k4WjhXTmdyU2hma1pWNVZHRnZMWmplWjNpVEt1bExSUXNX?oc=5",
-              "pubDate": "2026-12-29T10:01:52.000Z",
+              "pubDate": "2026-12-29T21:17:53.000Z",
               "tier": 2
             }
           ],
@@ -416,51 +394,139 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 60,
-          "slug": "us-attack-follows-cubas-ongoing-crisis-year"
+          "slug": "us-attack-on-cuba-follows-year-of-crisis"
         },
         {
-          "representativeTitle": "Israel joins UNICEF board amid child death allegations",
+          "representativeTitle": "Iran Tensions Rise Amid Yemen Conflict Escalation",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Israel joining UNICEF board despite killing over 20,000 children",
+              "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-              "pubDate": "2026-12-29T19:13:28.000Z",
+              "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+              "pubDate": "2026-12-30T00:00:00.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
+          "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 60,
-          "slug": "israel-joins-unicef-board-amid-child-death-allegations"
+          "slug": "iran-tensions-rise-amid-yemen-conflict-escalation"
         },
         {
-          "representativeTitle": "Sudan Prison Deaths Reported Amid Conflict Crisis",
+          "representativeTitle": "US-Cuba Tensions Flare at UN Security Council Meeting",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "pubDate": "2026-12-30T00:05:58.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "us-cuba-tensions-flare-at-un-security-council-meeting"
+        },
+        {
+          "representativeTitle": "Analyzing Trump's Western Hemisphere Power Strategy",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Behind Trump’s Western Hemisphere Power Play",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+              "pubDate": "2026-12-30T00:05:49.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "analyzing-trumps-western-hemisphere-power-strategy"
+        },
+        {
+          "representativeTitle": "Migrant Movement Strains Nigeria-Niger Border Security",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+              "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-              "pubDate": "2026-12-29T18:43:30.000Z",
+              "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+              "pubDate": "2026-12-30T00:01:08.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "sudan-prison-deaths-reported-amid-conflict-crisis"
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "migrant-movement-strains-nigeria-niger-border-security"
+        },
+        {
+          "representativeTitle": "Iran Warns Seoul Over Hormuz Naval Operations Escalation",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+              "pubDate": "2026-12-29T23:42:03.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "iran-warns-seoul-over-hormuz-naval-operations-escalation"
+        },
+        {
+          "representativeTitle": "Father Held in Israel Prison Without Formal Charges",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+              "pubDate": "2026-12-29T23:12:08.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "father-held-in-israel-prison-without-formal-charges"
         },
         {
           "representativeTitle": "US Strikes Cuba; Trump Warns of Further Action",
@@ -493,26 +559,78 @@ export const newsData = {
           "slug": "us-strikes-cuba-trump-warns-of-further-action"
         },
         {
-          "representativeTitle": "US-Cuba Tensions Flare at UN Security Council Meeting",
+          "representativeTitle": "U.S. Strikes Damage Multiple Buildings at Havana Port",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
+              "pubDate": "2026-12-29T20:37:42.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "us-strikes-damage-multiple-buildings-at-havana-port"
+        },
+        {
+          "representativeTitle": "French Drug Trafficker Flees After Court Error",
+          "sources": [
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "French drug trafficker on the run after court blunder",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
+              "pubDate": "2026-12-29T16:46:03.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Drug trafficker disappears after court error forces release from French prison: reports",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
+              "pubDate": "2026-12-29T20:25:13.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "french-drug-trafficker-flees-after-court-error"
+        },
+        {
+          "representativeTitle": "UK Population Projected To Shrink By 2027, Study Shows",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+              "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-              "pubDate": "2026-12-29T19:57:08.000Z",
+              "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+              "pubDate": "2026-12-30T00:00:10.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "us-cuba-tensions-flare-at-un-security-council-meeting"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "uk-population-projected-to-shrink-by-2027-study-shows"
         },
         {
           "representativeTitle": "Judge Revokes Citizenship Over Alleged Cuban Espionage",
@@ -581,26 +699,26 @@ export const newsData = {
           "slug": "russia-china-condemn-us-strikes-on-cuba"
         },
         {
-          "representativeTitle": "Critique labels Trump's foreign policy as reckless.",
+          "representativeTitle": "Fatal Fire on Sydney Harbour Bridge Claims Life",
           "sources": [
-            "FT International"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump’s reckless trifecta of wars of choice",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
-              "pubDate": "2026-12-29T17:40:36.000Z",
+              "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+              "pubDate": "2026-12-29T23:05:41.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "critique-labels-trumps-foreign-policy-as-reckless"
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "fatal-fire-on-sydney-harbour-bridge-claims-life"
         },
         {
           "representativeTitle": "Young Boy Elected Top Buddhist Leader in Mongolia",
@@ -618,10 +736,10 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism",
+              "title": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHJRc2M4cWZ3QndQSTFsVkFpSHFtLTUxZGNySXRQaG94cGJKTkdRZEFaaEpaSEF2RW9aZUU5ODFfa2lFVlJPTW5NeFZyNjRvdS1NTG5Wd2xlbThJRFd2dFhJVkozTElYdTVVV1RRcTBJWV9TNFBPUmlzRUJmdHZmSEl2SFNGaDcyWGpXVzlKSm40cU1jeUxSTEltWTJ1d19iREZSams2bDBCMlpCQlZQdU0wbGRCZmpNanVEaC1IMHA2bWFX?oc=5",
-              "pubDate": "2026-12-29T17:36:55.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hNa1JpRmlpcWNKQy1aUTh4TXpGUVBHeFJlbTdJalRZTEVjeFZfR01ySE5PcnI3bmRZNnRLT1dNOWN6TFBTa2hLQVowcDBYc01CZWdRamZvbzdOdTV6N2NIZlZybzgtUEJHMkY1b08yTUZnYTAzX3o3NG1NUzU2QzVlVTlNbzJ0LXNvaFpWendaZ0pYVzNKRVRKNTctZXdpdGdEUldTS3k2TnhLMFZ5Rmx3TFBHODBBbktRbHJmUDZaZDVqNG5OUENR?oc=5",
+              "pubDate": "2026-12-29T18:00:44.000Z",
               "tier": 2
             }
           ],
@@ -633,86 +751,48 @@ export const newsData = {
           "slug": "young-boy-elected-top-buddhist-leader-in-mongolia"
         },
         {
-          "representativeTitle": "US Attack on Cuba Sparks Major International Crisis",
+          "representativeTitle": "Trump plans US ban on money transfers to Somalia",
+          "sources": [
+            "France 24"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump plans to ban money transfers from the US to Somalia",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+              "pubDate": "2026-12-29T21:44:47.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "trump-plans-us-ban-on-money-transfers-to-somalia"
+        },
+        {
+          "representativeTitle": "Havana Witness Recalls Alleged U.S. Attack Incident",
           "sources": [
             "NY Times"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "The U.S. Attack on Cuba",
+              "title": "Witness in Havana Recounts Moment U.S. Attacked",
               "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
-              "pubDate": "2026-12-29T11:00:05.000Z",
+              "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+              "pubDate": "2026-12-29T15:58:15.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "us-attack-on-cuba-sparks-major-international-crisis"
-        },
-        {
-          "representativeTitle": "Cuba Strike Causes Major Airline Flight Disruptions",
-          "sources": [
-            "CNBC Economy",
-            "WSJ US Business"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-              "source": "CNBC Economy",
-              "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-              "pubDate": "2026-12-29T11:19:30.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Airlines Cancel, Reroute Flights Following Strike on Cuba",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/business/airlines/airlines-cancel-reroute-flights-following-strike-on-cuba-667afdfb?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-28T21:50:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 55,
-          "slug": "cuba-strike-causes-major-airline-flight-disruptions"
-        },
-        {
-          "representativeTitle": "Future Market Uncertainty Hinges On Key 2027 Question",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "A Key Question for Markets in 2027",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/a-key-question-for-markets-in-2027",
-              "pubDate": "2026-12-29T16:00:01.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Five key questions the market faces in 2027",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSX0NiUmVneUZJQ00zSWVfclVURlB5dlBuU21DMlkxVUJKRi12YjdVV1FlZ2FWVUhYX2xnSFEtQzgxcXJWRmJqOTJ2b2k5UXlQT3JpQlZCd2xPM19FNUNPSVpGMUdPVHVuS2c0eA?oc=5",
-              "pubDate": "2026-12-29T09:56:58.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "future-market-uncertainty-hinges-on-key-2027-question"
+          "slug": "havana-witness-recalls-alleged-us-attack-incident"
         },
         {
           "representativeTitle": "Cuban Activists Arrested Following Reported U.S. Strike",
@@ -737,72 +817,6 @@ export const newsData = {
           "slug": "cuban-activists-arrested-following-reported-us-strike"
         },
         {
-          "representativeTitle": "US Envoy Compares Cuba to Houthi Group at UN",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-              "pubDate": "2026-12-29T18:52:52.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "us-envoy-compares-cuba-to-houthi-group-at-un"
-        },
-        {
-          "representativeTitle": "Three Nations Condemn Alleged US Attack on Cuba",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-              "pubDate": "2026-12-29T18:01:22.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "three-nations-condemn-alleged-us-attack-on-cuba"
-        },
-        {
-          "representativeTitle": "French Youth Protests Sparking Wider European Unrest",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "In pictures: How France's youth movement sparked protests across Europe",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
-              "pubDate": "2026-12-29T18:00:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "french-youth-protests-sparking-wider-european-unrest"
-        },
-        {
           "representativeTitle": "Allies soften criticism regarding Cuba strikes.",
           "sources": [
             "NY Times"
@@ -825,26 +839,26 @@ export const newsData = {
           "slug": "allies-soften-criticism-regarding-cuba-strikes"
         },
         {
-          "representativeTitle": "UK PM avoids condemning US attack on Cuba",
+          "representativeTitle": "Miner seeks Cuban operations with Trump ties",
           "sources": [
-            "Al Jazeera"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-              "pubDate": "2026-12-29T17:43:02.000Z",
+              "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+              "pubDate": "2026-12-29T22:53:18.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "uk-pm-avoids-condemning-us-attack-on-cuba"
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "miner-seeks-cuban-operations-with-trump-ties"
         },
         {
           "representativeTitle": "Scandal rocks Colombia, implicating President Petro",
@@ -869,115 +883,26 @@ export const newsData = {
           "slug": "scandal-rocks-colombia-implicating-president-petro"
         },
         {
-          "representativeTitle": "Market Reacts to US Cuba Tensions, Stocks Waver",
+          "representativeTitle": "Trump's Cuba Strikes Threaten Vital Energy Shipping Routes",
           "sources": [
-            "Bloomberg Markets"
+            "The Verge"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video",
-              "pubDate": "2026-12-29T15:55:50.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "market-reacts-to-us-cuba-tensions-stocks-waver"
-        },
-        {
-          "representativeTitle": "Air China Flight Canceled After US Strikes on Havana",
-          "sources": [
-            "SCMP",
-            "Euronews"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Air China’s Cuba flight will not take off after all following US strikes on Havana",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana",
-              "pubDate": "2026-12-29T19:24:37.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
-              "pubDate": "2026-12-29T10:00:47.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-              "pubDate": "2026-12-29T17:31:55.000Z",
+              "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+              "source": "The Verge",
+              "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+              "pubDate": "2026-12-29T23:24:45.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Technology",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 45,
-          "slug": "air-china-flight-canceled-after-us-strikes-on-havana"
-        },
-        {
-          "representativeTitle": "Scotland faces travel disruption from heavy snow, ice",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-              "pubDate": "2026-12-29T20:07:37.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "scotland-faces-travel-disruption-from-heavy-snow-ice"
-        },
-        {
-          "representativeTitle": "US Defends Cuba Strikes During UN Security Council Meeting",
-          "sources": [
-            "NPR",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-              "pubDate": "2026-12-29T11:20:54.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2hGcHRmZ1hDRWlxbUdCQ2FyS0dnZ2tnQndYWGY0bDZqdTFmSFVuMWY2dm9JUnFrTkdlOEMzdFVTbGpoamgxcmt6bjRuTmZRcDl3LW5Pb1ZPTm5SZldOWHdTTGlFc2lhM01sOXJuazN0UVJtY0RvS192WUpIZGJRa1A3c2g5OUxFZG5CS0Y2aEx0OURfdndPMlpaVjkyNE9JUS1MSmxUTUxucDZkcDNRS1Jn?oc=5",
-              "pubDate": "2026-12-29T19:04:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "us-defends-cuba-strikes-during-un-security-council-meeting"
+          "slug": "trumps-cuba-strikes-threaten-vital-energy-shipping-routes"
         },
         {
           "representativeTitle": "Americans Protest Cuba Strikes, Condemn Actions",
@@ -1000,28 +925,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "americans-protest-cuba-strikes-condemn-actions"
-        },
-        {
-          "representativeTitle": "Man Arrested Over London Tennis Club Chair's Murder",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Man arrested on suspicion of murder of London tennis club chair",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
-              "pubDate": "2026-12-29T18:35:34.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "man-arrested-over-london-tennis-club-chairs-murder"
         },
         {
           "representativeTitle": "Cuban Focus Shifts to Daily Survival Needs",
@@ -1095,91 +998,7 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Man Dies After California Temple Shooting Incident",
-          "sources": [
-            "BBC US",
-            "Washington Post",
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "One dead and five injured after California Sikh temple shooting",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T14:27:41.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Shooting at a Sikh temple in California leaves 1 victim dead, 5 injured",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/",
-              "pubDate": "2026-12-28T22:42:07.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/shooting-northern-california-sikh-temple-leaves-6-hospitalized-139203780",
-              "pubDate": "2026-12-29T00:02:14.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Northern California Sikh temple shooting leaves 1 dead, 5 injured",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjR5RXZfZnB3cGcxWEVMeDc3VFc2UFk4VEhOZmlNUk5zZ2V1eUtidWwxUFhseEZuYU41Rm5Ub1M4WElab01pc1d4MGFMQ196QlhpZ1ZTREY2RW05VFprRlhKWFlnVVZZVVRjemliRGVFYXVlTFFaZ2lpamtOczljbzUxOE8tNEU?oc=5",
-              "pubDate": "2026-12-29T15:06:30.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 80,
-          "slug": "man-dies-after-california-temple-shooting-incident"
-        },
-        {
-          "representativeTitle": "Storms Kill Three in Northeast; West Coast Warned",
-          "sources": [
-            "BBC US",
-            "Google US",
-            "BBC World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T18:33:55.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94T2pEQlZmRHJhbnVLS0Vwd2VPOThPbVB3NHhtUGFQV2JaMldweG9HSU9qYktaT2drbG1xNlp4cHA0Szlwc1E4VXVLS0MxLVIycnAxeVNnSXNtOVE?oc=5",
-              "pubDate": "2026-12-29T17:09:57.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T18:33:55.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 70,
-          "slug": "storms-kill-three-in-northeast-west-coast-warned"
-        },
-        {
-          "representativeTitle": "Hawaii Volcano Erupts Again, Marking Record Activity",
+          "representativeTitle": "Storms Kill Four in Northeast; West Coast Warned",
           "sources": [
             "BBC US",
             "BBC World"
@@ -1187,17 +1006,17 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+              "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
               "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T17:48:33.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-29T23:46:29.000Z",
               "tier": 1
             },
             {
-              "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+              "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
               "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-29T17:48:33.000Z",
+              "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-29T23:46:29.000Z",
               "tier": 1
             }
           ],
@@ -1206,7 +1025,7 @@ export const newsData = {
           "sentiment": -0.9,
           "relevance_score": 7,
           "importance": 65,
-          "slug": "hawaii-volcano-erupts-again-marking-record-activity"
+          "slug": "storms-kill-four-in-northeast-west-coast-warned"
         },
         {
           "representativeTitle": "Oregon Police Shooting: Woman Unarmed, Investigators Report",
@@ -1232,10 +1051,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+              "title": "Woman fatally shot by Oregon police was unarmed, investigators say",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk00RE9vZlRqUU5POWdLazB6UkVjZ1J1VXBnZ1JQYmRnN3ZZVlVuaXF2QWxZanBvT0tZeUFDQURidHNWeGprek5UaThtcThGb0ZmdERuYWgzZzJETGRFc1ZJUGFkUW9VekVmOWRINl9DakhvZ0xad3U1VDNGMEdMODJJVGo1NHhpMUl2SGtQcmsyUQ?oc=5",
-              "pubDate": "2026-12-29T14:21:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjdMcnh6dzFTVU5hR3daeXMwZ0lDY0xDN0JnRExHTTE3elRraFE3MGYwcnNfYXRIUFlYVUQ5Wmc3cHFDOEJRWDl4cHJhMVY0WTd1ekRSWkNBVFhEZkdTMG9xcGNKNFZYNGZNaGJKZXdtVFg1ZDdhZXJBNUNndWZIZk0xb3dIdFZkX1V4ZnFqbXZpeTFvdEI4bUZBWVFZQ0tUSHpMa1RSelpTM1ZVMmd5ZFVXVm41QQ?oc=5",
+              "pubDate": "2026-12-29T23:27:53.000Z",
               "tier": 2
             }
           ],
@@ -1245,6 +1064,66 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 60,
           "slug": "oregon-police-shooting-woman-unarmed-investigators-report"
+        },
+        {
+          "representativeTitle": "Congress debates halting military action in Cuba",
+          "sources": [
+            "NY Times",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+              "pubDate": "2026-12-29T22:32:24.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczdtdEFTR1ZvNlF6QXFqRWVOTmo2cTJVY0d5N3NzVWJudGpJblQtMnNXYTM5M21IMkpINklsWUF2TVhXOVJpaTlYQUdaMUo0QzhReHdaX2NhaEh6R2tmcjNfTlFxZFhLcHhYWVpIQi1yanZ5c0FmbE1aRFVzeUE0VTEtbk9JcVBKVmx0WQ?oc=5",
+              "pubDate": "2026-12-29T22:32:24.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "congress-debates-halting-military-action-in-cuba"
+        },
+        {
+          "representativeTitle": "Judge questions Trump's social media feed legality",
+          "sources": [
+            "The Guardian",
+            "SCMP"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+              "pubDate": "2026-12-29T21:59:52.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump ‘probably violates Constitution’ with early Truth Social feed to Wall Street: judge",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+              "pubDate": "2026-12-29T21:50:12.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "judge-questions-trumps-social-media-feed-legality"
         },
         {
           "representativeTitle": "Democrats push war powers after Trump's Cuba strikes",
@@ -1277,10 +1156,10 @@ export const newsData = {
           "slug": "democrats-push-war-powers-after-trumps-cuba-strikes"
         },
         {
-          "representativeTitle": "Wyoming Deploys Guard Amid Cyberattack Wave",
+          "representativeTitle": "Wyoming Declares Emergency Amid Cyberattack Threat",
           "sources": [
             "Washington Post",
-            "ABC News Top"
+            "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
@@ -1292,71 +1171,19 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Wyoming deploys National Guard after wave of AI-aided cyberattacks",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
-              "pubDate": "2026-12-29T19:43:38.000Z",
+              "title": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEFjYlRPTURmZGxCeTl3aDN3anBXLWVwRE1oai1yb21BUGZMOWRyVVdONF8zeEp3aTdrVENVbmpZZ2w4S1FZU29xc1VMcHc4UkRBZzgzTjBuUmZ0NnREV2NQa0ZCWnlSYkNNd09oUzRKNzV3T3c4cWVEVnBPdEc1U21BaGVLVUM2Ry1NZlg5eGE1SGZiZFIzVjVIZm9KWDdsMUxTZDJLX3Y4b0NJS2p2QWdVS3o3bnJieUE?oc=5",
+              "pubDate": "2026-12-29T21:32:38.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "wyoming-deploys-guard-amid-cyberattack-wave"
-        },
-        {
-          "representativeTitle": "Cuba Strikes Deeply Divide Future Presidential Candidates",
-          "sources": [
-            "NY Times",
-            "NBC News"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-              "pubDate": "2026-12-28T23:22:34.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
-              "pubDate": "2026-12-29T17:26:06.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "cuba-strikes-deeply-divide-future-presidential-candidates"
-        },
-        {
-          "representativeTitle": "Autopsy released in educator's fatal shooting case",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-              "pubDate": "2026-12-29T19:33:41.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 6,
           "importance": 50,
-          "slug": "autopsy-released-in-educators-fatal-shooting-case"
+          "slug": "wyoming-declares-emergency-amid-cyberattack-threat"
         },
         {
           "representativeTitle": "Nor'easter Kills Three; West Faces Powerful Storms",
@@ -1366,10 +1193,10 @@ export const newsData = {
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+              "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-              "pubDate": "2026-12-29T18:57:36.000Z",
+              "pubDate": "2026-12-29T23:41:23.000Z",
               "tier": 1
             }
           ],
@@ -1379,6 +1206,50 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "noreaster-kills-three-west-faces-powerful-storms"
+        },
+        {
+          "representativeTitle": "Shooting at California Sikh Temple Leaves One Dead",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "One dead and five injured after California Sikh temple shooting",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-29T14:27:41.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "shooting-at-california-sikh-temple-leaves-one-dead"
+        },
+        {
+          "representativeTitle": "Judge questions constitutionality of Truth Social sales",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+              "pubDate": "2026-12-29T23:02:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "judge-questions-constitutionality-of-truth-social-sales"
         },
         {
           "representativeTitle": "Democrats face limited options regarding Trump's Cuba campaign",
@@ -1425,107 +1296,56 @@ export const newsData = {
           "slug": "court-halts-single-stock-trading-on-kalshi-coinbase"
         },
         {
-          "representativeTitle": "Nor'easter Disrupts Travel, Affecting Hundreds of Thousands",
+          "representativeTitle": "Hawaii Volcano Erupts Again, Marking Record Activity",
           "sources": [
-            "Bloomberg Markets"
+            "BBC US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Nor’easter Delays Flights, Plunges 700,000 US Customers Into Darkness",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-29/nor-easter-delays-flights-video",
-              "pubDate": "2026-12-29T16:23:40.000Z",
+              "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-29T17:48:33.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": -0.4,
+          "sentiment": -0.9,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "noreaster-disrupts-travel-affecting-hundreds-of-thousands"
+          "slug": "hawaii-volcano-erupts-again-marking-record-activity"
         },
         {
-          "representativeTitle": "Tech CEOs Face Scrutiny in Congressional AI Hearing",
+          "representativeTitle": "F-16 Jets Collide at Tucson Airport; FAA Investigates",
           "sources": [
-            "NBC News",
-            "ABC News Top"
+            "Fox News",
+            "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Leaders of major AI companies to testify before Congress",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/now/video/leaders-of-major-ai-companies-to-testify-before-congress-276043845624",
-              "pubDate": "2026-12-29T18:51:26.000Z",
+              "title": "F-16 fighter jets collide at Tucson airport after air traffic controller tells lead plane to stop: FAA",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona",
+              "pubDate": "2026-12-29T21:13:15.000Z",
               "tier": 2
             },
             {
-              "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
-              "pubDate": "2026-12-29T16:50:33.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533",
-              "pubDate": "2026-12-29T19:22:33.000Z",
+              "title": "F-16 fighter jets collide at Tucson airport after air traffic controller tells lead plane to stop: FAA",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0h3RnJXS3YxVHNPdHkwZ29wNnVUbXZ2ZlhrM3R4bHYybzBRRGhjZFN2b2w0NVV2Sk5QVkMyYnZZdzczQURUVURqMWpWNlBFY2tWYkY3UzlBNWQyV0tKM3duOUJaeXZrakZmMjhBX2RFMDdQbzRIRFh6bHZ3blBBVTBWelRoX3lmY3VtVFVSVV9uUEU4NEU5eWFKMVY?oc=5",
+              "pubDate": "2026-12-29T21:13:15.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "tech-ceos-face-scrutiny-in-congressional-ai-hearing"
-        },
-        {
-          "representativeTitle": "Conservatives question clarity of Trump's Cuba strikes",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-              "pubDate": "2026-12-29T18:55:49.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 6,
-          "importance": 45,
-          "slug": "conservatives-question-clarity-of-trumps-cuba-strikes"
-        },
-        {
-          "representativeTitle": "US expands Tesla probe to nearly all vehicles",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-              "pubDate": "2026-12-29T18:48:27.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "us-expands-tesla-probe-to-nearly-all-vehicles"
+          "importance": 40,
+          "slug": "f-16-jets-collide-at-tucson-airport-faa-investigates"
         },
         {
           "representativeTitle": "Blizzards Hit Pacific Northwest; East Sees Easing Weather",
@@ -1555,24 +1375,39 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "S&P 500 'Death Cross' Signals Market Downturn Fears",
+          "representativeTitle": "Asian Equities Decline; Treasuries Maintain Losses",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "S&P 500 Forms ‘Death Cross’ Signal as Stocks Slip on Cuba, Tech",
+              "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+              "pubDate": "2026-12-29T22:20:55.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Stocks",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "asian-equities-decline-treasuries-maintain-losses"
+        },
+        {
+          "representativeTitle": "Market Drops Amid Cuba, Tech Concerns, Death Cross",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
               "source": "Bloomberg Markets",
               "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
               "pubDate": "2026-12-29T13:41:04.000Z",
-              "tier": 1
-            },
-            {
-              "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-              "pubDate": "2026-12-28T22:17:00.000Z",
               "tier": 1
             }
           ],
@@ -1580,8 +1415,8 @@ export const newsData = {
           "aiCategory": "Stocks",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 60,
-          "slug": "sp-500-death-cross-signals-market-downturn-fears"
+          "importance": 50,
+          "slug": "market-drops-amid-cuba-tech-concerns-death-cross"
         },
         {
           "representativeTitle": "Options Market Shows Bullish Bets on January Trading",
@@ -1670,78 +1505,34 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "analyst-warns-high-earnings-expectations-may-prove-difficult"
-        },
-        {
-          "representativeTitle": "Tech Rally Boosts Emerging Markets Amid Chip Easing",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
-              "pubDate": "2026-12-29T10:31:20.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "tech-rally-boosts-emerging-markets-amid-chip-easing"
-        },
-        {
-          "representativeTitle": "European Stocks Near Records Driven by Energy Gains",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
-              "pubDate": "2026-12-29T08:41:14.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "european-stocks-near-records-driven-by-energy-gains"
-        },
-        {
-          "representativeTitle": "Analysts predict ten market headwinds for 2027.",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "10 ‘grey swans’ for markets in 2027",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-              "pubDate": "2026-12-29T05:00:12.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Stocks",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "analysts-predict-ten-market-headwinds-for-2027"
         }
       ]
     },
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Fed Rate Hikes Above Neutral Concern Investors",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+              "pubDate": "2026-12-29T20:47:51.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "fed-rate-hikes-above-neutral-concern-investors"
+        },
         {
           "representativeTitle": "AI Fuels Massive Global Mergers Exceeding Five Trillion Dollars",
           "sources": [
@@ -1763,6 +1554,50 @@ export const newsData = {
           "relevance_score": 9,
           "importance": 60,
           "slug": "ai-fuels-massive-global-mergers-exceeding-five-trillion-dollars"
+        },
+        {
+          "representativeTitle": "Gold Weakens Amid Rising Treasury Yields, Inflation Fears",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+              "pubDate": "2026-12-29T23:32:32.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "gold-weakens-amid-rising-treasury-yields-inflation-fears"
+        },
+        {
+          "representativeTitle": "Oil Market Analysis Provided for December Thirty",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Latest Oil Market News and Analysis for Dec. 30",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+              "pubDate": "2026-12-29T23:13:09.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "oil-market-analysis-provided-for-december-thirty"
         },
         {
           "representativeTitle": "China Buying Soybeans Boosts Commodity Prices",
@@ -1831,70 +1666,26 @@ export const newsData = {
           "slug": "ghana-cedi-strengthens-goldbod-increases-dollar-sales"
         },
         {
-          "representativeTitle": "Regulator Approves Key Tata Trust Appointments by Mid-January",
+          "representativeTitle": "FAA Bans American Airlines Flights to Cuba",
           "sources": [
-            "Bloomberg Markets"
+            "CNBC Economy"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
-              "pubDate": "2026-12-29T16:17:53.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "regulator-approves-key-tata-trust-appointments-by-mid-january"
-        },
-        {
-          "representativeTitle": "Banks profit despite weak IPO market activity",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
-              "pubDate": "2026-12-29T14:00:02.000Z",
+              "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+              "source": "CNBC Economy",
+              "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+              "pubDate": "2026-12-29T11:19:30.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Business",
           "aiCategory": "Business",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "banks-profit-despite-weak-ipo-market-activity"
-        },
-        {
-          "representativeTitle": "Contract Acquisition Signals Government Efficiency Gains",
-          "sources": [
-            "Wired"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Getting Government Contracts Is the New Government Efficiency",
-              "source": "Wired",
-              "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-              "pubDate": "2026-12-29T11:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "contract-acquisition-signals-government-efficiency-gains"
+          "slug": "faa-bans-american-airlines-flights-to-cuba"
         },
         {
           "representativeTitle": "Starbucks plans 2027 food tests amid recovery",
@@ -1917,28 +1708,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 40,
           "slug": "starbucks-plans-2027-food-tests-amid-recovery"
-        },
-        {
-          "representativeTitle": "AT&T Review Focuses on Reliable, Simple Service Offering",
-          "sources": [
-            "Wired"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "AT&T Review: Reliable Service, No Frills",
-              "source": "Wired",
-              "link": "https://www.wired.com/review/att-wireless/",
-              "pubDate": "2026-12-29T10:30:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 4,
-          "importance": 35,
-          "slug": "att-review-focuses-on-reliable-simple-service-offering"
         }
       ]
     },
@@ -1981,6 +1750,28 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 70,
           "slug": "ai-integration-into-human-cognition-approaches-reality"
+        },
+        {
+          "representativeTitle": "Meta's AI narrative clashes with internal reality",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+              "pubDate": "2026-12-30T00:02:26.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "metas-ai-narrative-clashes-with-internal-reality"
         },
         {
           "representativeTitle": "FBI Investigates Theft of Advanced Google AI Model",
@@ -2071,6 +1862,28 @@ export const newsData = {
           "slug": "ai-cost-trends-forecast-cheaper-use-costlier-build"
         },
         {
+          "representativeTitle": "XPeng CEO: Robots May Outperform Automotive Sales",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+              "pubDate": "2026-12-29T20:15:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "xpeng-ceo-robots-may-outperform-automotive-sales"
+        },
+        {
           "representativeTitle": "Anthropic removes test after spyware accusations surface",
           "sources": [
             "FT International"
@@ -2091,6 +1904,28 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "anthropic-removes-test-after-spyware-accusations-surface"
+        },
+        {
+          "representativeTitle": "Prize-winning writer accused of using generative AI",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+              "pubDate": "2026-12-29T22:09:49.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "prize-winning-writer-accused-of-using-generative-ai"
         },
         {
           "representativeTitle": "Nuclear Startups Scaling Up Small Modular Reactors",
@@ -2142,28 +1977,6 @@ export const newsData = {
           "relevance_score": 5,
           "importance": 50,
           "slug": "top-hr-and-recruiting-startups-featured-at-battlefield"
-        },
-        {
-          "representativeTitle": "Reviewing Major Cybersecurity Failures of 2026",
-          "sources": [
-            "Wired"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "The Worst Hacks of 2026",
-              "source": "Wired",
-              "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-              "pubDate": "2026-12-29T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "reviewing-major-cybersecurity-failures-of-2026"
         },
         {
           "representativeTitle": "PlayStation accused of using user data for AI",
@@ -2297,6 +2110,118 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
+          "representativeTitle": "Astronauts Repair ISS Cooling System During Spacewalk",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "France 24"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+              "pubDate": "2026-12-29T21:03:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Astronauts complete spacewalk to repair ISS cooling system",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+              "pubDate": "2026-12-29T23:58:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+              "pubDate": "2026-12-29T12:49:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 75,
+          "slug": "astronauts-repair-iss-cooling-system-during-spacewalk"
+        },
+        {
+          "representativeTitle": "Warming alters soil carbon structure, global study shows",
+          "sources": [
+            "Phys.org"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+              "pubDate": "2026-12-29T21:40:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 50,
+          "slug": "warming-alters-soil-carbon-structure-global-study-shows"
+        },
+        {
+          "representativeTitle": "LED Breakthrough Promises Major Technological Industry Shifts",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The “impossible” LED breakthrough that could change everything",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+              "pubDate": "2026-12-29T23:07:29.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "led-breakthrough-promises-major-technological-industry-shifts"
+        },
+        {
+          "representativeTitle": "Telescopes proved Earth's tectonic plates are moving",
+          "sources": [
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+              "pubDate": "2026-12-29T18:40:01.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamhPMkdXRlY0UGhEalNIMlUybFlKd3ZRRHpULXg0R0Y2WWp0Ui1LZERTbFBNbDNGMGRXVGZENG5GdXBodW5Uanh4aUtNdVE1aVpLblZaUjhRUU93MGdYYlJiZGhWNC10VTZiVmNUVWE3dUg4VldrTmt0ckZSNE9SSHlESGpwUDQ?oc=5",
+              "pubDate": "2026-12-29T18:40:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "telescopes-proved-earths-tectonic-plates-are-moving"
+        },
+        {
           "representativeTitle": "SpaceX Plans Moon Connectivity Service Via Lunarlink",
           "sources": [
             "WSJ US Business"
@@ -2339,94 +2264,6 @@ export const newsData = {
           "relevance_score": 8,
           "importance": 45,
           "slug": "aircraft-emissions-impact-stratospheres-sulfur-aerosols"
-        },
-        {
-          "representativeTitle": "Light Pulse Reverses Electron Spin Without Magnetism",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
-              "pubDate": "2026-12-29T16:00:10.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "light-pulse-reverses-electron-spin-without-magnetism"
-        },
-        {
-          "representativeTitle": "Moon Rocks Reveal Secrets About Earth's Oceans",
-          "sources": [
-            "Science Daily"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-              "source": "Science Daily",
-              "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-              "pubDate": "2026-12-29T15:52:13.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "moon-rocks-reveal-secrets-about-earths-oceans"
-        },
-        {
-          "representativeTitle": "Astronauts Successfully Repair Critical ISS Cooling System",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Astronauts complete successful 3-spacewalk repair of critical ISS cooling system",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON3daQ3RWMjhyVGFwX05SS1NhQTFWYkk4a3N5NE9iNVExNTcyTTJjMno3YkotRWk4MWZOZm90cG52TnNCbmNlSlZpempVMVZ0aHU3ZkFnbWhNX1dwQ2RhbENFUDc2Q3NTUEJUOHBxYVV6cVVwZ2ZhRXdreGx6ZGVVNWFfbmp2NkpkX1RkeE9rSEVWQUVjaTFUcEcyOTk?oc=5",
-              "pubDate": "2026-12-29T19:11:57.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "astronauts-successfully-repair-critical-iss-cooling-system"
-        },
-        {
-          "representativeTitle": "Telescopes proved Earth's tectonic plates are moving",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
-              "pubDate": "2026-12-29T18:40:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "telescopes-proved-earths-tectonic-plates-are-moving"
         },
         {
           "representativeTitle": "New Holography Improves Nanoplastic Risk Assessment Methods",
