@@ -1,28 +1,27 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2026-12-30T16:39:23.132Z",
+  "lastUpdated": "2026-12-30T20:45:27.044Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Russian Strikes Hit Kyiv Amid Ceasefire Tension",
+          "representativeTitle": "Ceasefire Talks Amid New Russian Barrage Fire",
           "sources": [
             "BBC World",
             "Al Jazeera",
             "France 24",
-            "Sky News",
             "Euronews",
             "Le Monde",
-            "Google World"
+            "IBTimes"
           ],
-          "citationCount": 7,
+          "citationCount": 6,
           "rawArticles": [
             {
               "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T16:25:19.000Z",
+              "pubDate": "2026-12-30T17:46:28.000Z",
               "tier": 1
             },
             {
@@ -40,13 +39,6 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
-              "pubDate": "2026-12-30T13:33:00.000Z",
-              "tier": 2
-            },
-            {
               "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce",
               "source": "Euronews",
               "link": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
@@ -61,10 +53,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
-              "pubDate": "2026-12-30T12:23:00.000Z",
+              "title": "Russia and Ukraine Are on the Eve of a New Ceasefire. Moscow Launched a New Barrage.",
+              "source": "IBTimes",
+              "link": "https://www.ibtimes.com/russia-massive-attack-ukraine-before-ceasefire-3811432",
+              "pubDate": "2026-12-30T18:00:51.000Z",
               "tier": 2
             }
           ],
@@ -73,7 +65,171 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 100,
-          "slug": "russian-strikes-hit-kyiv-amid-ceasefire-tension"
+          "slug": "ceasefire-talks-amid-new-russian-barrage-fire"
+        },
+        {
+          "representativeTitle": "US Attack on Cuba Follows Years of Crisis",
+          "sources": [
+            "BBC US",
+            "NY Times"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T18:49:24.000Z",
+              "tier": 1
+            },
+            {
+              "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+              "pubDate": "2026-12-29T21:17:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "us-attack-on-cuba-follows-years-of-crisis"
+        },
+        {
+          "representativeTitle": "Israel joins UNICEF amid Gaza child casualties",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+              "pubDate": "2026-12-30T19:32:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+              "pubDate": "2026-12-30T13:56:46.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 10,
+          "importance": 75,
+          "slug": "israel-joins-unicef-amid-gaza-child-casualties"
+        },
+        {
+          "representativeTitle": "Israeli Intel Links Iran to Cuban Drone Threat",
+          "sources": [
+            "Al Jazeera",
+            "France 24"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+              "pubDate": "2026-12-30T16:57:55.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+              "pubDate": "2026-12-30T16:15:27.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 70,
+          "slug": "israeli-intel-links-iran-to-cuban-drone-threat"
+        },
+        {
+          "representativeTitle": "Trump Signals Talks Between Rubio and Cuba",
+          "sources": [
+            "The Guardian",
+            "France 24"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+              "pubDate": "2026-12-30T16:48:18.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+              "pubDate": "2026-12-30T11:46:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+              "pubDate": "2026-12-30T11:35:36.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 70,
+          "slug": "trump-signals-talks-between-rubio-and-cuba"
+        },
+        {
+          "representativeTitle": "Cuba Leader Vows Resistance Against External Pressure",
+          "sources": [
+            "BBC US",
+            "BBC World",
+            "Euronews"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T16:12:12.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T16:12:12.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Cuba will not 'kneel before the empire', Díaz-Canel says after US strike",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+              "pubDate": "2026-12-30T16:44:48.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 65,
+          "slug": "cuba-leader-vows-resistance-against-external-pressure"
         },
         {
           "representativeTitle": "Leaders Condemn Strike, Show Little Will to Change",
@@ -87,7 +243,7 @@ export const newsData = {
               "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
               "source": "NY Times",
               "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-              "pubDate": "2026-12-30T03:55:36.000Z",
+              "pubDate": "2026-12-30T03:55:37.000Z",
               "tier": 1
             },
             {
@@ -113,167 +269,12 @@ export const newsData = {
           "slug": "leaders-condemn-strike-show-little-will-to-change"
         },
         {
-          "representativeTitle": "Russia Strikes Ukraine Capital Before Truce Ends",
-          "sources": [
-            "France 24",
-            "SCMP"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Russian barrage hits Ukraine hours before New Year truce",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-              "pubDate": "2026-12-30T11:37:23.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russia fires missiles on Ukrainian capital hours before New Year truce",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-              "pubDate": "2026-12-29T16:51:25.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 10,
-          "importance": 70,
-          "slug": "russia-strikes-ukraine-capital-before-truce-ends"
-        },
-        {
-          "representativeTitle": "Cuba Leader Vows Resistance Against External Pressure",
-          "sources": [
-            "BBC US",
-            "BBC World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T16:12:12.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T16:12:12.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 60,
-          "slug": "cuba-leader-vows-resistance-against-external-pressure"
-        },
-        {
-          "representativeTitle": "China's Spy Foothold Focuses After Trump Cuba Strikes",
-          "sources": [
-            "BBC US",
-            "Fox News"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T07:34:28.000Z",
-              "tier": 1
-            },
-            {
-              "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
-              "pubDate": "2026-12-30T14:54:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "chinas-spy-foothold-focuses-after-trump-cuba-strikes"
-        },
-        {
-          "representativeTitle": "Trump discusses Cuba talks at Mar-a-Lago dinner",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-              "pubDate": "2026-12-30T11:46:40.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-              "pubDate": "2026-12-30T11:35:36.000Z",
-              "tier": 1
-            },
-            {
-              "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-              "pubDate": "2026-12-30T11:34:03.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 65,
-          "slug": "trump-discusses-cuba-talks-at-mar-a-lago-dinner"
-        },
-        {
-          "representativeTitle": "Year Characterized by Gold-Driven Global Instability",
-          "sources": [
-            "NY Times",
-            "NPR"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "2026 Was a Year of Gold-Fueled Chaos",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
-              "pubDate": "2026-12-30T12:28:56.000Z",
-              "tier": 1
-            },
-            {
-              "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-              "pubDate": "2026-12-30T10:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "year-characterized-by-gold-driven-global-instability"
-        },
-        {
           "representativeTitle": "Ukraine Hit by Missile Attack Amid Peace Talk",
           "sources": [
-            "The Guardian"
+            "The Guardian",
+            "Google World"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
@@ -281,14 +282,43 @@ export const newsData = {
               "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
               "pubDate": "2026-12-30T16:02:46.000Z",
               "tier": 1
+            },
+            {
+              "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+              "pubDate": "2026-12-30T16:25:26.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 9,
-          "importance": 60,
+          "importance": 65,
           "slug": "ukraine-hit-by-missile-attack-amid-peace-talk"
+        },
+        {
+          "representativeTitle": "Iran's actions increase risk for Gulf oil tankers",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+              "pubDate": "2026-12-30T16:05:06.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "irans-actions-increase-risk-for-gulf-oil-tankers"
         },
         {
           "representativeTitle": "German building collapse kills eight; resident investigated.",
@@ -321,34 +351,48 @@ export const newsData = {
           "slug": "german-building-collapse-kills-eight-resident-investigated"
         },
         {
-          "representativeTitle": "Trump Faces International Backlash Over Cuba Strikes",
+          "representativeTitle": "Analyzing Trump's Western Hemisphere Power Strategy",
           "sources": [
-            "France 24",
-            "Time"
+            "NY Times"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-              "pubDate": "2026-12-30T11:38:11.000Z",
+              "title": "Behind Trump’s Western Hemisphere Power Play",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+              "pubDate": "2026-12-30T20:39:46.000Z",
               "tier": 1
-            },
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "analyzing-trumps-western-hemisphere-power-strategy"
+        },
+        {
+          "representativeTitle": "Kremlin suggests potential Ukraine peace talks in January",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
             {
-              "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/",
-              "pubDate": "2026-12-29T17:03:07.000Z",
-              "tier": 2
+              "title": "New Ukraine peace talks possible in January, Kremlin says",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+              "pubDate": "2026-12-30T20:26:15.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 8,
-          "importance": 60,
-          "slug": "trump-faces-international-backlash-over-cuba-strikes"
+          "importance": 55,
+          "slug": "kremlin-suggests-potential-ukraine-peace-talks-in-january"
         },
         {
           "representativeTitle": "French PM Links Cyberattacks to AI, Site Offline",
@@ -381,157 +425,313 @@ export const newsData = {
           "slug": "french-pm-links-cyberattacks-to-ai-site-offline"
         },
         {
-          "representativeTitle": "Trump reverses Obama's Iran, Cuba policies",
+          "representativeTitle": "Israeli Political Stalemate Continues Amid Residence Dispute",
           "sources": [
-            "France 24"
+            "SCMP",
+            "Time",
+            "Google World"
           ],
-          "citationCount": 1,
+          "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Trump overturns Obama's openings to Iran and Cuba",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
-              "pubDate": "2026-12-30T16:35:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "trump-reverses-obamas-iran-cuba-policies"
-        },
-        {
-          "representativeTitle": "Major POW Swap Nears Conclusion in Conflict Zone",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-              "pubDate": "2026-12-30T16:20:24.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "major-pow-swap-nears-conclusion-in-conflict-zone"
-        },
-        {
-          "representativeTitle": "Israeli Intel Links Iran to Cuban Drone Threat",
-          "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-              "pubDate": "2026-12-30T16:15:27.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "israeli-intel-links-iran-to-cuban-drone-threat"
-        },
-        {
-          "representativeTitle": "Cuba Challenges US Over Alleged Basis for Action",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-              "pubDate": "2026-12-30T16:15:11.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "cuba-challenges-us-over-alleged-basis-for-action"
-        },
-        {
-          "representativeTitle": "Oil Transfers Reroute Amid Escalating Iran Threats",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
-              "pubDate": "2026-12-30T16:05:06.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "oil-transfers-reroute-amid-escalating-iran-threats"
-        },
-        {
-          "representativeTitle": "French Police Target Migrant Boats in English Channel",
-          "sources": [
-            "The Guardian",
-            "Euronews"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
-              "pubDate": "2026-12-30T10:58:37.000Z",
-              "tier": 1
+              "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
+              "pubDate": "2026-12-30T13:38:15.000Z",
+              "tier": 2
             },
             {
-              "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
-              "pubDate": "2026-12-30T12:04:36.000Z",
+              "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
+              "source": "Time",
+              "link": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/",
+              "pubDate": "2026-12-30T07:30:51.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWdTYWFuNzZ3VEVoRi1iNzBNcnhHNkN4UElHSTNwZDVFM1ZqNHFkVWd5a2ZTTm5IdnZLS3RjRElhRGRmTThJeEwyakhOWFF3dFQ1ckFfNVJlMjlta2tqMGE3MlVWT0lHQmZHRnB3MThTOHQyZGRJeWxxMTkwQ08wcHpxaW85NS1CU2t0aUJ6a1A0Zw?oc=5",
+              "pubDate": "2026-12-30T15:03:22.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 55,
-          "slug": "french-police-target-migrant-boats-in-english-channel"
+          "slug": "israeli-political-stalemate-continues-amid-residence-dispute"
         },
         {
-          "representativeTitle": "Analyzing Trump's Western Hemisphere Power Strategy",
+          "representativeTitle": "Lebanon's Capital Faces Compounding Crises Daily",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "In Lebanon’s capital, one crisis bleeds into the next",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+              "pubDate": "2026-12-30T19:59:29.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "lebanons-capital-faces-compounding-crises-daily"
+        },
+        {
+          "representativeTitle": "Cuban Leader Defies World Leaders Over Strikes",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+              "pubDate": "2026-12-30T19:22:49.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "cuban-leader-defies-world-leaders-over-strikes"
+        },
+        {
+          "representativeTitle": "Netanyahu denies knowledge of Israel drone sharing.",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+              "pubDate": "2026-12-30T19:08:05.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "netanyahu-denies-knowledge-of-israel-drone-sharing"
+        },
+        {
+          "representativeTitle": "Trump Meets Putin Amid Russia-Ukraine Prisoner Swap",
+          "sources": [
+            "NBC News",
+            "Fox News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+              "pubDate": "2026-12-30T10:19:31.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+              "pubDate": "2026-12-30T17:30:37.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 9,
+          "importance": 55,
+          "slug": "trump-meets-putin-amid-russia-ukraine-prisoner-swap"
+        },
+        {
+          "representativeTitle": "Historical analysis reveals Cuba's long authoritarian past",
           "sources": [
             "NY Times"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Behind Trump’s Western Hemisphere Power Play",
+              "title": "Long Before Castro, Dictators Ruled Cuba",
               "source": "NY Times",
-              "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-              "pubDate": "2026-12-30T15:30:20.000Z",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+              "pubDate": "2026-12-30T20:43:14.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "historical-analysis-reveals-cubas-long-authoritarian-past"
+        },
+        {
+          "representativeTitle": "Cuba Criticizes Trump Meeting, Accuses Complicity",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+              "pubDate": "2026-12-30T20:25:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "cuba-criticizes-trump-meeting-accuses-complicity"
+        },
+        {
+          "representativeTitle": "Castro Family's Role in Evolving Cuban Crisis",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+              "pubDate": "2026-12-30T19:58:33.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "castro-familys-role-in-evolving-cuban-crisis"
+        },
+        {
+          "representativeTitle": "Pentagon Warns of China's Growing Military Threat",
+          "sources": [
+            "ABC News Top",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+              "pubDate": "2026-12-30T13:30:30.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Pentagon warns China is gearing up for Taiwan",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDVCVjVmYXdmbURzekhIQ3A3SXZVZFJnbzFDamhOTmRoQVhXR2hmd3N5Ymd0c1R2ZW9Fa2k1Y3QxNWpVQlpNMHV6Q2VMUWo4RkZXYlBVclpUQnJ0SUF6bXNfU2kxNXJ3UGp1ckZrS0VvckQ4UFBLb0VpbEs4T2ZfUUg4dUU1T3J4dHZqRGF5Rkl0Z1p4eE5ZSTFpYw?oc=5",
+              "pubDate": "2026-12-30T13:27:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 55,
+          "slug": "pentagon-warns-of-chinas-growing-military-threat"
+        },
+        {
+          "representativeTitle": "Trump's Ban Threatens Essential Somali Financial Lifeline",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+              "pubDate": "2026-12-30T19:21:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "trumps-ban-threatens-essential-somali-financial-lifeline"
+        },
+        {
+          "representativeTitle": "Cuba Leader Defies US After Alleged Strikes",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+              "pubDate": "2026-12-30T17:46:45.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "cuba-leader-defies-us-after-alleged-strikes"
+        },
+        {
+          "representativeTitle": "Cuba Ambassador Denies Talks With United States",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
+              "pubDate": "2026-12-30T17:30:51.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "cuba-ambassador-denies-talks-with-united-states"
+        },
+        {
+          "representativeTitle": "Year Characterized by Gold-Driven Global Instability",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "2026 Was a Year of Gold-Fueled Chaos",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+              "pubDate": "2026-12-30T12:28:57.000Z",
               "tier": 1
             }
           ],
@@ -540,89 +740,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 55,
-          "slug": "analyzing-trumps-western-hemisphere-power-strategy"
+          "slug": "year-characterized-by-gold-driven-global-instability"
         },
         {
-          "representativeTitle": "Tanker hits refinery; Saudi alert status changes.",
+          "representativeTitle": "Ecuador Cyberattack Sparks Global Security Concerns",
           "sources": [
-            "France 24",
-            "Google World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Tanker hit at Saudi Arabian port",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
-              "pubDate": "2026-12-30T09:34:05.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-              "pubDate": "2026-12-30T09:45:30.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "tanker-hits-refinery-saudi-alert-status-changes"
-        },
-        {
-          "representativeTitle": "Tankers reroute after US strikes Cuba.",
-          "sources": [
-            "Bloomberg Markets"
+            "NY Times"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-              "pubDate": "2026-12-30T13:12:30.000Z",
+              "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+              "pubDate": "2026-12-30T20:31:44.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "tankers-reroute-after-us-strikes-cuba"
-        },
-        {
-          "representativeTitle": "UAE Orders Trial for Alleged Aviation Crime",
-          "sources": [
-            "Al Jazeera",
-            "Google World"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-              "pubDate": "2026-12-30T11:51:06.000Z",
-              "tier": 1
-            },
-            {
-              "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5",
-              "pubDate": "2026-12-30T11:56:43.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 6,
-          "importance": 50,
-          "slug": "uae-orders-trial-for-alleged-aviation-crime"
+          "importance": 45,
+          "slug": "ecuador-cyberattack-sparks-global-security-concerns"
         },
         {
           "representativeTitle": "US Strikes Questioned for Cuba's Future",
@@ -647,26 +787,26 @@ export const newsData = {
           "slug": "us-strikes-questioned-for-cubas-future"
         },
         {
-          "representativeTitle": "Cuba Fallout Could Complicate US-Canada Trade Talks",
+          "representativeTitle": "Snow Warning Issued for Hogmanay Across Scotland",
           "sources": [
-            "Bloomberg Markets"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
-              "pubDate": "2026-12-30T14:19:10.000Z",
+              "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
+              "pubDate": "2026-12-30T19:05:55.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "cuba-fallout-could-complicate-us-canada-trade-talks"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "snow-warning-issued-for-hogmanay-across-scotland"
         },
         {
           "representativeTitle": "Cuba's Military Faces Fuel Shortages, Aging Equipment",
@@ -689,146 +829,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "cubas-military-faces-fuel-shortages-aging-equipment"
-        },
-        {
-          "representativeTitle": "Trump-Cuba Tensions Fuel North Korea's Arms Race",
-          "sources": [
-            "Fox News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-              "pubDate": "2026-12-30T16:04:25.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "trump-cuba-tensions-fuel-north-koreas-arms-race"
-        },
-        {
-          "representativeTitle": "Cuba Leader Defies US After Alleged Strikes",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
-              "pubDate": "2026-12-30T12:31:11.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "cuba-leader-defies-us-after-alleged-strikes"
-        },
-        {
-          "representativeTitle": "Turkey removes Russian missiles, clearing path for F-35s",
-          "sources": [
-            "ABC News US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35s",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175",
-              "pubDate": "2026-12-30T13:30:20.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjF3V3YzSzBlZ2xERDQ0dTdtQVhmdVI2UXl4dlBVSFl1d19qeXVPQ3V3V21ZNXBRdkVMZ1JYSS1pWDVrT3FTazJMQmdFTlBYcGZ2cTQtRHBkeFEwcWNGTE5KYnc2d3NNUmFJSXFTQkhPT3hHT0t4UFgzQy0tM19yNk5vTGJVM3VTVUota3R6U0dPeS0zcVVMZm9ycGQ0YWdPYnFLLVlnZExKWlXSAbABQVVfeXFMTnFWamtTcU9IRzhYcXVZdk9qN0w1WWRYWVhLOGtsYXB3Zlc1dzM2RlZVRnY4Z3VNSmY0RlVROGVBMDJzV2dMVW0yZVM0aGZFSV9QRWRNaUkxRmJTaVItbUhfUnZtY29XQ3ZFRmw4d2RtdTVZMmlaZFNqSEdrSlZZSDdmSTRCVkxBYzB0d3g1WklsVzhMRHdhNHV5SUpLdVp0NFhxLTl5V2JxdzFuT3VXZ1U?oc=5",
-              "pubDate": "2026-12-30T11:42:47.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "turkey-removes-russian-missiles-clearing-path-for-f-35s"
-        },
-        {
-          "representativeTitle": "Mozambique boosts security following deadly terror attacks",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
-              "pubDate": "2026-12-30T14:01:28.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "mozambique-boosts-security-following-deadly-terror-attacks"
-        },
-        {
-          "representativeTitle": "Trump Administration Faces Criticism Regarding Cuba Policy",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Trump Administration Faces Mounting Criticism on Cuba",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
-              "pubDate": "2026-12-30T13:56:29.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "trump-administration-faces-criticism-regarding-cuba-policy"
-        },
-        {
-          "representativeTitle": "Climate Change Hinders Lending to World's Poorest",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "How climate change is complicating lending to some of the world's poorest",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
-              "pubDate": "2026-12-30T14:40:04.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "climate-change-hinders-lending-to-worlds-poorest"
         },
         {
           "representativeTitle": "Two Taiwanese Jets Catch Fire at Tucson Airport",
@@ -881,124 +881,12 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "trumps-actions-allegedly-impacting-cuban-economy"
-        },
-        {
-          "representativeTitle": "Analysis suggests limited paths for Trump in Cuba",
-          "sources": [
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-              "pubDate": "2026-12-30T05:43:07.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump has few paths to victory in Cuba",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2UxaFJkZVlScThaU1V2TlY3Sk1leFl4aVRqTllKS05rV3ZyRHJHYjhGa1pucXhWR0t5bEtLZkRacThLZWdveTh1d3VLQkhnVi1lNVQycS1NeGlhcDBXcENuZzR2NnMxd05IVzNnalItVGZHQTl1VWZQOGUwUE1hRDhoay1JT3p2cEVnWDU4LUdKVGdSdFE?oc=5",
-              "pubDate": "2026-12-30T12:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "analysis-suggests-limited-paths-for-trump-in-cuba"
-        },
-        {
-          "representativeTitle": "Castro's Daughter Urges Cuban Democracy Via BBC",
-          "sources": [
-            "BBC US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T06:10:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "castros-daughter-urges-cuban-democracy-via-bbc"
-        },
-        {
-          "representativeTitle": "Oil Prices Drop Amid Supply Surpassing Shipping Risks",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
-              "pubDate": "2026-12-30T13:47:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "oil-prices-drop-amid-supply-surpassing-shipping-risks"
         }
       ]
     },
     {
       "name": "US",
       "children": [
-        {
-          "representativeTitle": "Trump's Cuba Stance Yields Mixed Republican Reactions",
-          "sources": [
-            "France 24",
-            "Time",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Donald Trump defends Cuba strikes at Summit",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
-              "pubDate": "2026-12-30T09:29:33.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/",
-              "pubDate": "2026-12-29T22:03:23.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-              "pubDate": "2026-12-30T14:30:12.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 55,
-          "slug": "trumps-cuba-stance-yields-mixed-republican-reactions"
-        },
         {
           "representativeTitle": "East Coast Storm Claims Lives; West Coast Prepares",
           "sources": [
@@ -1030,86 +918,34 @@ export const newsData = {
           "slug": "east-coast-storm-claims-lives-west-coast-prepares"
         },
         {
-          "representativeTitle": "El Niño Storm Floods California, Disrupting Airport Operations",
+          "representativeTitle": "Public Opposes Trump's Proposed Strikes Against Cuba",
           "sources": [
-            "France 24"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-              "pubDate": "2026-12-30T15:40:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "el-nio-storm-floods-california-disrupting-airport-operations"
-        },
-        {
-          "representativeTitle": "Family Sentenced for Neglecting Numerous Dogs",
-          "sources": [
-            "The Guardian",
-            "Sky News"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
-              "pubDate": "2026-12-30T15:13:39.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Family sentenced for neglecting 84 dogs kept in 'filthy and squalid' home",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/family-sentenced-for-neglecting-84-dogs-kept-in-filthy-and-squalid-south-yorkshire-home-13628599",
-              "pubDate": "2026-12-30T09:40:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "family-sentenced-for-neglecting-numerous-dogs"
-        },
-        {
-          "representativeTitle": "Houseboat Lands Near Boston Airport Runway During Storm",
-          "sources": [
-            "Washington Post",
+            "BBC US",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Houseboat lands near Boston Logan Airport runway during nor’easter",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/30/houseboat-lands-near-boston-logan-airport-runway-during-noreaster/",
-              "pubDate": "2026-12-30T14:30:00.000Z",
+              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T07:34:28.000Z",
               "tier": 1
             },
             {
-              "title": "Houseboat lands near Boston Logan Airport runway during nor’easter",
+              "title": "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmMxY0NMdkNTWmNtNnBBSWdtVl9XeGNzNENRQnlMUFc5RWVmNWhjQlFCVGxwWC1XU21QcTVMTkl5UHgtZG0wTjhTVE5VNUtKSDlVdGxhLUdxM0p5eHJwRFFBdUhIR2c1cFU1T19QeUZlb3JZVDFBNWNuYnR6MXpqRTJqTWZLeHgyN01wOVd3ek5BN2oxdEU4dzRDS05vdHBkT28xMGd6MzNIbTZkTUN0MGJRZjhrQQ?oc=5",
-              "pubDate": "2026-12-30T14:34:37.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDdXdGdMaXNHTVRBbFdUcUJxbEFWZkJTZDBhWEFoRGxPa0l3aHM1SkVFNVR5SEZYOG55SDZvV3ZsRmVPR1p5Rjh4dlRKSkZnTDFSMGhuaVpEUm40NDRCdlZuSm5mekdvdE9UT0Q1dVo2MlJQbFQxMnRxbkhLeDdaNkJ2VG9PbjkwM2dmNWtocW5VOEROS25IRGR5WHNqYjJXOF94MExzbFRMTHZyVTNSVk5iMA?oc=5",
+              "pubDate": "2026-12-29T23:28:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "houseboat-lands-near-boston-airport-runway-during-storm"
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "public-opposes-trumps-proposed-strikes-against-cuba"
         },
         {
           "representativeTitle": "Trump Files Deemed Unsuccessful, Critics Report",
@@ -1163,6 +999,51 @@ export const newsData = {
           "slug": "senator-warns-debt-crisis-may-force-fiscal-reform"
         },
         {
+          "representativeTitle": "California faces weather changes entering new year",
+          "sources": [
+            "NPR",
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "California will ring in the New Year with heavy rain and snow",
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+              "pubDate": "2026-12-30T19:57:31.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500",
+              "pubDate": "2026-12-30T13:30:19.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/monster-storms-aim-california-huge-amounts-rain-snow-139239918",
+              "pubDate": "2026-12-30T02:58:32.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+              "pubDate": "2026-12-30T20:16:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "california-faces-weather-changes-entering-new-year"
+        },
+        {
           "representativeTitle": "NASA Program Under Trump Linked to Espionage Concerns",
           "sources": [
             "Wired"
@@ -1192,34 +1073,26 @@ export const newsData = {
           "slug": "nasa-program-under-trump-linked-to-espionage-concerns"
         },
         {
-          "representativeTitle": "Storm threatens California with heavy rain, snow.",
+          "representativeTitle": "California Storm Disrupts Life, Uncertain Parade Future",
           "sources": [
-            "NBC News",
-            "ABC News US"
+            "BBC US"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Atmospheric river storm threatens California with heavy rain and snow before New Year’s Day",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
-              "pubDate": "2026-12-30T04:58:03.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500",
-              "pubDate": "2026-12-30T13:30:19.000Z",
-              "tier": 2
+              "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T18:09:22.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 50,
-          "slug": "storm-threatens-california-with-heavy-rain-snow"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "california-storm-disrupts-life-uncertain-parade-future"
         },
         {
           "representativeTitle": "California to Grant Right to Speak to Humans",
@@ -1244,34 +1117,100 @@ export const newsData = {
           "slug": "california-to-grant-right-to-speak-to-humans"
         },
         {
-          "representativeTitle": "Man Shot by Officer Suffers Stroke, Attorney Claims",
+          "representativeTitle": "Jury Remains Available During Clancy Retrial, Judge Rules",
           "sources": [
-            "ABC News US",
+            "NBC News",
             "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125",
-              "pubDate": "2026-12-30T06:58:35.000Z",
+              "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650",
+              "pubDate": "2026-12-30T16:36:23.000Z",
               "tier": 2
             },
             {
-              "title": "Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says",
+              "title": "Jury Will Not Be Sequestered During Lindsay Clancy Retrial, Judge Says",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeTFUalV0NTRuTDdDdXlGOXlHRDhNTnNoSWVJQnIxdVZoSkU1bzltZDN4ZVdCNlQ2Vko3SlNFS1lSQURLS3p3VjZXdnFzRUcwN05SLUxkd1ktbkx3a05yYU5yTTlheWpVNHlMVXhCYTJsVVZERkdqMTJ6SXYwam1TVy1hTTdfYTBCcE1PYUsyMDdlLS1faDU0?oc=5",
-              "pubDate": "2026-12-30T13:26:48.000Z",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkx6QjRwWm4tUXlSY2RjVTZqLVBlNmdfelc0RVplZlhfNXlnX2NOb2drRnR5bUJyM1hZdjIyUkk5SHlFV2FQcS1zeU9kazI5cHl3VHR0emRRcHNNbGs1QWR4TmVNd1VJR0I3M19LdFBnODA5TFNZTmRSdnJESVRzZ2JvYjlSVDQ?oc=5",
+              "pubDate": "2026-12-30T19:30:45.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "jury-remains-available-during-clancy-retrial-judge-rules"
+        },
+        {
+          "representativeTitle": "Houseboat Lands Near Boston Airport Runway During Storm",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Houseboat lands near Boston Logan Airport runway during nor’easter",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2026/12/30/houseboat-lands-near-boston-logan-airport-runway-during-noreaster/",
+              "pubDate": "2026-12-30T14:30:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "houseboat-lands-near-boston-airport-runway-during-storm"
+        },
+        {
+          "representativeTitle": "Colorado crash involves car, craft store incident",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Car leaves path of destruction in Colorado craft store crash",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T17:22:24.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 5,
+          "importance": 40,
+          "slug": "colorado-crash-involves-car-craft-store-incident"
+        },
+        {
+          "representativeTitle": "Critique Suggests Trump Lacks Coherent Science Policy",
+          "sources": [
+            "Ars Technica"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The Trump Administration doesn't have a science policy; it has four",
+              "source": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+              "pubDate": "2026-12-30T20:12:33.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "US",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 45,
-          "slug": "man-shot-by-officer-suffers-stroke-attorney-claims"
+          "importance": 40,
+          "slug": "critique-suggests-trump-lacks-coherent-science-policy"
         },
         {
           "representativeTitle": "Rubio navigates political risks of Trump's Cuba stance",
@@ -1294,50 +1233,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "rubio-navigates-political-risks-of-trumps-cuba-stance"
-        },
-        {
-          "representativeTitle": "Local Ambulance Services Rely on Volunteer 'Midnight Riders'",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "A town’s ambulance services depend on the ‘Midnight Riders,’ all over 70",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/investigations/2026/12/30/she-is-one-rural-hebron-nh-last-workers-providing-ambulance-ems-service/",
-              "pubDate": "2026-12-30T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "local-ambulance-services-rely-on-volunteer-midnight-riders"
-        },
-        {
-          "representativeTitle": "Trump Designates Tulsa Massacre Site as National Monument",
-          "sources": [
-            "ABC News US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Trump signs bill designating 1921 Tulsa Race Massacre site as a national monument",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/trump-signs-bill-designating-1921-tulsa-race-massacre-139262956",
-              "pubDate": "2026-12-30T16:10:14.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "trump-designates-tulsa-massacre-site-as-national-monument"
         }
       ]
     },
@@ -1345,54 +1240,145 @@ export const newsData = {
       "name": "Stocks",
       "children": [
         {
-          "representativeTitle": "Tech Sector Drops Amid Growing AI Concerns",
+          "representativeTitle": "Cybersecurity Stocks Rise Following Google Gemini Hack",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+              "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-              "pubDate": "2026-12-30T12:48:36.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
+              "pubDate": "2026-12-30T16:18:29.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
-          "sentiment": -0.4,
+          "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "tech-sector-drops-amid-growing-ai-concerns"
+          "slug": "cybersecurity-stocks-rise-following-google-gemini-hack"
         },
         {
-          "representativeTitle": "CIO Predicts Mixed Market Outlook Through 2027",
+          "representativeTitle": "Rare Loss Caps Volatility for Stable Muni Bonds",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "2027 to Be Good, Perhaps Not Great for Investors, Hennion & Walsh CIO Says",
+              "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
-              "pubDate": "2026-12-30T11:41:58.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
+              "pubDate": "2026-12-30T18:32:47.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Stocks",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "cio-predicts-mixed-market-outlook-through-2027"
+          "slug": "rare-loss-caps-volatility-for-stable-muni-bonds"
         }
       ]
     },
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Fed Officials Back Rate Hike, Minutes Confirm Consensus",
+          "sources": [
+            "CNBC Markets",
+            "MarketWatch",
+            "Bloomberg Markets",
+            "Google Stocks"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+              "source": "CNBC Markets",
+              "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+              "pubDate": "2026-12-30T19:43:41.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+              "pubDate": "2026-12-30T19:42:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+              "pubDate": "2026-12-29T23:32:32.000Z",
+              "tier": 1
+            },
+            {
+              "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+              "pubDate": "2026-12-30T19:30:23.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+              "pubDate": "2026-12-30T20:02:36.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 8,
+          "importance": 90,
+          "slug": "fed-officials-back-rate-hike-minutes-confirm-consensus"
+        },
+        {
+          "representativeTitle": "Luxury CEO's Remarks Spark Controversy Over Clients",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "France 24"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T16:27:31.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+              "pubDate": "2026-12-30T17:57:32.000Z",
+              "tier": 1
+            },
+            {
+              "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+              "pubDate": "2026-12-30T15:54:02.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 75,
+          "slug": "luxury-ceos-remarks-spark-controversy-over-clients"
+        },
         {
           "representativeTitle": "Oil Shocks, AI Jitters, Crypto Crash Signal Trouble",
           "sources": [
@@ -1416,41 +1402,92 @@ export const newsData = {
           "slug": "oil-shocks-ai-jitters-crypto-crash-signal-trouble"
         },
         {
+          "representativeTitle": "Fed Rate Hike Forecast Shifts to Three by 2027",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+              "pubDate": "2026-12-30T19:58:10.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "fed-rate-hike-forecast-shifts-to-three-by-2027"
+        },
+        {
+          "representativeTitle": "Aclara Halts Rare Earth Production Amid Funding Uncertainty",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+              "pubDate": "2026-12-30T18:24:16.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "aclara-halts-rare-earth-production-amid-funding-uncertainty"
+        },
+        {
           "representativeTitle": "Record Restaurant Bankruptcies Signal Economic Strain",
           "sources": [
-            "CNBC Economy",
-            "Google Stocks"
+            "CNBC Economy"
           ],
-          "citationCount": 2,
+          "citationCount": 1,
           "rawArticles": [
             {
               "title": "Restaurant bankruptcies hit record high in 2026",
               "source": "CNBC Economy",
               "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-              "pubDate": "2026-12-30T16:05:16.000Z",
+              "pubDate": "2026-12-30T17:39:28.000Z",
               "tier": 1
-            },
-            {
-              "title": "Restaurant bankruptcies hit record high in 2026",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OOW1JOGhYQ3BzWVFBNXZhM1hNRnJrY0dnREhPN041aFhzTFF6Y1Noc01GVW5YTFhWTXVVZDhsamRYeTZEYVV1cEg4MlpyOGZRRml4R2ZVOXZ1WTR6MHFkYXRQQzhPby1WOS1lb3NFNEZneTjSAXhBVV95cUxQWFl5MkFkN1pIeEJDN0VBYXZOTUlwOFBBNEZqYXRwZE1KWWVQTVNPYjc0UVl2a0hfY0JxdGhtQkhnZWZJanF1WmlUa3FTU0VmNHZWeUpHX0JJM1lmcm1VLU1LU2c4SzhNZHhsek8zUGJSeEZ3TkY5X2s?oc=5",
-              "pubDate": "2026-12-30T14:42:56.000Z",
-              "tier": 2
-            },
-            {
-              "title": "3 of the worst restaurant trends of 2026",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWFwSWE2OXRHT0p3cENLNVBGbHpiblJHMHdtd3hXS0t1cHFHR1ZOc3J2ZGIyd3FhaXpMYXFnVXBwUm5UVGM2c1Jxb2V1dFBkY1RoU05lbkFERVg5SHUzekNuZW5NdDUzZzFkM3J2V0FrUmxTZ2VGR0hvZzJYVFRDY3hMRTk?oc=5",
-              "pubDate": "2026-12-30T15:59:16.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "Business",
           "aiCategory": "Business",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 55,
+          "importance": 50,
           "slug": "record-restaurant-bankruptcies-signal-economic-strain"
+        },
+        {
+          "representativeTitle": "Rand's Weakness Signals South African Economic Strain",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+              "pubDate": "2026-12-30T16:51:28.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "rands-weakness-signals-south-african-economic-strain"
         },
         {
           "representativeTitle": "IPO Boom Hides Private Market Funding Struggles",
@@ -1497,136 +1534,48 @@ export const newsData = {
           "slug": "unspecified-k-threatens-corporate-americas-stability"
         },
         {
-          "representativeTitle": "Codelco Output Drop Threatens Copper Production Targets",
+          "representativeTitle": "Protein Trend Boosts Demand for Dairy Products",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
+              "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
-              "pubDate": "2026-12-30T15:04:01.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "codelco-output-drop-threatens-copper-production-targets"
-        },
-        {
-          "representativeTitle": "CSN Unlocks Funds Ahead of Major China Sale",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
-              "pubDate": "2026-12-30T14:21:27.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
+              "pubDate": "2026-12-30T20:00:00.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
           "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "csn-unlocks-funds-ahead-of-major-china-sale"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "protein-trend-boosts-demand-for-dairy-products"
         },
         {
-          "representativeTitle": "ICE partners with Kalshi on economic data futures",
+          "representativeTitle": "Beef Plant Closure Forces Ranchers Toward Tyson Corp",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
+              "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
-              "pubDate": "2026-12-30T14:16:54.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "ice-partners-with-kalshi-on-economic-data-futures"
-        },
-        {
-          "representativeTitle": "BMO Bond Market Share Drops Amid AI Debt Miss",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom",
-              "pubDate": "2026-12-30T13:20:47.000Z",
+              "link": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
+              "pubDate": "2026-12-30T17:37:02.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "bmo-bond-market-share-drops-amid-ai-debt-miss"
-        },
-        {
-          "representativeTitle": "Luxury Brand Boss Apologizes After Offensive Remarks",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T16:27:31.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "luxury-brand-boss-apologizes-after-offensive-remarks"
-        },
-        {
-          "representativeTitle": "Energy Bills Threatened If Meters Remain Unread",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-              "pubDate": "2026-12-30T16:02:53.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "energy-bills-threatened-if-meters-remain-unread"
+          "slug": "beef-plant-closure-forces-ranchers-toward-tyson-corp"
         },
         {
           "representativeTitle": "MAHA's Collapse Signals Major Market Instability",
@@ -1651,28 +1600,6 @@ export const newsData = {
           "slug": "mahas-collapse-signals-major-market-instability"
         },
         {
-          "representativeTitle": "Kering CEO Apologizes After Controversial Customer Remarks",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-              "pubDate": "2026-12-30T15:42:55.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "kering-ceo-apologizes-after-controversial-customer-remarks"
-        },
-        {
           "representativeTitle": "Luxury CEO Apologizes After Offensive Customer Remarks",
           "sources": [
             "FT International"
@@ -1693,28 +1620,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "luxury-ceo-apologizes-after-offensive-customer-remarks"
-        },
-        {
-          "representativeTitle": "Elite Banks Outperform Rivals in Market Performance",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Wall Street’s elite investment banks leave rivals in the dust",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
-              "pubDate": "2026-12-30T14:00:03.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "elite-banks-outperform-rivals-in-market-performance"
         },
         {
           "representativeTitle": "Soros transfers family office control to foundation",
@@ -1739,54 +1644,122 @@ export const newsData = {
           "slug": "soros-transfers-family-office-control-to-foundation"
         },
         {
-          "representativeTitle": "Tech Investment Fuels Record Sports Team Acquisition Year",
+          "representativeTitle": "Luxury CEO Apologizes Over Harsh Client Comments",
           "sources": [
-            "FT International"
+            "BBC Business",
+            "Google Stocks"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+              "source": "BBC Business",
+              "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T16:27:31.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
+              "pubDate": "2026-12-30T16:01:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "luxury-ceo-apologizes-over-harsh-client-comments"
+        },
+        {
+          "representativeTitle": "Oil Prices Drop Amid Inventory Data, Lowering Risk",
+          "sources": [
+            "WSJ US Business"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Tech investors power record year for sports team takeovers",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
-              "pubDate": "2026-12-30T11:00:03.000Z",
-              "tier": 1
+              "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f",
+              "pubDate": "2026-12-30T18:33:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "Business",
           "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "tech-investment-fuels-record-sports-team-acquisition-year"
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "oil-prices-drop-amid-inventory-data-lowering-risk"
         },
         {
-          "representativeTitle": "Japan's SMFG to Acquire Control of Yes Bank",
+          "representativeTitle": "Luxury CEO Apologizes After Insulting Customers Publicly",
           "sources": [
             "Bloomberg Markets"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+              "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
               "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
-              "pubDate": "2026-12-30T10:00:32.000Z",
+              "link": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
+              "pubDate": "2026-12-30T16:45:08.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "Stocks",
           "aiCategory": "Business",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "japans-smfg-to-acquire-control-of-yes-bank"
+          "sentiment": -0.4,
+          "relevance_score": 4,
+          "importance": 35,
+          "slug": "luxury-ceo-apologizes-after-insulting-customers-publicly"
         }
       ]
     },
     {
       "name": "Technology",
       "children": [
+        {
+          "representativeTitle": "Snapchat Owner Settles Major Child Safety Lawsuit",
+          "sources": [
+            "BBC US",
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T18:02:06.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T18:02:06.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+              "pubDate": "2026-12-30T19:21:53.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 80,
+          "slug": "snapchat-owner-settles-major-child-safety-lawsuit"
+        },
         {
           "representativeTitle": "Google AI Code Theft Reported Following Christmas Hack",
           "sources": [
@@ -1826,6 +1799,65 @@ export const newsData = {
           "slug": "google-ai-code-theft-reported-following-christmas-hack"
         },
         {
+          "representativeTitle": "Meta AI Boss Apologizes After Slur, Insulting Remarks",
+          "sources": [
+            "BBC US",
+            "NBC News"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-30T15:32:19.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Meta's AI chief apologizes for using slur to describe humans",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788",
+              "pubDate": "2026-12-30T18:39:47.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+              "pubDate": "2026-12-30T16:34:17.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "meta-ai-boss-apologizes-after-slur-insulting-remarks"
+        },
+        {
+          "representativeTitle": "Reviewing worst cyberattacks and breaches of 2026",
+          "sources": [
+            "TechCrunch"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "The worst hacks, breaches, and cyberattacks of 2026",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+              "pubDate": "2026-12-30T17:05:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "reviewing-worst-cyberattacks-and-breaches-of-2026"
+        },
+        {
           "representativeTitle": "AI Agents Threaten Online Privacy with New Methods",
           "sources": [
             "Wired"
@@ -1848,26 +1880,26 @@ export const newsData = {
           "slug": "ai-agents-threaten-online-privacy-with-new-methods"
         },
         {
-          "representativeTitle": "Meta AI Boss Apologizes After Slur, Insulting Remarks",
+          "representativeTitle": "Tech Giants Forecast Massive Spending Driven By AI",
           "sources": [
-            "BBC US"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-30T15:32:19.000Z",
+              "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+              "pubDate": "2026-12-30T05:00:13.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Business",
           "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "meta-ai-boss-apologizes-after-slur-insulting-remarks"
+          "sentiment": 0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "tech-giants-forecast-massive-spending-driven-by-ai"
         },
         {
           "representativeTitle": "Top Fintech, Proptech, Smart City Startups Revealed",
@@ -1892,29 +1924,7 @@ export const newsData = {
           "slug": "top-fintech-proptech-smart-city-startups-revealed"
         },
         {
-          "representativeTitle": "FBI Investigates Google Gemini AI Code Breach Incident",
-          "sources": [
-            "The Verge"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-              "source": "The Verge",
-              "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-              "pubDate": "2026-12-30T14:28:47.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Technology",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "fbi-investigates-google-gemini-ai-code-breach-incident"
-        },
-        {
-          "representativeTitle": "Google rolls back hyped Pixel AI features unexpectedly",
+          "representativeTitle": "Google Removes AI Camera Coaching Feature From Pixel",
           "sources": [
             "The Verge",
             "Google Tech"
@@ -1929,10 +1939,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+              "title": "Google Kills AI Camera Coach Pixel Feature",
               "source": "Google Tech",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMllTOVUwaW1MMXlQZlU3UWh4bEhZandmMEtVcVFsV0IxQTJZSWdWQ25XX1lyQ3hUakJHRm94Qkp1ZlBhX0pJalFtcXRqcnpidDVjZlFvakpKZVFlSlBBeG5taHY1eWtnTlJDOExFR191YlU3NWZsZWlfeEphR2laTkJjU2JCamZFdUE?oc=5",
-              "pubDate": "2026-12-30T11:00:48.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQnRMazFfYWIyQ3lHZmFadzVFOG9SNHpzTXNMYWgxcXNEQlhCdTI3M3dWOXN4Y2tCOG94OWVXdlJOVlBac3BndTN1Q0NNaXBpVE1LOGVreXI1VXZSbFVBLW5TTXNXTXBh?oc=5",
+              "pubDate": "2026-12-30T18:45:52.000Z",
               "tier": 2
             }
           ],
@@ -1941,7 +1951,81 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 6,
           "importance": 40,
-          "slug": "google-rolls-back-hyped-pixel-ai-features-unexpectedly"
+          "slug": "google-removes-ai-camera-coaching-feature-from-pixel"
+        },
+        {
+          "representativeTitle": "Gadget Flaws Impact Consumers Amid Tech Growth",
+          "sources": [
+            "Ars Technica",
+            "Google Tech"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+              "source": "Ars Technica",
+              "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+              "pubDate": "2026-12-30T13:00:27.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDhyVUIxOUYzXzF0S0M5ZHhjazgtUVdrQThWRXBCaFFEZ212M3ROMXlvSDBYT3o4RnE2VUtjbzRvX3lRZDl6VkJzandpc19KN1J3M2g1eGpDMjBsdkQ3MkZnSmNUOFY1UTVqNW5JOGE2V1dlVXp4VGtWaV84LWV2MUVEbXpGckt2Y0RWUlM5ZUlHazZMZEVBaEsyWVRVZzA?oc=5",
+              "pubDate": "2026-12-30T13:00:27.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "gadget-flaws-impact-consumers-amid-tech-growth"
+        },
+        {
+          "representativeTitle": "Software groups prepare strategies for AI integration.",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How software groups are gearing up for the AI era",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+              "pubDate": "2026-12-30T05:00:23.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Technology",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "software-groups-prepare-strategies-for-ai-integration"
+        },
+        {
+          "representativeTitle": "OpenAI Secures Funding, Exceeding Grant Commitments Goal",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+              "pubDate": "2026-12-30T05:00:13.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "Technology",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "openai-secures-funding-exceeding-grant-commitments-goal"
         },
         {
           "representativeTitle": "Free Mac Alternative Available for Google Earth",
@@ -1973,23 +2057,31 @@ export const newsData = {
         {
           "representativeTitle": "Rising Global Temperatures Fuel Record El Niño Havoc",
           "sources": [
-            "The Guardian"
+            "The Guardian",
+            "Google World"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-              "pubDate": "2026-12-30T16:02:15.000Z",
+              "pubDate": "2026-12-30T19:50:05.000Z",
               "tier": 1
+            },
+            {
+              "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ?oc=5",
+              "pubDate": "2026-12-30T16:02:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "Science",
           "sentiment": -0.9,
           "relevance_score": 9,
-          "importance": 60,
+          "importance": 65,
           "slug": "rising-global-temperatures-fuel-record-el-nio-havoc"
         },
         {
@@ -2023,26 +2115,56 @@ export const newsData = {
           "slug": "mars-subsurface-life-discovery-suggests-extraterrestrial-biology"
         },
         {
-          "representativeTitle": "Art Exhibit Uses Whales to Critique Ocean Pollution",
+          "representativeTitle": "Geothermal Energy Poised to Reshape Future Power Grids",
           "sources": [
-            "The Guardian"
+            "TechCrunch"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
-              "pubDate": "2026-12-30T16:00:24.000Z",
+              "title": "Geothermal promises to start reshaping the grid in 2027",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+              "pubDate": "2026-12-30T16:45:00.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Technology",
           "aiCategory": "Science",
-          "sentiment": -0.4,
-          "relevance_score": 6,
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "geothermal-energy-poised-to-reshape-future-power-grids"
+        },
+        {
+          "representativeTitle": "Nuclear Recoil Spurs Theory of New Fundamental Force",
+          "sources": [
+            "Phys.org",
+            "Google Science"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+              "source": "Phys.org",
+              "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+              "pubDate": "2026-12-30T17:00:01.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CcHNpckFVMHRZR0MxSEI1OFk2YlZpaDU3SDFsVmVmZ0V4WS1ocnBzWHpWZzlZeEhLM2Fscl9kNU91MWluaFJ5bUl6Y25HLUR1eDhnVW1fNFlkRHpybFFGX20wOEZ1TDA3M1N5TUt0a0RPcXVZT09zeQ?oc=5",
+              "pubDate": "2026-12-30T17:00:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
           "importance": 45,
-          "slug": "art-exhibit-uses-whales-to-critique-ocean-pollution"
+          "slug": "nuclear-recoil-spurs-theory-of-new-fundamental-force"
         },
         {
           "representativeTitle": "Coloring Book Aids Measles Prevention Among Amish",
@@ -2065,28 +2187,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "coloring-book-aids-measles-prevention-among-amish"
-        },
-        {
-          "representativeTitle": "Radio bubbles reveal clues about cosmic radio circles",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
-              "pubDate": "2026-12-30T14:30:02.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "radio-bubbles-reveal-clues-about-cosmic-radio-circles"
         }
       ]
     }
