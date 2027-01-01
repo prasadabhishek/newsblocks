@@ -1,171 +1,21 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2027-01-01T13:38:03.154Z",
+  "lastUpdated": "2027-01-01T17:42:24.959Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Israeli Strikes Kill Thirteen Palestinians in Gaza",
-          "sources": [
-            "BBC World",
-            "Al Jazeera",
-            "France 24",
-            "Le Monde"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T11:03:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Israeli attacks in Gaza kill 15, including two children",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-              "pubDate": "2027-01-01T08:36:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-              "pubDate": "2027-01-01T13:34:34.000Z",
-              "tier": 1
-            },
-            {
-              "title": "14 killed in Israeli strikes on Gaza",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-              "pubDate": "2027-01-01T11:43:12.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Israeli strikes in Gaza kill 13, including two children",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html",
-              "pubDate": "2027-01-01T11:17:31.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 9,
-          "importance": 100,
-          "slug": "israeli-strikes-kill-thirteen-palestinians-in-gaza"
-        },
-        {
-          "representativeTitle": "Castro's Cuba Faces Uncertainty Amid US Pressure",
-          "sources": [
-            "BBC US",
-            "BBC World",
-            "France 24",
-            "Euronews"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T10:41:37.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T10:41:37.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump raises Castro family on Cuba",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-              "pubDate": "2027-01-01T13:03:19.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
-              "pubDate": "2027-01-01T08:45:27.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
-              "pubDate": "2027-01-01T09:03:58.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 95,
-          "slug": "castros-cuba-faces-uncertainty-amid-us-pressure"
-        },
-        {
-          "representativeTitle": "Russia, Ukraine Cease Fire, Exchange Prisoners During Holiday",
-          "sources": [
-            "BBC World",
-            "France 24",
-            "Euronews",
-            "Google World"
-          ],
-          "citationCount": 4,
-          "rawArticles": [
-            {
-              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2026-12-31T20:15:31.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-              "pubDate": "2026-12-31T21:51:20.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
-              "pubDate": "2027-01-01T09:27:06.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-              "pubDate": "2027-01-01T07:13:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 80,
-          "slug": "russia-ukraine-cease-fire-exchange-prisoners-during-holiday"
-        },
-        {
-          "representativeTitle": "Trump Tariffs on Canada Fuel Trade Tensions",
+          "representativeTitle": "Trump Tariffs on Canada Signal Trade Escalation",
           "sources": [
             "BBC World",
             "The Guardian",
+            "Al Jazeera",
+            "France 24",
             "SCMP",
             "Sky News"
           ],
-          "citationCount": 4,
+          "citationCount": 6,
           "rawArticles": [
             {
               "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -179,6 +29,20 @@ export const newsData = {
               "source": "The Guardian",
               "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
               "pubDate": "2026-12-31T23:20:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+              "pubDate": "2027-01-01T14:16:47.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump escalates trade war with Canada over vehicle tariffs",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+              "pubDate": "2027-01-01T15:07:29.000Z",
               "tier": 1
             },
             {
@@ -200,48 +64,209 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 8,
-          "importance": 80,
-          "slug": "trump-tariffs-on-canada-fuel-trade-tensions"
+          "importance": 100,
+          "slug": "trump-tariffs-on-canada-signal-trade-escalation"
         },
         {
-          "representativeTitle": "Truce Holds Between Russia and Ukraine New Year",
+          "representativeTitle": "Russia, Ukraine Cease Fire, Exchange Prisoners During Holiday",
           "sources": [
-            "Al Jazeera",
-            "France 24"
+            "BBC World",
+            "The Guardian",
+            "France 24",
+            "Sky News",
+            "Euronews",
+            "Google World"
           ],
-          "citationCount": 2,
+          "citationCount": 6,
           "rawArticles": [
             {
-              "title": "Ukraine reports six civilians killed during new year truce with Russia",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-              "pubDate": "2027-01-01T10:43:59.000Z",
+              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2026-12-31T20:15:31.000Z",
               "tier": 1
             },
             {
-              "title": "Six civilians killed in Ukraine truce",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-              "pubDate": "2027-01-01T11:44:04.000Z",
+              "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+              "pubDate": "2027-01-01T13:26:36.000Z",
               "tier": 1
             },
             {
-              "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+              "title": "Russia, Ukraine accuse each other of ceasefire violations",
               "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-              "pubDate": "2027-01-01T06:10:28.000Z",
+              "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+              "pubDate": "2027-01-01T16:50:24.000Z",
               "tier": 1
+            },
+            {
+              "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+              "pubDate": "2027-01-01T15:20:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+              "pubDate": "2027-01-01T09:27:06.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+              "pubDate": "2027-01-01T07:13:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": 0,
           "relevance_score": 8,
-          "importance": 80,
-          "slug": "truce-holds-between-russia-and-ukraine-new-year"
+          "importance": 100,
+          "slug": "russia-ukraine-cease-fire-exchange-prisoners-during-holiday"
         },
         {
-          "representativeTitle": "Avalanche Buries Himalayan Village in Kashmir Region",
+          "representativeTitle": "Castro's Cuba Faces Uncertainty Amid US Pressure",
+          "sources": [
+            "BBC US",
+            "Google US",
+            "BBC World",
+            "France 24",
+            "Euronews"
+          ],
+          "citationCount": 5,
+          "rawArticles": [
+            {
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T10:41:37.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump predicts Castros will leave Cuba",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmRfeWkyb284aFhRU1BzZC1wRTI0a2F0V0ZDU0VsOERQLUUtdThZajBNOGVOZTNUOWpkMDFaRXc2cmpKM2w1V3hOOERCQWVZdkZXSTdtQmZvc3FodnlIRkRUMEVLT2NocEpTQmVFeVRzcmdOMHpFaVRKdmJjLUJkSjB5TWc1QmY5dDJQLdIBkgFBVV95cUxNS0g1RmpCTjZkSER4TWhBZUl2OWJZRGluUGppYU9Gc2xpZGp5cExtN1pFQXJTOVlZN1JtREZndXN0MHRrZVM4c2tNMlptMTA2VkFoZ2M3Y3E0MG9reElPWHVnNzhqRnFRQVFJUHg3ZE51TnBha0pxOVBkc1NhTEZPaHJOVHFCLVQ5T0hpVjRfS0V3Zw?oc=5",
+              "pubDate": "2027-01-01T14:24:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T10:41:37.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump raises Castro family on Cuba",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+              "pubDate": "2027-01-01T13:03:19.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+              "pubDate": "2027-01-01T08:45:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+              "pubDate": "2027-01-01T09:03:58.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 100,
+          "slug": "castros-cuba-faces-uncertainty-amid-us-pressure"
+        },
+        {
+          "representativeTitle": "Israeli Strikes Kill At Least Eighteen Palestinians in Gaza",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T16:22:45.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "pubDate": "2027-01-01T15:56:35.000Z",
+              "tier": 1
+            },
+            {
+              "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+              "pubDate": "2027-01-01T16:24:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 10,
+          "importance": 85,
+          "slug": "israeli-strikes-kill-at-least-eighteen-palestinians-in-gaza"
+        },
+        {
+          "representativeTitle": "Israeli Strikes in Gaza Kill Fifteen People",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+              "pubDate": "2027-01-01T13:34:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "14 killed in Israeli strikes on Gaza",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+              "pubDate": "2027-01-01T11:43:12.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israeli strikes in Gaza kill 15, including two children",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html",
+              "pubDate": "2027-01-01T11:17:29.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 10,
+          "importance": 80,
+          "slug": "israeli-strikes-in-gaza-kill-fifteen-people"
+        },
+        {
+          "representativeTitle": "Swiss President Addresses Fire Victims' Right to Justice",
           "sources": [
             "The Guardian",
             "France 24",
@@ -250,251 +275,161 @@ export const newsData = {
           "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+              "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-              "pubDate": "2026-12-31T14:46:28.000Z",
+              "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+              "pubDate": "2027-01-01T13:49:01.000Z",
               "tier": 1
             },
             {
-              "title": "Avalache in Indian Kashmir buries Himalaya village",
+              "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
               "source": "France 24",
-              "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-              "pubDate": "2027-01-01T09:28:10.000Z",
+              "link": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+              "pubDate": "2027-01-01T15:08:50.000Z",
               "tier": 1
             },
             {
-              "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+              "title": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
               "source": "Euronews",
-              "link": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-              "pubDate": "2027-01-01T10:07:24.000Z",
+              "link": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+              "pubDate": "2027-01-01T10:37:11.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 70,
-          "slug": "avalanche-buries-himalayan-village-in-kashmir-region"
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 65,
+          "slug": "swiss-president-addresses-fire-victims-right-to-justice"
         },
         {
-          "representativeTitle": "Swiss New Year Fire Survivors Face Long Recovery",
+          "representativeTitle": "Swiss Bar Fire Anniversary Marks Tragic Loss",
           "sources": [
-            "France 24",
-            "Euronews",
-            "Le Monde",
-            "Google World"
+            "BBC World",
+            "France 24"
           ],
-          "citationCount": 4,
+          "citationCount": 2,
           "rawArticles": [
+            {
+              "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T15:21:46.000Z",
+              "tier": 1
+            },
             {
               "title": "Crans Montana: Swiss bar fire remembered one year on",
               "source": "France 24",
               "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
               "pubDate": "2027-01-01T09:30:32.000Z",
               "tier": 1
-            },
-            {
-              "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-              "pubDate": "2027-01-01T03:16:07.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
-              "pubDate": "2027-01-01T13:25:24.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Switzerland marks one year since New Year's bar fire that killed 41",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/31/switzerland-marks-one-year-since-new-year-s-bar-fire-that-killed-41_6816844_4.html",
-              "pubDate": "2026-12-31T17:08:21.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Survivors of Swiss New Year bar fire struggle to heal",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
-              "pubDate": "2027-01-01T11:10:35.000Z",
-              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 5,
-          "importance": 65,
-          "slug": "swiss-new-year-fire-survivors-face-long-recovery"
+          "relevance_score": 6,
+          "importance": 60,
+          "slug": "swiss-bar-fire-anniversary-marks-tragic-loss"
         },
         {
-          "representativeTitle": "UK enacts lifetime ban on youth smoking",
+          "representativeTitle": "Macron addresses nation, defends record, praises resistance.",
           "sources": [
-            "Al Jazeera",
-            "Euronews",
+            "France 24",
             "Le Monde",
             "Google World"
           ],
-          "citationCount": 4,
+          "citationCount": 3,
           "rawArticles": [
             {
-              "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-              "pubDate": "2027-01-01T09:41:06.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
-              "pubDate": "2027-01-01T11:47:54.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Law creating 'smoke-free generation' enters force in UK",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/health/article/2027/01/01/law-creating-smoke-free-generation-enters-force-in-uk_6816851_14.html",
-              "pubDate": "2027-01-01T03:40:22.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTJNQlBUVC1hMXZkNHI5RUNBOUpGMDU1dExCaENMdlRvVXgzMWtIck0wczRrVnkwY2RWN2ZOWVVHMnpJRjRyczQtNGpwVW5hUng0RlljUE9rdGVPRXB5ckxRUEJZclZuVHVkRkcwTkRVTU5GNFdQcVN3eERCZTV0ODkyRnFZZ3huWExlM0VZV1NlSXR1dVJ2SGlOeWtnNUJEUHhHY0pjM3h6X0hsODZ6U0NBbWx5a2dH0gG-AUFVX3lxTFBDOTNEUm1BQW1oenU3UHowLW12RmdmaWFpVEU2dEdJWWJyS3hER0JiaGxzMlhOQTB5MHhFQWZlMTcxcGhCYWtXX1JtZEI3SXFXUFd0OC1iLUQtalM1MjNCSHAteVJyS0szMmx6SnZTT05QbU85cEItWVdaT2J4MXdCVWhTWER4VHBjNXpxelE5dEl6dFltR283UkY2bWVEbmRDN3lPSVZnUVpsZVUxNzFlWnU5UjlmM0QyQWc1S2c?oc=5",
-              "pubDate": "2027-01-01T09:48:05.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "uk-enacts-lifetime-ban-on-youth-smoking"
-        },
-        {
-          "representativeTitle": "Trump Threats Iran Strikes, Spiking Oil Prices",
-          "sources": [
-            "BBC World",
-            "The Guardian"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T06:13:43.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-              "pubDate": "2026-12-31T17:05:15.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 75,
-          "slug": "trump-threats-iran-strikes-spiking-oil-prices"
-        },
-        {
-          "representativeTitle": "Avalanche Kills Sixty-Five; Protesters Demand Evacuation",
-          "sources": [
-            "Al Jazeera",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Indian-administered Kashmir mourns avalanche victims",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-              "pubDate": "2027-01-01T12:01:22.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+              "title": "Macron delivers his final New Year's address ahead of departure this spring",
               "source": "France 24",
-              "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-              "pubDate": "2026-12-31T16:41:17.000Z",
+              "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+              "pubDate": "2027-01-01T16:41:20.000Z",
               "tier": 1
+            },
+            {
+              "title": "In final New Year's address, Macron defends record and lauds 'spirit of resistance'",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/politics/article/2027/01/01/in-final-new-year-s-address-macron-defends-record-and-lauds-spirit-of-resistance_6816854_5.html",
+              "pubDate": "2027-01-01T07:44:24.000Z",
+              "tier": 2
+            },
+            {
+              "title": "'History will judge', Macron says in final New Year address",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUVHcFRuWk1VcklPaDVOMkRxRk8tYlVCd0Q4REtwY05vbVVXMjNjRnBfSDdCR0YwaFNMVjlibHlURGRIYkxoblpHMHRQSDJ4MU5Wa21SQ0VfNkJDbU9RMjhMLW5DaWI5RTRxYy14MXRraUtBX2MzM2t2Y2xJUS01aGVuM05zODJ2Si11dkFPYnF2d0tHT3RaQ1pETG0wUDJaVGVEd0wwcGhQdTZJTnlQT1FGeUViTmpVZzQ2UnpvRmFzd2NQ?oc=5",
+              "pubDate": "2027-01-01T05:57:02.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "avalanche-kills-sixty-five-protesters-demand-evacuation"
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "macron-addresses-nation-defends-record-praises-resistance"
         },
         {
-          "representativeTitle": "Attacks Kill Reporter's Relatives in Gaza Strip",
+          "representativeTitle": "Trump, Cuba link cited as global conflict risk",
           "sources": [
-            "Al Jazeera"
+            "FT International"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-              "pubDate": "2027-01-01T12:54:02.000Z",
+              "title": "Trump, Cuba and a recipe for global conflict",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+              "pubDate": "2027-01-01T14:19:19.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "Business",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 10,
-          "importance": 65,
-          "slug": "attacks-kill-reporters-relatives-in-gaza-strip"
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "trump-cuba-link-cited-as-global-conflict-risk"
         },
         {
-          "representativeTitle": "Sudan Conflict Spreads Near Ethiopian Border, Fears Rise",
+          "representativeTitle": "Storm knocks out power for hundreds of French homes",
           "sources": [
-            "Al Jazeera",
-            "Google World"
+            "France 24",
+            "Le Monde"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-              "pubDate": "2027-01-01T07:10:27.000Z",
+              "title": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+              "pubDate": "2027-01-01T14:39:32.000Z",
               "tier": 1
             },
             {
-              "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjR6TlloRE5HWVdNRi1JckFLRlB2bzQ1OXBIcUJpRTMxenRjNXExWGlaNXZ1NGpBblU3M1ZKd1RhQk9JRFpWOGlFWmFndlpYU1VOU0tyUmF2Z1c3NFhnUHV4XzMyQ1NQbFNFTkpheU1tVUlVaURvUzlyZ19INGpPMEw5NWFLRjVia0JuaHAtZFI3OUtvVXZJQkRwUzJtTHZLS2VzVGRBb2RROG82QnlSQdIBtgFBVV95cUxOSFY5RVY0eElIbDhBRDV4NlhqLVFuT2I2V0pIcVNjUWcycDlNWVBqT3h2OVFwbGU3NFBVTm1GQWNYeEVlaDBVQV9Ib3RhV2dCZXdPWW9NVUl6YUxDLUl2TGtwY2lfcDhlV0ZQdEkxNjNrUlhYMkVWQnhNSUU5UTl3bXlpQzUzRDZEeVZFZmxqX0xjcnB4ZUg1TFZ3R1VMWjU2TXFMeGdRVXRuQ0pWQzROOVpOeHd0dw?oc=5",
-              "pubDate": "2027-01-01T07:15:05.000Z",
+              "title": "Storm Eric leaves 400,000 households without power in France",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/france/article/2027/01/01/storm-eric-disrupts-travel-in-france-with-wind-rain-and-snow_6816890_7.html",
+              "pubDate": "2027-01-01T11:59:23.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 65,
-          "slug": "sudan-conflict-spreads-near-ethiopian-border-fears-rise"
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "storm-knocks-out-power-for-hundreds-of-french-homes"
         },
         {
           "representativeTitle": "Iran hosts regional meeting; implications for Middle East.",
           "sources": [
-            "Al Jazeera"
+            "Al Jazeera",
+            "Google World"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
               "title": "Iran to host meeting with five regional countries: Why it matters",
@@ -505,9 +440,179 @@ export const newsData = {
             },
             {
               "title": "Iran to host foreign ministers of five nations for regional security talks",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdUSTBMQnNsRldWXzlDcWF1aVMzU3dRWjlUdjVHdTRVYzJmSENtNEROdHFfdHB0VzlreWRHTTBMYm1nQ3FWY2RFa1pVaHhOOGhJR09Xd2tIWVpZTTNkTkROTENEdTBydkNBQzlYb3NBQVF6eU1RTmxiWkJ4WU9YZ0N5QTE1Y1VnVkNmTnp1dWJvQWMzZmxtelZjNWtBbkp6cmJXdW5STHJUMHlfYU9GVWJORjjSAboBQVVfeXFMTzZYUTl0MlhWM3NDeEF5WUxabm5tZVpiZ1N4YlgwbUNWZWRodmVUbGtxdDJJaUQ1ZDhjUWYzRmNPZWdjTVpkYklWc1h0MXZRRldkYjNzSFZTVFZLUzV6RjlnRGRSaWUzOVF1Z3RlTVltazJzTlQzSFFFMVh2NDl2TDhOcEh3V0FKb3pNRlZBYjlLMFBNVTVLc0xXal9ZMTd3YVZsNVU3bFJKTlVMVzNXTG9BYm9OYldDcnBn?oc=5",
+              "pubDate": "2027-01-01T08:13:42.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "iran-hosts-regional-meeting-implications-for-middle-east"
+        },
+        {
+          "representativeTitle": "Children Injured in Reported Israeli Settler Attack West Bank",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-              "pubDate": "2027-01-01T08:07:19.000Z",
+              "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+              "pubDate": "2027-01-01T17:06:40.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "children-injured-in-reported-israeli-settler-attack-west-bank"
+        },
+        {
+          "representativeTitle": "Israeli Tanks Advance in Southern Syria on New Year",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Israeli tanks advance in southern Syria on first day of 2027",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+              "pubDate": "2027-01-01T16:47:45.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "israeli-tanks-advance-in-southern-syria-on-new-year"
+        },
+        {
+          "representativeTitle": "UK enacts smoke-free generation legislation across nation",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Uk enforces \"smoke-free generation\" law",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+              "pubDate": "2027-01-01T16:48:56.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Law creating 'smoke-free generation' enters force in UK",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/health/article/2027/01/01/law-creating-smoke-free-generation-enters-force-in-uk_6816851_14.html",
+              "pubDate": "2027-01-01T03:40:22.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "uk-enacts-smoke-free-generation-legislation-across-nation"
+        },
+        {
+          "representativeTitle": "Kashmir villagers rescue avalanche survivors after days",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T17:37:50.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "kashmir-villagers-rescue-avalanche-survivors-after-days"
+        },
+        {
+          "representativeTitle": "Pope Warns Against Power Worship in New Year Address",
+          "sources": [
+            "Al Jazeera",
+            "Euronews"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+              "pubDate": "2027-01-01T13:25:57.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address",
+              "pubDate": "2027-01-01T13:24:25.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "pope-warns-against-power-worship-in-new-year-address"
+        },
+        {
+          "representativeTitle": "Indonesia struck by severe flooding and landslides",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "New Year floods and landslides hit Indonesia",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+              "pubDate": "2027-01-01T17:11:11.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "indonesia-struck-by-severe-flooding-and-landslides"
+        },
+        {
+          "representativeTitle": "DR Congo Halts Fighting With Rebel Groups Temporarily",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+              "pubDate": "2027-01-01T15:49:49.000Z",
               "tier": 1
             }
           ],
@@ -515,33 +620,11 @@ export const newsData = {
           "aiCategory": "World",
           "sentiment": 0,
           "relevance_score": 7,
-          "importance": 60,
-          "slug": "iran-hosts-regional-meeting-implications-for-middle-east"
+          "importance": 50,
+          "slug": "dr-congo-halts-fighting-with-rebel-groups-temporarily"
         },
         {
-          "representativeTitle": "Russia Attacks Ukraine Despite Ceasefire Lulls",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-              "pubDate": "2027-01-01T12:52:59.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 60,
-          "slug": "russia-attacks-ukraine-despite-ceasefire-lulls"
-        },
-        {
-          "representativeTitle": "Bad Weather Hinders Kashmir Avalanche Rescue Efforts",
+          "representativeTitle": "London Offers Message of Togetherness for New Year",
           "sources": [
             "The Guardian",
             "Google World"
@@ -549,100 +632,26 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+              "title": "London offers ‘message of togetherness’ as world welcomes in new year",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-              "pubDate": "2027-01-01T11:52:54.000Z",
+              "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+              "pubDate": "2027-01-01T14:59:02.000Z",
               "tier": 1
             },
             {
-              "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+              "title": "London offers ‘message of togetherness’ as world welcomes in new year",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-              "pubDate": "2027-01-01T12:38:32.000Z",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXgwNENYLWNkU21BQXo0dTEzXy0xek85N0FJNzhDQkEwMnRIRHB4NnJmRWxoSjA5aTNPZ2ZCUjlXbmdwRWNjNUctcl9zcGVkRjVQdnFTSkQzdElRdDFud3JtNUZJZ04tWDF5Q1VKcGpfcGNlM0RIN1NyYkMyaDBOV2VZT015NDU3Rzd2Vjh5RnV2c1FVR0p4UTJjUkN4ZlE4RDk1My04QndITEprckhFSEZSeXJzWXZpeDBpY1RLaElQMkIyNHRkTEZzVm1mbkE?oc=5",
+              "pubDate": "2027-01-01T10:35:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "bad-weather-hinders-kashmir-avalanche-rescue-efforts"
-        },
-        {
-          "representativeTitle": "Europe's 2027 Elections Signal Major Political Shifts",
-          "sources": [
-            "France 24",
-            "Time"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "France’s 2027 presidential election has the country and Europe on edge",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-              "pubDate": "2027-01-01T06:29:22.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
-              "source": "Time",
-              "link": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/",
-              "pubDate": "2026-12-31T14:30:59.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "europes-2027-elections-signal-major-political-shifts"
-        },
-        {
-          "representativeTitle": "Kashmir Avalanche Hidden From Outside World For Days",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T13:10:09.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "kashmir-avalanche-hidden-from-outside-world-for-days"
-        },
-        {
-          "representativeTitle": "South Wales nuclear plant faces regulatory uncertainty.",
-          "sources": [
-            "The Guardian"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nuclear plant could be built in south Wales without UK government signoff",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-              "pubDate": "2027-01-01T13:00:20.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "south-wales-nuclear-plant-faces-regulatory-uncertainty"
+          "sentiment": 0.4,
+          "relevance_score": 5,
+          "importance": 45,
+          "slug": "london-offers-message-of-togetherness-for-new-year"
         },
         {
           "representativeTitle": "India Deploys Helicopters Amid Kashmir Avalanche Rescue",
@@ -667,6 +676,36 @@ export const newsData = {
           "slug": "india-deploys-helicopters-amid-kashmir-avalanche-rescue"
         },
         {
+          "representativeTitle": "Cuba signals dialogue amid heightened military presence.",
+          "sources": [
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/cuban-military-increases-havana-presence-days-after-trump-139288274",
+              "pubDate": "2026-12-31T21:41:32.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFljSkZuU0FNLXdlUmNNalRacVZYb2drbktzZV9mejNvOUVULVFnN3ZxaUIzaUNpUFhVWjRiVU1sZFA5TlhJUnpoWW5FRWt5dUtPRF9JbVlTOVdKTF9ydk9CU1Y4ZTgybU80eXJubFRlaVhRZkRKZ1hZV3h0YS1lQ3h2SVF2MFNzRnlQZGJIYzN6RS1Rb2pVMHFJX2VGYUtQeS0tN01OU09TVk5TZUozaUZhMnJsYi0tRjFxSWJjeGowN1N3ZVFlVGtYdno?oc=5",
+              "pubDate": "2027-01-01T14:05:55.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "cuba-signals-dialogue-amid-heightened-military-presence"
+        },
+        {
           "representativeTitle": "Cuban Doubt Leaders Despite US Pressure",
           "sources": [
             "NY Times"
@@ -676,8 +715,8 @@ export const newsData = {
             {
               "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
               "source": "NY Times",
-              "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-              "pubDate": "2027-01-01T10:02:05.000Z",
+              "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+              "pubDate": "2027-01-01T10:02:06.000Z",
               "tier": 1
             }
           ],
@@ -689,86 +728,26 @@ export const newsData = {
           "slug": "cuban-doubt-leaders-despite-us-pressure"
         },
         {
-          "representativeTitle": "Macron addresses nation on legacy in final speech",
+          "representativeTitle": "US Chiefs Warn of Cuba's Rising Drone Threat",
           "sources": [
-            "France 24",
-            "Euronews"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-              "pubDate": "2026-12-31T18:58:36.000Z",
-              "tier": 1
-            },
-            {
-              "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
-              "pubDate": "2027-01-01T05:57:02.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "macron-addresses-nation-on-legacy-in-final-speech"
-        },
-        {
-          "representativeTitle": "Trump Threatens Tariffs on Canadian Automobiles Amid Trade Tensions",
-          "sources": [
-            "FT International"
+            "Google US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-              "pubDate": "2027-01-01T03:19:36.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "trump-threatens-tariffs-on-canadian-automobiles-amid-trade-tensions"
-        },
-        {
-          "representativeTitle": "Pope Warns World Against Worship of Power",
-          "sources": [
-            "NPR",
-            "ABC News Top"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-              "source": "NPR",
-              "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-              "pubDate": "2027-01-01T11:50:49.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-              "pubDate": "2027-01-01T11:14:23.000Z",
+              "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
+              "pubDate": "2027-01-01T16:43:05.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
+          "relevance_score": 8,
           "importance": 45,
-          "slug": "pope-warns-world-against-worship-of-power"
+          "slug": "us-chiefs-warn-of-cubas-rising-drone-threat"
         },
         {
           "representativeTitle": "Indonesia Implements New System to Boost Trade Oversight",
@@ -793,26 +772,48 @@ export const newsData = {
           "slug": "indonesia-implements-new-system-to-boost-trade-oversight"
         },
         {
-          "representativeTitle": "Trump Weighs Attacks on Iran; Global Outlook Ahead",
+          "representativeTitle": "Gunfire kills, injures people during New Year's.",
           "sources": [
-            "NPR"
+            "ABC News US"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-              "source": "NPR",
-              "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-              "pubDate": "2027-01-01T12:23:19.000Z",
+              "title": "Multiple people killed, injured by gunfire during New Year's celebrations",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221",
+              "pubDate": "2027-01-01T17:15:42.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "trump-weighs-attacks-on-iran-global-outlook-ahead"
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "gunfire-kills-injures-people-during-new-years"
+        },
+        {
+          "representativeTitle": "Intel Briefing Finds No Evidence of Cuban Attack",
+          "sources": [
+            "ABC News US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570",
+              "pubDate": "2027-01-01T17:15:07.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "intel-briefing-finds-no-evidence-of-cuban-attack"
         },
         {
           "representativeTitle": "Trump downplays immediate threat regarding Iran.",
@@ -835,50 +836,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "trump-downplays-immediate-threat-regarding-iran"
-        },
-        {
-          "representativeTitle": "Panamanian Official Sentenced Over Odebrecht Scandal",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-              "pubDate": "2026-12-31T23:33:45.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "panamanian-official-sentenced-over-odebrecht-scandal"
-        },
-        {
-          "representativeTitle": "Cuba's Tourism Sector Struggled Before US Action",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=pls_whats_news_us_business_f",
-              "pubDate": "2027-01-01T00:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "cubas-tourism-sector-struggled-before-us-action"
         }
       ]
     },
@@ -886,40 +843,10 @@ export const newsData = {
       "name": "US",
       "children": [
         {
-          "representativeTitle": "Tornado Strikes LA Amidst New Year Celebrations",
-          "sources": [
-            "BBC World",
-            "France 24"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T02:52:11.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Powerful storm batters California",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/powerful-storm-batters-california",
-              "pubDate": "2027-01-01T13:06:55.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 70,
-          "slug": "tornado-strikes-la-amidst-new-year-celebrations"
-        },
-        {
           "representativeTitle": "CA High Court Denies Governor's Death Sentence Commutation Plea",
           "sources": [
+            "Washington Post",
             "NBC News",
-            "Fox News",
             "NPR",
             "ABC News US",
             "Google US"
@@ -927,17 +854,17 @@ export const newsData = {
           "citationCount": 5,
           "rawArticles": [
             {
+              "title": "California Supreme Court rejects Newsom’s plans to empty death row",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+              "pubDate": "2027-01-01T16:12:04.000Z",
+              "tier": 1
+            },
+            {
               "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
               "source": "NBC News",
               "link": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
               "pubDate": "2027-01-01T03:06:15.000Z",
-              "tier": 2
-            },
-            {
-              "title": "California Supreme Court blocks Newsom's death row clemency push",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-              "pubDate": "2027-01-01T03:54:38.000Z",
               "tier": 2
             },
             {
@@ -955,10 +882,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+              "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5",
-              "pubDate": "2027-01-01T05:48:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2lyS0V4YzF6WU5WOXMtd05KYjZvS0JscjU3WXpsZ1I4M1FSMnlwOG14eDkxNGFkbm5GaFlJa0VOMkFYSWljYTNDWlQyWGtPQWpIYUFtMDY4d3BTXzhEMVBVNmJHMmt5bTRSdWZCTDBsVmRuWENIZE96UUxqY19yb2VuNjhtcVRxV0lrNEdSaE0?oc=5",
+              "pubDate": "2027-01-01T17:19:00.000Z",
               "tier": 2
             }
           ],
@@ -966,11 +893,62 @@ export const newsData = {
           "aiCategory": "US",
           "sentiment": -0.4,
           "relevance_score": 7,
-          "importance": 60,
+          "importance": 70,
           "slug": "ca-high-court-denies-governors-death-sentence-commutation-plea"
         },
         {
-          "representativeTitle": "Report details ignored abuse at Epstein ranch",
+          "representativeTitle": "Trump considers old law against Cuban supporters",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+              "pubDate": "2027-01-01T01:02:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+              "pubDate": "2027-01-01T16:36:22.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 65,
+          "slug": "trump-considers-old-law-against-cuban-supporters"
+        },
+        {
+          "representativeTitle": "Storm Threatens Second Tornado Near Los Angeles Area",
+          "sources": [
+            "BBC World"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Powerful storm threatens second tornado near Los Angeles",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T16:37:30.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "storm-threatens-second-tornado-near-los-angeles-area"
+        },
+        {
+          "representativeTitle": "Roberts praises independence amid Democratic court push",
           "sources": [
             "Washington Post",
             "Google US"
@@ -978,26 +956,100 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
+              "title": "Chief Justice Roberts extols independence as Democrats push Supreme Court changes",
               "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/",
-              "pubDate": "2026-12-31T23:15:27.000Z",
+              "link": "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/",
+              "pubDate": "2026-12-31T23:00:00.000Z",
               "tier": 1
             },
             {
-              "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
+              "title": "Chief Justice Roberts extols independence as Democrats push Supreme Court changes",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejVsTXJmRzl4dDJodTkyT3B3Rk52MVBKQnFVZ09vMzNPYkNDdVZHTDNnTk5GYUprQ193Yzg5bkh4U3IyQXdmVnhxYU5WaUw0Sy1JTjR6RUl5eEM4ZFA1dDZJVndPTHNWR3YyQ3BXV1l1WmRoTjk2M3kxLU9oYzhzTVhIMXlfcklLdnVNc2dNN3dkclU1elp5RGZpNHQ3QlR6QWNJMk1IM0tETE84S3M4Y3g2VFNGZGNWUkhiaUVRQ1hyN0RhQzZ6RHc4cElqZw?oc=5",
-              "pubDate": "2027-01-01T07:15:27.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1l1amZ0YzBITDJiMFNNQkd5b3ZMZjZUM2lBZWJvbWVwLXA0dmZJZE9iSmU5OWMtaGZZQUhjekdtM0QxQ0pyQW9TV3k3ZUkzRldNaDIxbksta0o2REktYjRiOXlVcWNLWmFQUjZlaWlCZjlUeXdzX1k5YlVuOVFYSUtKNmluWU9JUlp0UGs0Zkh6Um9LQ19RQkFkM0U3YnhPWTZWVWFlTlQzWnhxVW1paEgtRE5tMVlPSUIwTzYwSWJlbFlNVWFwczJB?oc=5",
+              "pubDate": "2027-01-01T07:00:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 8,
           "importance": 60,
-          "slug": "report-details-ignored-abuse-at-epstein-ranch"
+          "slug": "roberts-praises-independence-amid-democratic-court-push"
+        },
+        {
+          "representativeTitle": "Analyzing 2027 US Politics Amid Political Uncertainty",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+              "pubDate": "2027-01-01T15:48:31.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "analyzing-2027-us-politics-amid-political-uncertainty"
+        },
+        {
+          "representativeTitle": "Democrat Leader Calls for Pause on Advanced AI",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Hakeem Jeffries calls for pause of advanced AI models",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+              "pubDate": "2027-01-01T15:45:08.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "democrat-leader-calls-for-pause-on-advanced-ai"
+        },
+        {
+          "representativeTitle": "Box Truck Explosion Injures Five in NYC East Village",
+          "sources": [
+            "NBC News",
+            "ABC News Top"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Three hospitalized after truck explodes in New York City, sources say",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+              "pubDate": "2027-01-01T17:32:57.000Z",
+              "tier": 2
+            },
+            {
+              "title": "5 injured after box truck explodes in New York City's East Village: Police",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/US/5-injured-after-box-truck-explodes-new-york/story?id=139299385",
+              "pubDate": "2027-01-01T17:21:39.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "box-truck-explosion-injures-five-in-nyc-east-village"
         },
         {
           "representativeTitle": "States Mandate AI Giants Report Safety Breaches Now",
@@ -1022,94 +1074,18 @@ export const newsData = {
           "slug": "states-mandate-ai-giants-report-safety-breaches-now"
         },
         {
-          "representativeTitle": "West Coast Faces Extreme Flood, Mudslide Threats Now",
+          "representativeTitle": "Democratic Governors Split Over Federal Tax Credit",
           "sources": [
-            "ABC News Top"
+            "Washington Post"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
-              "pubDate": "2027-01-01T11:50:26.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 9,
-          "importance": 50,
-          "slug": "west-coast-faces-extreme-flood-mudslide-threats-now"
-        },
-        {
-          "representativeTitle": "Panel Approves Trump Golf Plans Amid Legal Hurdles",
-          "sources": [
-            "NPR",
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-              "pubDate": "2026-12-31T23:16:36.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Planning commission approves Trump's DC golf course project despite public opposition",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
-              "pubDate": "2027-01-01T06:58:36.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Trump’s East Potomac golf course plan clears federal planning commission",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMEZsTDRmZlAyRHdyOE51OVNlZlZJRkx6S25rVHk2clNnMkFVcmEwaW5YZklFZ3JPNnZEeG9BLXh2NWZXUkw4NEEtQktjUlVaN0JwaGJYVlhMcVQzV1NRbHBoa2xQcHd0UXF6anpqRDJuUUp1alFielRIcXVlMng0bjhseXdxSENURHFQTVlTNmJ5bjFOOGVMNlQ0VUNhbG5pYS0tMWxNUktyZHpoalhUeGE5RU1fa1Eydm5IMGNn?oc=5",
-              "pubDate": "2027-01-01T07:21:38.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "panel-approves-trump-golf-plans-amid-legal-hurdles"
-        },
-        {
-          "representativeTitle": "Chief Justice Urges Mutual Respect Amid Political Division",
-          "sources": [
-            "NBC News",
-            "ABC News Top",
-            "Google US"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
-              "pubDate": "2026-12-31T23:00:39.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
-              "pubDate": "2027-01-01T01:20:39.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmkyVU5JbGpjN0gtbWdPOC1xWktaRnZvNVFfX09qUFQ5WkJJUTJZbVd2cXptRkVTd0puREtEOWtvQUh5MkFZYUc4bEJXWXZ2b0N2QW93Y0lTZnNxbWVMVjdPLUViQnBjZHYtSFI0aUlwRFFZTnNQdGF2WXpydzg0YjU0SHdtM2JRZlphOUtJOFBRS00tQ1ZGYUFfUUFqS2xiMWxqQmZ0cWoyZGZxSWFTQzZFM0FCbUI5b3czcnF5bGIxdw?oc=5",
-              "pubDate": "2026-12-31T23:00:39.000Z",
-              "tier": 2
+              "title": "How Democratic governors split on the new voucher-style federal tax credit",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/",
+              "pubDate": "2027-01-01T11:00:00.000Z",
+              "tier": 1
             }
           ],
           "ingestionCategory": "US",
@@ -1117,7 +1093,265 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "chief-justice-urges-mutual-respect-amid-political-division"
+          "slug": "democratic-governors-split-over-federal-tax-credit"
+        },
+        {
+          "representativeTitle": "Analyzing potential impacts of 2027 student loan rules",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "What you’ll gain and lose under 2027 student loan rules",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/",
+              "pubDate": "2027-01-01T11:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "analyzing-potential-impacts-of-2027-student-loan-rules"
+        },
+        {
+          "representativeTitle": "Commission Approves Trump Golf Course Amid Public Outcry",
+          "sources": [
+            "ABC News Top",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+              "pubDate": "2027-01-01T14:10:21.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5",
+              "pubDate": "2027-01-01T12:16:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 45,
+          "slug": "commission-approves-trump-golf-course-amid-public-outcry"
+        },
+        {
+          "representativeTitle": "Board Approves Controversial Trump DC Renovation Projects",
+          "sources": [
+            "BBC US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Board approves four of Trump's controversial DC renovation projects",
+              "source": "BBC US",
+              "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T15:02:17.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "board-approves-controversial-trump-dc-renovation-projects"
+        },
+        {
+          "representativeTitle": "Historical Immigration Site Highlights Racial Exclusionary Patterns",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "At Ellis Island, White Europeans enjoyed a virtual open door",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/",
+              "pubDate": "2027-01-01T10:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "historical-immigration-site-highlights-racial-exclusionary-patterns"
+        },
+        {
+          "representativeTitle": "New Laws Tackle Drug Costs, Wages, and AI",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+              "pubDate": "2027-01-01T10:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "new-laws-tackle-drug-costs-wages-and-ai"
+        },
+        {
+          "representativeTitle": "LA placed in highest storm risk category by NWS",
+          "sources": [
+            "ABC News Top"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+              "pubDate": "2027-01-01T17:41:01.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "la-placed-in-highest-storm-risk-category-by-nws"
+        },
+        {
+          "representativeTitle": "California faces heavy rain, mountain blizzard conditions",
+          "sources": [
+            "NPR",
+            "ABC News US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "source": "NPR",
+              "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+              "pubDate": "2027-01-01T17:24:12.000Z",
+              "tier": 2
+            },
+            {
+              "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
+              "pubDate": "2027-01-01T14:10:30.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 40,
+          "slug": "california-faces-heavy-rain-mountain-blizzard-conditions"
+        },
+        {
+          "representativeTitle": "Manhattan box truck explosion injures three people",
+          "sources": [
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "3 injured after reported box truck explosion in Manhattan, FDNY says",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+              "pubDate": "2027-01-01T17:33:33.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "manhattan-box-truck-explosion-injures-three-people"
+        },
+        {
+          "representativeTitle": "Democrats plan strategy for investigating former President Trump",
+          "sources": [
+            "Google US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Democrats have a strategy to make the most of investigating Trump",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHhIajVfbldBclFfUVFheTRlODlKM3NlMlhQUVUtNHRzaG12VTZqanZMcWdlUFJ3d3YtYXROV2hqSjBWVmNRTUVoWTZybUl6ZUJVYzI5WmdPa3VMUlpnZmY0TThpTmxjTk1pNW90WTJCU2FlQmVUQ0xkRTVSdWp6TGgxcjd5X01sbmFuZHVNNmIzZ2dVc0VXd0JhdGdXRWNONEtLUDNpb253SzVXd3dUclRB?oc=5",
+              "pubDate": "2027-01-01T17:32:38.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "democrats-plan-strategy-for-investigating-former-president-trump"
+        },
+        {
+          "representativeTitle": "NSA reveals secretive figures behind code operations",
+          "sources": [
+            "Ars Technica"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+              "source": "Ars Technica",
+              "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+              "pubDate": "2027-01-01T16:21:15.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "nsa-reveals-secretive-figures-behind-code-operations"
+        },
+        {
+          "representativeTitle": "Police cards prompt suspects to surrender to authorities",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Police Christmas cards prompt suspects to hand themselves in",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+              "pubDate": "2027-01-01T17:02:26.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 4,
+          "importance": 35,
+          "slug": "police-cards-prompt-suspects-to-surrender-to-authorities"
         },
         {
           "representativeTitle": "FAA to Invest in Artificial Intelligence Contractor Stake",
@@ -1148,154 +1382,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 50,
           "slug": "faa-to-invest-in-artificial-intelligence-contractor-stake"
-        },
-        {
-          "representativeTitle": "Killer's Sister Tells FBI of Pre-Arrest Behavior",
-          "sources": [
-            "Google US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbGhYSmxWdnY5cUFRN1hGVnlSUkZpTS1tUzZBZHdRX3NTemtOQWZXeDdvdWhzWVRab1NHcFg0cTVZUTd6LVJuaHIwMWdHd1JqeEhZQnlnLUpPOTA5cWVGSGJtZ0w4NjN2R0ZSQzAxUmtxcHFUbWxabm1n?oc=5",
-              "pubDate": "2027-01-01T12:26:57.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "killers-sister-tells-fbi-of-pre-arrest-behavior"
-        },
-        {
-          "representativeTitle": "California joins Trump tax credit program; political fallout looms.",
-          "sources": [
-            "Fox News",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
-              "pubDate": "2027-01-01T01:50:40.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Newsom opts California into federal school tax credit",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXdkbF9yYzlCdWh4c3pibkRyaUUwRS1sRm5MN0lQVFg1dm5YdWZwYjdEU1VsdG1qWlBKR0oxTzZYN3ZuQjFHTnRvTzdnbUl6ZlpwMkZhVGNCRHlhaFNMZm5odVNQX015UVkyWkthM1JiOXNFTXBJMVlKeWpSSG9lU0hvY0tPeEdIX0E?oc=5",
-              "pubDate": "2027-01-01T00:46:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "california-joins-trump-tax-credit-program-political-fallout-looms"
-        },
-        {
-          "representativeTitle": "California Parade Postponed Due to Severe Storm",
-          "sources": [
-            "BBC US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "California's Rose Parade postponed for first time ever over relentless storm",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T02:43:08.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "california-parade-postponed-due-to-severe-storm"
-        },
-        {
-          "representativeTitle": "Trump signs aviation safety bill after midair collision.",
-          "sources": [
-            "Washington Post",
-            "ABC News Top"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Trump signs landmark aviation safety bill into law",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/",
-              "pubDate": "2026-12-31T17:30:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-              "source": "ABC News Top",
-              "link": "https://abcnews.com/Sports/wireStory/trump-signs-aviation-safety-bill-based-lessons-2025-139281984",
-              "pubDate": "2026-12-31T14:40:21.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "trump-signs-aviation-safety-bill-after-midair-collision"
-        },
-        {
-          "representativeTitle": "Board Approves Trump Plan for DC Park Golf Course",
-          "sources": [
-            "BBC US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T01:46:16.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "board-approves-trump-plan-for-dc-park-golf-course"
-        },
-        {
-          "representativeTitle": "California Storms Delay Rose Parade; Worse Expected",
-          "sources": [
-            "Phys.org"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "California storms force Rose Parade delay as worst yet to come",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
-              "pubDate": "2026-12-31T17:40:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "california-storms-delay-rose-parade-worse-expected"
         }
       ]
     },
@@ -1333,76 +1419,76 @@ export const newsData = {
           "slug": "wall-street-flags-ai-chaos-debt-risks-for-2027"
         },
         {
-          "representativeTitle": "Oil Surge and War Fears Dragging Stock Markets Down",
+          "representativeTitle": "SPACs Attract Robotics Firms for New Investments",
           "sources": [
-            "Bloomberg Markets"
+            "TechCrunch"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-              "pubDate": "2026-12-31T21:42:53.000Z",
+              "title": "SPACs are back, and robot makers are lining up to use them",
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+              "pubDate": "2027-01-01T17:00:00.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Stocks",
+          "ingestionCategory": "Technology",
           "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "oil-surge-and-war-fears-dragging-stock-markets-down"
-        },
-        {
-          "representativeTitle": "Market Crash's Aftermath: Unexpected Personal Life Outcomes",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-              "pubDate": "2026-12-31T23:00:05.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
+          "sentiment": 0,
           "relevance_score": 6,
           "importance": 45,
-          "slug": "market-crashs-aftermath-unexpected-personal-life-outcomes"
-        },
-        {
-          "representativeTitle": "Alternative Investments Lagging Traditional Stock Market Performance",
-          "sources": [
-            "Bloomberg Markets"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-              "pubDate": "2026-12-31T21:44:04.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "alternative-investments-lagging-traditional-stock-market-performance"
+          "slug": "spacs-attract-robotics-firms-for-new-investments"
         }
       ]
     },
     {
       "name": "Business",
       "children": [
+        {
+          "representativeTitle": "Reform UK boosts spending after large donation",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+              "pubDate": "2027-01-01T17:06:05.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "reform-uk-boosts-spending-after-large-donation"
+        },
+        {
+          "representativeTitle": "Crypto Funds Back UK Party's Political Strategy Shift",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+              "pubDate": "2027-01-01T17:05:16.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Business",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "crypto-funds-back-uk-partys-political-strategy-shift"
+        },
         {
           "representativeTitle": "Indian Firms Raise Funds Via RBI Swap Window",
           "sources": [
@@ -1426,26 +1512,48 @@ export const newsData = {
           "slug": "indian-firms-raise-funds-via-rbi-swap-window"
         },
         {
-          "representativeTitle": "Auto Suppliers Pivot Beyond Cars Amid Tariff Headwinds",
+          "representativeTitle": "Train Drivers Secure Pay Rise, End Sunday Premium",
           "sources": [
-            "FT International"
+            "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-              "pubDate": "2027-01-01T11:00:09.000Z",
+              "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+              "pubDate": "2027-01-01T16:46:48.000Z",
               "tier": 1
             }
           ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "World",
           "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "auto-suppliers-pivot-beyond-cars-amid-tariff-headwinds"
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "train-drivers-secure-pay-rise-end-sunday-premium"
+        },
+        {
+          "representativeTitle": "D.E. Shaw Funds Show Strong Projected Growth",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+              "pubDate": "2027-01-01T15:16:47.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Business",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "de-shaw-funds-show-strong-projected-growth"
         },
         {
           "representativeTitle": "Big Economies Expected to Withstand AI Job Shifts",
@@ -1536,57 +1644,6 @@ export const newsData = {
           "slug": "swiss-banking-sector-unemployment-hits-record-high-levels"
         },
         {
-          "representativeTitle": "Energy Bills Surge, Impacting Millions Across Region",
-          "sources": [
-            "BBC Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Energy bills rise for millions as price cap jumps by 26%",
-              "source": "BBC Business",
-              "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T10:43:50.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Energy bills are soaring",
-              "source": "BBC Business",
-              "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T09:15:44.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "energy-bills-surge-impacting-millions-across-region"
-        },
-        {
-          "representativeTitle": "Trump Tariffs Threaten Canadian Auto Industry Future",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-              "pubDate": "2027-01-01T00:21:34.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "trump-tariffs-threaten-canadian-auto-industry-future"
-        },
-        {
           "representativeTitle": "Kering Chief's Comments Questioned Over Ethics",
           "sources": [
             "FT International"
@@ -1631,28 +1688,6 @@ export const newsData = {
           "slug": "economy-navigates-major-oil-shock-successfully-analysts-say"
         },
         {
-          "representativeTitle": "Government Stake in Startups Continues Through 2027",
-          "sources": [
-            "TechCrunch"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "The government squeezes in one more startup stake before 2027",
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-              "pubDate": "2027-01-01T00:27:13.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Technology",
-          "aiCategory": "Business",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "government-stake-in-startups-continues-through-2027"
-        },
-        {
           "representativeTitle": "Major US Firms Accused of Causing Job Losses",
           "sources": [
             "WSJ US Business"
@@ -1680,39 +1715,17 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "US AI School Expands Operations to London Market",
+          "representativeTitle": "AI Firm Leaks User Data Via Third Party",
           "sources": [
-            "The Guardian"
+            "The Verge"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "US school group that educates children using AI prepares to open London branch",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-              "pubDate": "2027-01-01T12:00:19.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "us-ai-school-expands-operations-to-london-market"
-        },
-        {
-          "representativeTitle": "Physical AI Growth Slows Amid Warning Signs",
-          "sources": [
-            "Ars Technica"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-              "source": "Ars Technica",
-              "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-              "pubDate": "2027-01-01T12:00:59.000Z",
+              "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "pubDate": "2027-01-01T16:56:47.000Z",
               "tier": 2
             }
           ],
@@ -1721,29 +1734,29 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 8,
           "importance": 45,
-          "slug": "physical-ai-growth-slows-amid-warning-signs"
+          "slug": "ai-firm-leaks-user-data-via-third-party"
         },
         {
-          "representativeTitle": "New 2027 Tech Laws Signal Regulatory Shift Ahead",
+          "representativeTitle": "Google Increases Pixel 11 Pro Series Pricing Significantly",
           "sources": [
-            "The Verge"
+            "Google Tech"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Meet the new tech laws of 2027",
-              "source": "The Verge",
-              "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-              "pubDate": "2027-01-01T13:00:00.000Z",
+              "title": "Google Adds Massive Price Increases to Pixel 11 Pro Series",
+              "source": "Google Tech",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMllnS203R3R0eC1aUEVlajB0bHR0UFdnTTNGZnM5TS1ZTjhPR0YzSFZHYkpEX3JNZ19IbmFiM09OSVZxWFFDUHFTM3FXZmFyeXQ3ZGZNZ0VCVXIwWXZHMXU0YUhiRXpQQ19mYTlzS1BFelc3ZzFENTR3RU5xUnVSRWZVX1BXeHBHQU8zTjVnQnFZUENnOVhkaE1XNDlUZw?oc=5",
+              "pubDate": "2027-01-01T16:30:00.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "Technology",
           "aiCategory": "Technology",
-          "sentiment": 0,
+          "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "new-2027-tech-laws-signal-regulatory-shift-ahead"
+          "slug": "google-increases-pixel-11-pro-series-pricing-significantly"
         },
         {
           "representativeTitle": "AI Failures Documented: Startups Struggle to Survive",
@@ -1825,26 +1838,136 @@ export const newsData = {
       "name": "Science",
       "children": [
         {
-          "representativeTitle": "Archaeologists Unearth Figure Linked to Apostle Paul",
+          "representativeTitle": "Chinese Astronauts Mark New Year From Orbit",
           "sources": [
-            "Fox News"
+            "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Archaeologists unearth mysterious figure buried under city tied to Apostle Paul",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/travel/archaeologists-unearth-mysterious-figure-buried-city-tied-apostle-paul",
-              "pubDate": "2027-01-01T13:00:04.000Z",
+              "title": "Chinese astronauts ring in 2027 from orbit",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+              "pubDate": "2027-01-01T16:30:47.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "chinese-astronauts-mark-new-year-from-orbit"
+        },
+        {
+          "representativeTitle": "Franklin Expedition Dive Pauses Impact on Mystery",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+              "pubDate": "2027-01-01T16:00:13.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "franklin-expedition-dive-pauses-impact-on-mystery"
+        },
+        {
+          "representativeTitle": "Scientists Uncover Key Step to Destroy Forever Chemicals",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Scientists Just Found a Key Missing Step in Destroying 'Forever Chemicals'",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjhLcUY1OTNUMDFpeVYtMFI5YXNsMXg3QnNfUlhjT3R5UFYxRXNXQjBnMmM5aFNzRHR1cHFyTGZvMzZpUHBrME5FNWVfOWdlQVZRWG1xZlk4aE1kTFlJbUpDX3lmMzZBaGRiVzN6TTFBX3NETmVDTUFvVTFIcHR2V05FSnVrb19kYUtYUy05Z1pGWWRCQ0dn?oc=5",
+              "pubDate": "2027-01-01T11:00:00.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0.4,
+          "relevance_score": 8,
+          "importance": 45,
+          "slug": "scientists-uncover-key-step-to-destroy-forever-chemicals"
+        },
+        {
+          "representativeTitle": "Scientists Identify Brain Cells Linked to Depression",
+          "sources": [
+            "Science Daily"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+              "source": "Science Daily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+              "pubDate": "2027-01-01T12:53:41.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
           "aiCategory": "Science",
           "sentiment": 0.4,
           "relevance_score": 7,
           "importance": 40,
-          "slug": "archaeologists-unearth-figure-linked-to-apostle-paul"
+          "slug": "scientists-identify-brain-cells-linked-to-depression"
+        },
+        {
+          "representativeTitle": "New Theory Links Light, Relativity, and Time's Direction",
+          "sources": [
+            "Google Science"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "New Wave Theory Links Light, Relativity and the Direction of Time",
+              "source": "Google Science",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmNUX2xncjNna2o3Q2trSWlCOHBhTUFPWlpOck9TOGVCN05xTkJMSnJKN2pLTV9uQ2tfQWZDYVhIVWZBVVR3OUwzbXRRNnFBckEtWnR6dVVWdEl3NE1zS0JoSmZfMFc3ZktqVEU4XzViMVZEVDJoblVxS19Tb1U3OG02b3dxZ2h5ZzJndmh0NV80M25IZTREUA?oc=5",
+              "pubDate": "2027-01-01T12:51:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Science",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "new-theory-links-light-relativity-and-times-direction"
+        },
+        {
+          "representativeTitle": "Personal Advice on Starting GLP-1 Medications",
+          "sources": [
+            "Washington Post"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Nine things I wish I’d done when starting a GLP-1",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/health/2027/01/01/nine-things-i-wish-id-done-when-starting-glp-1/",
+              "pubDate": "2027-01-01T10:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "Science",
+          "sentiment": 0,
+          "relevance_score": 4,
+          "importance": 35,
+          "slug": "personal-advice-on-starting-glp-1-medications"
         },
         {
           "representativeTitle": "Plants engineered as efficient biofactories for future",
@@ -1877,36 +2000,6 @@ export const newsData = {
           "slug": "plants-engineered-as-efficient-biofactories-for-future"
         },
         {
-          "representativeTitle": "Plant Biology Unlocks Secrets of Sweet Taste Perception",
-          "sources": [
-            "Phys.org",
-            "Google Science"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
-              "pubDate": "2026-12-31T16:00:01.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MeUM5LWR4S0xidmRwQWZBZVdMTTJqR1N3QkRLRmJPRXZQNWgzWGFmX2xDY1E4bjM1bDcydHhNNUV3NUdtcXpJYVIxYjRkT3NPVUlTaUtOMWFfVHN3SnZHa2QyOXRzMzVMWFZOcGlkYWJKdy12X2dXV1planNaZw?oc=5",
-              "pubDate": "2026-12-31T16:00:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 45,
-          "slug": "plant-biology-unlocks-secrets-of-sweet-taste-perception"
-        },
-        {
           "representativeTitle": "Scientists move to China's new universities",
           "sources": [
             "Google Science"
@@ -1927,102 +2020,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 40,
           "slug": "scientists-move-to-chinas-new-universities"
-        },
-        {
-          "representativeTitle": "Pesticides Linked to Potential Increased Breast Cancer Risk",
-          "sources": [
-            "Science Daily"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
-              "source": "Science Daily",
-              "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
-              "pubDate": "2026-12-31T17:11:49.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "pesticides-linked-to-potential-increased-breast-cancer-risk"
-        },
-        {
-          "representativeTitle": "NASA Probe Tests Exoplanet Hunting Using Earth Model",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3hCZjRlSHRiM3pKcXhsM1JDYkJoeVNwclVPRDZWMVN4SUtEQXhSbmhVWW4tRDZ1bHk1Y0JtR0o5WXBxaERuUUx3MXVVSndzaVpsV1Z1VXl5a29ROEhjWjdOZWltcjMyMGV2MTd6a05ZaFpNcVFFM3htNnhBUjhTbUhudWxiejVZVUtva2ZjbUxJR1N0eTBUT3V2OFNmUXZPOG5hZWYyZVA4dWgwQTFGM1pRTThXQlhzLVAzM1ZpTHdjV2JxNDBz?oc=5",
-              "pubDate": "2026-12-31T16:00:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "nasa-probe-tests-exoplanet-hunting-using-earth-model"
-        },
-        {
-          "representativeTitle": "Webb Telescope Images Reveal Stellar Explosion Secrets",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtLUg4ak10dmxoakUtQXgtdnJvN3YwZVZXb0dnanJobExUMlRVSkNSZlhpSFpGeG9fb0JETUNhNTVvRWFYS0RLZldGNWIycW92TmEtRE1HNWhZLUY0azY3Rnoyb0tfY0M2X0lxX0hNWQ?oc=5",
-              "pubDate": "2026-12-31T15:39:44.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "webb-telescope-images-reveal-stellar-explosion-secrets"
-        },
-        {
-          "representativeTitle": "Neutrino Absorption Detected in Argon Experiment Findings",
-          "sources": [
-            "Phys.org",
-            "Google Science"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Experiment finds first evidence of solar neutrino absorption on argon",
-              "source": "Phys.org",
-              "link": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
-              "pubDate": "2026-12-31T14:40:01.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Experiment finds first evidence of solar neutrino absorption on argon",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVdEdVV6amdaOWtXRVAzVndiWk5OMDRlQVM2NThlQ3c1dmp6UUhJQnJURFk3OFMzd1lEOXUwbEVTY25LUmg0blFhTGNzb0hYTGhMS24tVkZoN0lFdFN5SmVIaHRsSUFGWExNWktaMFk0cWxnb3dtR3RoQTNhTVNGcw?oc=5",
-              "pubDate": "2026-12-31T14:40:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 40,
-          "slug": "neutrino-absorption-detected-in-argon-experiment-findings"
         }
       ]
     }
