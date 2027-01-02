@@ -1,86 +1,140 @@
 export const newsData = {
   "name": "Top News",
-  "lastUpdated": "2027-01-01T21:47:45.150Z",
+  "lastUpdated": "2027-01-02T01:52:39.427Z",
   "children": [
     {
       "name": "World",
       "children": [
         {
-          "representativeTitle": "Trump Tariffs on Canada Signal Trade Escalation",
+          "representativeTitle": "US, Israel Resume Strikes Against Iran After Lull",
           "sources": [
-            "BBC World",
             "The Guardian",
             "Al Jazeera",
-            "France 24",
             "SCMP",
-            "Sky News"
+            "Euronews",
+            "Le Monde",
+            "Google World"
           ],
           "citationCount": 6,
           "rawArticles": [
             {
-              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T04:10:27.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+              "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-              "pubDate": "2026-12-31T23:20:27.000Z",
+              "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+              "pubDate": "2027-01-02T00:48:25.000Z",
               "tier": 1
             },
             {
-              "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+              "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-              "pubDate": "2027-01-01T14:16:47.000Z",
+              "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+              "pubDate": "2027-01-01T23:14:56.000Z",
               "tier": 1
             },
             {
-              "title": "Trump escalates trade war with Canada over vehicle tariffs",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-              "pubDate": "2027-01-01T15:07:29.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+              "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
               "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-              "pubDate": "2026-12-31T22:50:16.000Z",
+              "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+              "pubDate": "2027-01-01T23:20:58.000Z",
               "tier": 2
             },
             {
-              "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-              "pubDate": "2027-01-01T07:28:00.000Z",
+              "title": "US and Israel resume major combat operations against Iran with massive wave of airstrikes",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+              "pubDate": "2027-01-01T23:43:42.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US and Israel launch heavy new wave of joint  strikes against Iran",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html",
+              "pubDate": "2027-01-01T23:41:36.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+              "pubDate": "2027-01-01T23:26:13.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 100,
-          "slug": "trump-tariffs-on-canada-signal-trade-escalation"
+          "relevance_score": 9,
+          "importance": 95,
+          "slug": "us-israel-resume-strikes-against-iran-after-lull"
         },
         {
-          "representativeTitle": "Kyiv Missile Alerts Signal End of Ceasefire",
+          "representativeTitle": "Iran Hosts Talks Amid Trump's Potential Strikes",
+          "sources": [
+            "BBC World",
+            "The Guardian",
+            "Al Jazeera",
+            "Google World"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T23:42:46.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+              "pubDate": "2027-01-01T22:48:52.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump says US and Israel have resumed strikes on Iran",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+              "pubDate": "2027-01-01T23:42:40.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnRnYTB0TnlyNTRTand4ZjlZSGhxU3RrbUhNeUNmTkdoeHhDRnktdUg3MzRKM2VGdU1LMGVYWjh3VjBfTl9lOEVBc1hvUFdJSzNmdi1GWDIyX1ROVW9uMnpzblNTY0FOYnYyc1ViWFNhZDdBaElkTWtXeEQ2NXpMSTI3N3plQ0d6LXBiMGdsTTVGRUJOX3kxZkhKdlZkNDQ?oc=5",
+              "pubDate": "2027-01-01T20:11:27.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 95,
+          "slug": "iran-hosts-talks-amid-trumps-potential-strikes"
+        },
+        {
+          "representativeTitle": "Russia, Ukraine Cease Fire, Exchange Prisoners During Holiday",
           "sources": [
             "The Guardian",
             "France 24",
+            "Le Monde",
             "Google World"
           ],
-          "citationCount": 3,
+          "citationCount": 4,
           "rawArticles": [
             {
               "title": "Russia violated new year ceasefire killing six people, says Ukraine",
               "source": "The Guardian",
               "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
               "pubDate": "2027-01-01T13:26:36.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+              "pubDate": "2027-01-01T21:59:01.000Z",
               "tier": 1
             },
             {
@@ -91,11 +145,11 @@ export const newsData = {
               "tier": 1
             },
             {
-              "title": "Live: Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-              "pubDate": "2027-01-01T06:10:28.000Z",
-              "tier": 1
+              "title": "New Year truce between Russia and Ukraine ends",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
+              "pubDate": "2027-01-01T22:33:02.000Z",
+              "tier": 2
             },
             {
               "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
@@ -107,70 +161,26 @@ export const newsData = {
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 9,
+          "sentiment": 0,
+          "relevance_score": 8,
           "importance": 90,
-          "slug": "kyiv-missile-alerts-signal-end-of-ceasefire"
-        },
-        {
-          "representativeTitle": "Israeli Strikes in Gaza Kill Twenty People",
-          "sources": [
-            "France 24",
-            "Le Monde",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-              "pubDate": "2027-01-01T13:34:34.000Z",
-              "tier": 1
-            },
-            {
-              "title": "14 killed in Israeli strikes on Gaza",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-              "pubDate": "2027-01-01T11:43:12.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Israeli strikes in Gaza kill 15, including two children",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html",
-              "pubDate": "2027-01-01T11:17:29.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-              "pubDate": "2027-01-01T18:20:27.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.9,
-          "relevance_score": 10,
-          "importance": 85,
-          "slug": "israeli-strikes-in-gaza-kill-twenty-people"
+          "slug": "russia-ukraine-cease-fire-exchange-prisoners-during-holiday"
         },
         {
           "representativeTitle": "Israeli Strikes Kill Palestinians in Gaza Amid Attacks",
           "sources": [
             "BBC World",
             "The Guardian",
-            "Euronews"
+            "Euronews",
+            "Google World"
           ],
-          "citationCount": 3,
+          "citationCount": 4,
           "rawArticles": [
             {
-              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
               "source": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T20:09:27.000Z",
+              "pubDate": "2027-01-01T22:20:53.000Z",
               "tier": 1
             },
             {
@@ -186,14 +196,89 @@ export const newsData = {
               "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
               "pubDate": "2027-01-01T18:28:11.000Z",
               "tier": 2
+            },
+            {
+              "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+              "pubDate": "2027-01-01T22:08:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.9,
           "relevance_score": 9,
-          "importance": 80,
+          "importance": 85,
           "slug": "israeli-strikes-kill-palestinians-in-gaza-amid-attacks"
+        },
+        {
+          "representativeTitle": "Trump Tariffs on Canadian Auto Parts Spark Trade Tensions",
+          "sources": [
+            "BBC World",
+            "France 24",
+            "Sky News"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "source": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "pubDate": "2027-01-01T04:10:27.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump escalates trade war with Canada over vehicle tariffs",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+              "pubDate": "2027-01-01T15:07:29.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+              "source": "Sky News",
+              "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+              "pubDate": "2027-01-01T07:28:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "trump-tariffs-on-canadian-auto-parts-spark-trade-tensions"
+        },
+        {
+          "representativeTitle": "Trump claims US struck Iran in Middle East crisis",
+          "sources": [
+            "The Guardian",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "pubDate": "2027-01-02T01:34:33.000Z",
+              "tier": 1
+            },
+            {
+              "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
+              "pubDate": "2027-01-01T20:58:33.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 65,
+          "slug": "trump-claims-us-struck-iran-in-middle-east-crisis"
         },
         {
           "representativeTitle": "DR Congo Halts Fighting With Rebel Groups Temporarily",
@@ -224,6 +309,43 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 65,
           "slug": "dr-congo-halts-fighting-with-rebel-groups-temporarily"
+        },
+        {
+          "representativeTitle": "Israeli Strikes in Gaza Kill At Least Eighteen People",
+          "sources": [
+            "France 24",
+            "Le Monde"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+              "pubDate": "2027-01-01T13:34:34.000Z",
+              "tier": 1
+            },
+            {
+              "title": "14 killed in Israeli strikes on Gaza",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+              "pubDate": "2027-01-01T11:43:12.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Israeli strikes in Gaza kill 18, including two children",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html",
+              "pubDate": "2027-01-01T11:17:29.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 9,
+          "importance": 75,
+          "slug": "israeli-strikes-in-gaza-kill-at-least-eighteen-people"
         },
         {
           "representativeTitle": "Swiss President Addresses Fire Victims' Right to Justice",
@@ -264,12 +386,73 @@ export const newsData = {
           "slug": "swiss-president-addresses-fire-victims-right-to-justice"
         },
         {
-          "representativeTitle": "Swiss Bar Fire Anniversary Marks Tragic Loss",
+          "representativeTitle": "US, Israel Strike Iran Over Supreme Leader",
+          "sources": [
+            "NBC News",
+            "ABC News Top",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "U.S. and Israel launch major new attacks on Iran",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+              "pubDate": "2027-01-02T00:14:51.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+              "pubDate": "2027-01-02T01:47:20.000Z",
+              "tier": 2
+            },
+            {
+              "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
+              "pubDate": "2027-01-02T01:42:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "us-israel-strike-iran-over-supreme-leader"
+        },
+        {
+          "representativeTitle": "US, Israel Strike Iran Amid Escalating Conflict",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+              "pubDate": "2027-01-02T00:00:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 10,
+          "importance": 65,
+          "slug": "us-israel-strike-iran-amid-escalating-conflict"
+        },
+        {
+          "representativeTitle": "Mourners remember deadly nightclub fire anniversary in Alps",
           "sources": [
             "BBC World",
-            "France 24"
+            "France 24",
+            "Google World"
           ],
-          "citationCount": 2,
+          "citationCount": 3,
           "rawArticles": [
             {
               "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -284,14 +467,125 @@ export const newsData = {
               "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
               "pubDate": "2027-01-01T09:30:32.000Z",
               "tier": 1
+            },
+            {
+              "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
+              "pubDate": "2027-01-01T15:51:00.000Z",
+              "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 6,
+          "relevance_score": 5,
           "importance": 60,
-          "slug": "swiss-bar-fire-anniversary-marks-tragic-loss"
+          "slug": "mourners-remember-deadly-nightclub-fire-anniversary-in-alps"
+        },
+        {
+          "representativeTitle": "Britain passes law for smoke-free future generation",
+          "sources": [
+            "France 24",
+            "Le Monde",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Uk enforces \"smoke-free generation\" law",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+              "pubDate": "2027-01-01T16:48:56.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Law creating 'smoke-free generation' enters force in UK",
+              "source": "Le Monde",
+              "link": "https://www.lemonde.fr/en/health/article/2027/01/01/law-creating-smoke-free-generation-enters-force-in-uk_6816851_14.html",
+              "pubDate": "2027-01-01T03:40:22.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
+              "pubDate": "2027-01-01T21:42:50.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "britain-passes-law-for-smoke-free-future-generation"
+        },
+        {
+          "representativeTitle": "Explosions Reported Across Tel Aviv, Jerusalem Areas",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Explosions reported in Tel Aviv and Jerusalem",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+              "pubDate": "2027-01-02T00:24:43.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.9,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "explosions-reported-across-tel-aviv-jerusalem-areas"
+        },
+        {
+          "representativeTitle": "Missile Alerts Continue Across Ukraine After Ceasefire",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+              "pubDate": "2027-01-01T23:37:25.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "missile-alerts-continue-across-ukraine-after-ceasefire"
+        },
+        {
+          "representativeTitle": "US, Israel Strike Iran Amid Middle East Conflict",
+          "sources": [
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+              "pubDate": "2027-01-01T23:14:46.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 60,
+          "slug": "us-israel-strike-iran-amid-middle-east-conflict"
         },
         {
           "representativeTitle": "Trade tensions escalate between US and Canada",
@@ -324,115 +618,55 @@ export const newsData = {
           "slug": "trade-tensions-escalate-between-us-and-canada"
         },
         {
-          "representativeTitle": "UK Staff Withdrawn From Iran Embassy Amid Tensions",
+          "representativeTitle": "Missile fire resumes amid ceasefire's end in Ukraine",
           "sources": [
-            "BBC World",
-            "Sky News"
+            "NBC News",
+            "Google US"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T20:52:08.000Z",
-              "tier": 1
-            },
-            {
-              "title": "UK staff in Iran temporarily withdrawn",
-              "source": "Sky News",
-              "link": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
-              "pubDate": "2027-01-01T16:08:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "uk-staff-withdrawn-from-iran-embassy-amid-tensions"
-        },
-        {
-          "representativeTitle": "Macron addresses nation, defends record, praises resistance.",
-          "sources": [
-            "France 24",
-            "Le Monde",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Macron delivers his final New Year's address ahead of departure this spring",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-              "pubDate": "2027-01-01T16:41:20.000Z",
-              "tier": 1
-            },
-            {
-              "title": "In final New Year's address, Macron defends record and lauds 'spirit of resistance'",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/politics/article/2027/01/01/in-final-new-year-s-address-macron-defends-record-and-lauds-spirit-of-resistance_6816854_5.html",
-              "pubDate": "2027-01-01T07:44:24.000Z",
+              "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+              "pubDate": "2027-01-01T21:27:18.000Z",
               "tier": 2
             },
             {
-              "title": "'History will judge', Macron says in final New Year address",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUVHcFRuWk1VcklPaDVOMkRxRk8tYlVCd0Q4REtwY05vbVVXMjNjRnBfSDdCR0YwaFNMVjlibHlURGRIYkxoblpHMHRQSDJ4MU5Wa21SQ0VfNkJDbU9RMjhMLW5DaWI5RTRxYy14MXRraUtBX2MzM2t2Y2xJUS01aGVuM05zODJ2Si11dkFPYnF2d0tHT3RaQ1pETG0wUDJaVGVEd0wwcGhQdTZJTnlQT1FGeUViTmpVZzQ2UnpvRmFzd2NQ?oc=5",
-              "pubDate": "2027-01-01T05:57:02.000Z",
+              "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
+              "pubDate": "2027-01-01T22:03:58.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 55,
-          "slug": "macron-addresses-nation-defends-record-praises-resistance"
-        },
-        {
-          "representativeTitle": "UK Withdraws Diplomats From Iran Amid US Fears",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-              "pubDate": "2027-01-01T18:47:19.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
+          "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
           "relevance_score": 9,
-          "importance": 60,
-          "slug": "uk-withdraws-diplomats-from-iran-amid-us-fears"
+          "importance": 55,
+          "slug": "missile-fire-resumes-amid-ceasefires-end-in-ukraine"
         },
         {
-          "representativeTitle": "Bad Weather Hinders Kashmir Avalanche Rescue Efforts",
+          "representativeTitle": "Avalanche Kills Dozens in Indian Kashmir Region",
           "sources": [
-            "The Guardian",
+            "France 24",
             "Google World"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-              "pubDate": "2027-01-01T18:28:40.000Z",
+              "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+              "pubDate": "2027-01-01T18:02:14.000Z",
               "tier": 1
             },
             {
-              "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+              "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
               "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-              "pubDate": "2027-01-01T19:32:25.000Z",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5",
+              "pubDate": "2027-01-01T18:02:14.000Z",
               "tier": 2
             }
           ],
@@ -441,81 +675,118 @@ export const newsData = {
           "sentiment": -0.9,
           "relevance_score": 7,
           "importance": 55,
-          "slug": "bad-weather-hinders-kashmir-avalanche-rescue-efforts"
+          "slug": "avalanche-kills-dozens-in-indian-kashmir-region"
         },
         {
-          "representativeTitle": "UK Withdraws Staff From Iran Amid Strike Threats",
+          "representativeTitle": "US Chiefs Detail Cuban Drone Program Amid Pressure",
           "sources": [
-            "Le Monde",
-            "Google World"
+            "FT International"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+              "source": "FT International",
+              "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+              "pubDate": "2027-01-01T21:57:45.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Business",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "us-chiefs-detail-cuban-drone-program-amid-pressure"
+        },
+        {
+          "representativeTitle": "Eisenkot: US, Israel Unite Against Iranian Influence",
+          "sources": [
+            "NBC News",
+            "NPR"
           ],
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "UK withdraws diplomatic staff from Iran over security concerns",
-              "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html",
-              "pubDate": "2027-01-01T21:39:56.000Z",
+              "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+              "pubDate": "2027-01-01T23:35:16.000Z",
               "tier": 2
             },
             {
-              "title": "UK pulls diplomatic staff from Iran as Trump ‘weighs major new strikes’",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVE0RTVmXzE2T1RxME0yeXN5UmxKRHRBTW5YRTBpQk1vaU1fenlMcTFoWXlGSjdUTXRNMW9jQjVrV0JudmdUT1c4OS1aYWhvNDRjVVZfZUFONDBxWFJwRHZJM0kwaldEWXhBLU5VZ0xYQWk1SlJ4V1lJdE9NSzJ0NTV1RUF5WlRJcnE2bTJrbTdqeFBST05yX3gxazFJb3Z3anZqdUVQQ0Y?oc=5",
-              "pubDate": "2027-01-01T19:18:00.000Z",
+              "title": "Eisenkot says U.S. and Israel fighting hand in hand against Iran",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/video/eisenkot-says-u-s-and-israel-fighting-hand-in-hand-against-iran-276185157677",
+              "pubDate": "2027-01-02T01:18:18.000Z",
+              "tier": 2
+            },
+            {
+              "title": "The U.S. and Israel have launched new strikes against Iran",
+              "source": "NPR",
+              "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+              "pubDate": "2027-01-01T23:48:46.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "World",
+          "ingestionCategory": "US",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 9,
-          "importance": 55,
-          "slug": "uk-withdraws-staff-from-iran-amid-strike-threats"
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "eisenkot-us-israel-unite-against-iranian-influence"
         },
         {
-          "representativeTitle": "US considers strikes amid rising Iran diplomatic tension",
+          "representativeTitle": "Geopolitical Conflict Impacts Cryptocurrency Market Recovery Efforts",
+          "sources": [
+            "MarketWatch",
+            "Google Stocks"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+              "pubDate": "2027-01-02T01:16:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUa2I4cGhRaFl2T0VfTktLNnQ5SU1weUVuS1ZOUGd5NjBkMW1SMkdjZlFOZ01aSDdwWkFiSVMybEhuQ21COENqWnJPajg3cUhtWlRpYjA0WERWT2IycUluZHdRSTZvWmU5dHk0Ymx2YTEtQ29RQ1lrc1JJTQ?oc=5",
+              "pubDate": "2027-01-01T22:19:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 50,
+          "slug": "geopolitical-conflict-impacts-cryptocurrency-market-recovery-efforts"
+        },
+        {
+          "representativeTitle": "Democrats Criticize US Attack on Iran as Distraction",
           "sources": [
             "The Guardian"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+              "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-              "pubDate": "2027-01-01T20:35:00.000Z",
+              "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+              "pubDate": "2027-01-02T00:30:16.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "us-considers-strikes-amid-rising-iran-diplomatic-tension"
-        },
-        {
-          "representativeTitle": "Israeli Army Vehicle Allegedly Targets Journalists in Jerusalem",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-              "pubDate": "2027-01-01T19:23:44.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "israeli-army-vehicle-allegedly-targets-journalists-in-jerusalem"
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "democrats-criticize-us-attack-on-iran-as-distraction"
         },
         {
           "representativeTitle": "Trump, Cuba link cited as global conflict risk",
@@ -562,59 +833,7 @@ export const newsData = {
           "slug": "year-characterized-by-gold-driven-global-instability"
         },
         {
-          "representativeTitle": "US Chiefs Detail Cuban Drone Program Amid Pressure",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-              "pubDate": "2027-01-01T18:31:22.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 55,
-          "slug": "us-chiefs-detail-cuban-drone-program-amid-pressure"
-        },
-        {
-          "representativeTitle": "Castro's Cuba Faces Uncertainty Amid US Pressure",
-          "sources": [
-            "BBC US",
-            "Google US"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-              "source": "BBC US",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T10:41:37.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Trump predicts Castros will leave Cuba",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmRfeWkyb284aFhRU1BzZC1wRTI0a2F0V0ZDU0VsOERQLUUtdThZajBNOGVOZTNUOWpkMDFaRXc2cmpKM2w1V3hOOERCQWVZdkZXSTdtQmZvc3FodnlIRkRUMEVLT2NocEpTQmVFeVRzcmdOMHpFaVRKdmJjLUJkSjB5TWc1QmY5dDJQLdIBkgFBVV95cUxNS0g1RmpCTjZkSER4TWhBZUl2OWJZRGluUGppYU9Gc2xpZGp5cExtN1pFQXJTOVlZN1JtREZndXN0MHRrZVM4c2tNMlptMTA2VkFoZ2M3Y3E0MG9reElPWHVnNzhqRnFRQVFJUHg3ZE51TnBha0pxOVBkc1NhTEZPaHJOVHFCLVQ5T0hpVjRfS0V3Zw?oc=5",
-              "pubDate": "2027-01-01T14:24:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 55,
-          "slug": "castros-cuba-faces-uncertainty-amid-us-pressure"
-        },
-        {
-          "representativeTitle": "UK enacts smoke-free generation legislation across nation",
+          "representativeTitle": "Storm Eric causes widespread power outages across France",
           "sources": [
             "France 24",
             "Le Monde"
@@ -622,39 +841,39 @@ export const newsData = {
           "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Uk enforces \"smoke-free generation\" law",
+              "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
               "source": "France 24",
-              "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-              "pubDate": "2027-01-01T16:48:56.000Z",
+              "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+              "pubDate": "2027-01-01T14:39:32.000Z",
               "tier": 1
             },
             {
-              "title": "Law creating 'smoke-free generation' enters force in UK",
+              "title": "Storm Eric leaves 550,000 households without power in France",
               "source": "Le Monde",
-              "link": "https://www.lemonde.fr/en/health/article/2027/01/01/law-creating-smoke-free-generation-enters-force-in-uk_6816851_14.html",
-              "pubDate": "2027-01-01T03:40:22.000Z",
+              "link": "https://www.lemonde.fr/en/france/article/2027/01/01/storm-eric-disrupts-travel-in-france-with-wind-rain-and-snow_6816890_7.html",
+              "pubDate": "2027-01-01T11:59:23.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
-          "sentiment": 0,
-          "relevance_score": 6,
-          "importance": 50,
-          "slug": "uk-enacts-smoke-free-generation-legislation-across-nation"
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "storm-eric-causes-widespread-power-outages-across-france"
         },
         {
-          "representativeTitle": "Goma Residents Face Ongoing Insecurity, Hope Lingers",
+          "representativeTitle": "Cuba's Anniversary Marked by Conflicting Emotions",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+              "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-              "pubDate": "2027-01-01T20:41:10.000Z",
+              "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+              "pubDate": "2027-01-01T23:32:57.000Z",
               "tier": 1
             }
           ],
@@ -663,20 +882,42 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "goma-residents-face-ongoing-insecurity-hope-lingers"
+          "slug": "cubas-anniversary-marked-by-conflicting-emotions"
         },
         {
-          "representativeTitle": "UN Peacekeepers Withdraw From Lebanon Following Mandate End",
+          "representativeTitle": "Colombia Airstrike Kills At Least Thirty-One Paramilitaries",
+          "sources": [
+            "NY Times"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
+              "source": "NY Times",
+              "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+              "pubDate": "2027-01-01T23:17:52.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 50,
+          "slug": "colombia-airstrike-kills-at-least-thirty-one-paramilitaries"
+        },
+        {
+          "representativeTitle": "UK Migrant Crossings Drop to Six-Year Low",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+              "title": "UK migrant crossings fall to lowest level in six years in 2026",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-              "pubDate": "2027-01-01T20:18:34.000Z",
+              "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+              "pubDate": "2027-01-01T22:52:42.000Z",
               "tier": 1
             }
           ],
@@ -685,29 +926,7 @@ export const newsData = {
           "sentiment": 0,
           "relevance_score": 7,
           "importance": 50,
-          "slug": "un-peacekeepers-withdraw-from-lebanon-following-mandate-end"
-        },
-        {
-          "representativeTitle": "Ethiopia Blames External Actors for Sudan Conflict",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-              "pubDate": "2027-01-01T19:59:05.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "ethiopia-blames-external-actors-for-sudan-conflict"
+          "slug": "uk-migrant-crossings-drop-to-six-year-low"
         },
         {
           "representativeTitle": "Officials allege China, Russia aid Cuba with drones",
@@ -735,7 +954,7 @@ export const newsData = {
               "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
               "source": "Google US",
               "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUZ5Z0Z6X0xfaWI1RnY0cjRSQU1ndGZLeS1jNk00cjJZQ0ZRQ3k1OTR1RkZ1LWlnXzZLRTFJNG9PU0VGMmY1NW1rWmRnMEdaU2pib0VDZEs2bzBQQXlFT3FyN2hsNjZRa2Q1UE9zMDVJaHRTLWdFQ3ZNM0hqS1lwR01uYVJhOWhPME90SlAyT1BFaFU1ZkdORTBQTkpwZ25WUkxKRmdsUzlmSmxFangxaGZPVmlPbkM4bEJ5Unl3?oc=5",
-              "pubDate": "2027-01-01T18:43:12.000Z",
+              "pubDate": "2027-01-01T21:41:01.000Z",
               "tier": 2
             }
           ],
@@ -747,39 +966,17 @@ export const newsData = {
           "slug": "officials-allege-china-russia-aid-cuba-with-drones"
         },
         {
-          "representativeTitle": "Machado calls for protests demanding Venezuelan elections",
+          "representativeTitle": "Trump's Iran Strikes Follow Intelligence Deliberations",
           "sources": [
-            "Al Jazeera"
+            "Fox News"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-              "pubDate": "2027-01-01T19:15:02.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "machado-calls-for-protests-demanding-venezuelan-elections"
-        },
-        {
-          "representativeTitle": "Missile fire resumes amid ceasefire's end in Ukraine",
-          "sources": [
-            "NBC News"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
-              "source": "NBC News",
-              "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
-              "pubDate": "2027-01-01T21:27:18.000Z",
+              "title": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+              "pubDate": "2027-01-02T01:26:32.000Z",
               "tier": 2
             }
           ],
@@ -788,29 +985,103 @@ export const newsData = {
           "sentiment": -0.4,
           "relevance_score": 9,
           "importance": 50,
-          "slug": "missile-fire-resumes-amid-ceasefires-end-in-ukraine"
+          "slug": "trumps-iran-strikes-follow-intelligence-deliberations"
         },
         {
-          "representativeTitle": "Government Accuses Houthis of Mosque Shelling in Yemen",
+          "representativeTitle": "Israeli Warplanes Target Key Iranian Regime Figures",
+          "sources": [
+            "Fox News"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+              "pubDate": "2027-01-02T01:11:40.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 50,
+          "slug": "israeli-warplanes-target-key-iranian-regime-figures"
+        },
+        {
+          "representativeTitle": "US, Israel Attack Iran; Tehran Responds to Conflict",
+          "sources": [
+            "ABC News US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/things-stand-us-israel-attack-iran-tehran-responds-139301162",
+              "pubDate": "2027-01-02T00:40:49.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "World",
+          "sentiment": -0.4,
+          "relevance_score": 9,
+          "importance": 50,
+          "slug": "us-israel-attack-iran-tehran-responds-to-conflict"
+        },
+        {
+          "representativeTitle": "Macron delivers final address before spring departure",
+          "sources": [
+            "France 24",
+            "Google World"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Macron delivers his final New Year's address ahead of departure this spring",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+              "pubDate": "2027-01-01T16:41:20.000Z",
+              "tier": 1
+            },
+            {
+              "title": "'History will judge', Macron says in final New Year address",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUVHcFRuWk1VcklPaDVOMkRxRk8tYlVCd0Q4REtwY05vbVVXMjNjRnBfSDdCR0YwaFNMVjlibHlURGRIYkxoblpHMHRQSDJ4MU5Wa21SQ0VfNkJDbU9RMjhMLW5DaWI5RTRxYy14MXRraUtBX2MzM2t2Y2xJUS01aGVuM05zODJ2Si11dkFPYnF2d0tHT3RaQ1pETG0wUDJaVGVEd0wwcGhQdTZJTnlQT1FGeUViTmpVZzQ2UnpvRmFzd2NQ?oc=5",
+              "pubDate": "2027-01-01T05:57:02.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 6,
+          "importance": 50,
+          "slug": "macron-delivers-final-address-before-spring-departure"
+        },
+        {
+          "representativeTitle": "Uganda Families Struggle Over Land Rights Disputes",
           "sources": [
             "Al Jazeera"
           ],
           "citationCount": 1,
           "rawArticles": [
             {
-              "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+              "title": "Uganda’s Mount Elgon families fight to keep their land",
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-              "pubDate": "2027-01-01T18:19:04.000Z",
+              "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+              "pubDate": "2027-01-02T00:55:24.000Z",
               "tier": 1
             }
           ],
           "ingestionCategory": "World",
           "aiCategory": "World",
           "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "government-accuses-houthis-of-mosque-shelling-in-yemen"
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "uganda-families-struggle-over-land-rights-disputes"
         },
         {
           "representativeTitle": "Castro Vows Cuba Overcoming Obstacles After US Attack",
@@ -861,7 +1132,7 @@ export const newsData = {
               "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
               "source": "Google US",
               "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
-              "pubDate": "2027-01-01T20:51:46.000Z",
+              "pubDate": "2027-01-01T20:48:26.000Z",
               "tier": 2
             }
           ],
@@ -871,44 +1142,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 45,
           "slug": "trump-eisenkot-discuss-iran-ahead-of-meeting"
-        },
-        {
-          "representativeTitle": "Fireworks Deaths Spark German Debate Over Bans",
-          "sources": [
-            "SCMP",
-            "Euronews",
-            "Google World"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "Germany mulls ban after fireworks kill 2 over New Year",
-              "source": "SCMP",
-              "link": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
-              "pubDate": "2027-01-01T11:49:36.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Germans debate ban after fireworks kill at least two during New Year celebrations",
-              "source": "Euronews",
-              "link": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
-              "pubDate": "2027-01-01T11:05:58.000Z",
-              "tier": 2
-            },
-            {
-              "title": "Germans debate ban after fireworks kill at least two over New Year",
-              "source": "Google World",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVh1a2oxMlpWY1hlOUk1elJaNDNCNWxBY0lHbHBwQVJidS1KM2JWLWxnUmxYWklfbGNBTF9MS0RBc2YwS3YtSExpR1JrcEJjdF9lX2FuYWJZU2lsRkxObE5VektiRmR4czFFNmtaYTZxcXZzSjlMVXNNbkNQNDdjdURwbUVxbFFHdEhCbU9hdVRWc2VNLUpJd056alN2S3lTNkd2aGtZOGl3ckZpTnRyd1dsbmhZUUZE?oc=5",
-              "pubDate": "2027-01-01T11:05:58.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "fireworks-deaths-spark-german-debate-over-bans"
         },
         {
           "representativeTitle": "India Deploys Helicopters Amid Kashmir Avalanche Rescue",
@@ -933,28 +1166,6 @@ export const newsData = {
           "slug": "india-deploys-helicopters-amid-kashmir-avalanche-rescue"
         },
         {
-          "representativeTitle": "Cuban Doubt Leaders Despite US Pressure",
-          "sources": [
-            "NY Times"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-              "source": "NY Times",
-              "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-              "pubDate": "2027-01-01T10:02:06.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "World",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "cuban-doubt-leaders-despite-us-pressure"
-        },
-        {
           "representativeTitle": "Trump Tariffs Prompt Renewed Trade Talks With Canada",
           "sources": [
             "WSJ US Business"
@@ -965,7 +1176,7 @@ export const newsData = {
               "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
               "source": "WSJ US Business",
               "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
-              "pubDate": "2027-01-01T21:31:00.000Z",
+              "pubDate": "2027-01-01T23:59:00.000Z",
               "tier": 2
             }
           ],
@@ -1019,6 +1230,51 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 50,
           "slug": "cuban-exiles-fear-after-trump-air-strikes"
+        },
+        {
+          "representativeTitle": "Netherlands New Year Starts Calm After Fireworks Ban",
+          "sources": [
+            "SCMP",
+            "Euronews",
+            "Google World"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "Germany mulls ban after fireworks kill 2 over New Year",
+              "source": "SCMP",
+              "link": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
+              "pubDate": "2027-01-01T11:49:36.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Germans debate ban after fireworks kill at least two during New Year celebrations",
+              "source": "Euronews",
+              "link": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
+              "pubDate": "2027-01-01T11:05:58.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Germans debate ban after fireworks kill at least two over New Year",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVh1a2oxMlpWY1hlOUk1elJaNDNCNWxBY0lHbHBwQVJidS1KM2JWLWxnUmxYWklfbGNBTF9MS0RBc2YwS3YtSExpR1JrcEJjdF9lX2FuYWJZU2lsRkxObE5VektiRmR4czFFNmtaYTZxcXZzSjlMVXNNbkNQNDdjdURwbUVxbFFHdEhCbU9hdVRWc2VNLUpJd056alN2S3lTNkd2aGtZOGl3ckZpTnRyd1dsbmhZUUZE?oc=5",
+              "pubDate": "2027-01-01T11:05:58.000Z",
+              "tier": 2
+            },
+            {
+              "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
+              "source": "Google World",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5",
+              "pubDate": "2027-01-01T14:51:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "World",
+          "sentiment": 0,
+          "relevance_score": 3,
+          "importance": 30,
+          "slug": "netherlands-new-year-starts-calm-after-fireworks-ban"
         }
       ]
     },
@@ -1060,7 +1316,7 @@ export const newsData = {
               "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
               "source": "Google US",
               "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41S0lYUXhXcmJoMXFlZDFveWFtcVVOWVE3WmJmY2Y1UGV2MmpISy1jdjBoQ2k1OHFXYWZ4NjZfLWZ1RkhqTmRDbDVsbk5Eb1U0aE1oY0VzY1o1eFlod3NpdGY3azhTRTBLdmV4a1ZlZUVzSl9Wam8yUmZZdnM?oc=5",
-              "pubDate": "2027-01-01T21:29:09.000Z",
+              "pubDate": "2027-01-02T00:33:01.000Z",
               "tier": 2
             }
           ],
@@ -1070,74 +1326,6 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 75,
           "slug": "nyc-truck-explosion-injures-eight-mayor-calls-it-accidental"
-        },
-        {
-          "representativeTitle": "Powerful Storm Threatens Southern California With Flooding",
-          "sources": [
-            "The Guardian",
-            "France 24",
-            "Time"
-          ],
-          "citationCount": 3,
-          "rawArticles": [
-            {
-              "title": "California starts new year drenched by powerful winter storm",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-              "pubDate": "2027-01-01T19:29:08.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Powerful storm batters California",
-              "source": "France 24",
-              "link": "https://www.france24.com/en/powerful-storm-batters-california",
-              "pubDate": "2027-01-01T13:06:55.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
-              "source": "Time",
-              "link": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/",
-              "pubDate": "2027-01-01T18:53:29.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 8,
-          "importance": 75,
-          "slug": "powerful-storm-threatens-southern-california-with-flooding"
-        },
-        {
-          "representativeTitle": "NYC truck explosion injures eight people in incident",
-          "sources": [
-            "BBC World",
-            "The Guardian"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Truck explosion in New York City injures eight people",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T20:38:39.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-              "pubDate": "2027-01-01T21:20:29.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 7,
-          "importance": 65,
-          "slug": "nyc-truck-explosion-injures-eight-people-in-incident"
         },
         {
           "representativeTitle": "CA High Court Denies Governor's Death Sentence Commutation Plea",
@@ -1171,10 +1359,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+              "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5",
-              "pubDate": "2027-01-01T15:34:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+              "pubDate": "2027-01-01T23:38:00.000Z",
               "tier": 2
             }
           ],
@@ -1184,6 +1372,118 @@ export const newsData = {
           "relevance_score": 7,
           "importance": 65,
           "slug": "ca-high-court-denies-governors-death-sentence-commutation-plea"
+        },
+        {
+          "representativeTitle": "California Hit By Flash Floods On New Year's Day",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "California hit by flash floods on New Year’s Day",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+              "pubDate": "2027-01-02T01:07:09.000Z",
+              "tier": 1
+            },
+            {
+              "title": "New year storm hits California",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+              "pubDate": "2027-01-01T21:46:06.000Z",
+              "tier": 1
+            },
+            {
+              "title": "New Year floods and landslides hit Indonesia",
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+              "pubDate": "2027-01-01T17:11:11.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 7,
+          "importance": 70,
+          "slug": "california-hit-by-flash-floods-on-new-years-day"
+        },
+        {
+          "representativeTitle": "JetBlue Crash Triggers Ground Stop at Florida Airport",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "ABC News Top",
+            "Google US"
+          ],
+          "citationCount": 4,
+          "rawArticles": [
+            {
+              "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+              "source": "NBC News",
+              "link": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
+              "pubDate": "2027-01-01T23:19:04.000Z",
+              "tier": 2
+            },
+            {
+              "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+              "source": "Fox News",
+              "link": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+              "pubDate": "2027-01-01T22:42:23.000Z",
+              "tier": 2
+            },
+            {
+              "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+              "source": "ABC News Top",
+              "link": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+              "pubDate": "2027-01-02T01:31:07.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkpDaHJKZ1d5NHhxSnNFeE1DUTVKeFNHa19CeUhRUUkzNjVNZ0x6eFNYRU42WDlZNFhSMnp3RkZFSnR1TUw2NzJDczg5OWM2bk9PR01ET3ZQQ2tPSlFMLUswanhfcEduUmxZSDdnazVBQlVCVVJKWjFGQkE0VlgzYkRuQl9yUlBFazBkR1BlalpONHJmbXZJdk42Nm5FUkt2OXlRZ2tPMVlaUFd3cFNj?oc=5",
+              "pubDate": "2027-01-01T23:19:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "jetblue-crash-triggers-ground-stop-at-florida-airport"
+        },
+        {
+          "representativeTitle": "Powerful Storm Threatens Southern California With Flooding",
+          "sources": [
+            "France 24",
+            "Time"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "Powerful storm batters California",
+              "source": "France 24",
+              "link": "https://www.france24.com/en/powerful-storm-batters-california",
+              "pubDate": "2027-01-01T13:06:55.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
+              "source": "Time",
+              "link": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/",
+              "pubDate": "2027-01-01T18:53:29.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.9,
+          "relevance_score": 8,
+          "importance": 60,
+          "slug": "powerful-storm-threatens-southern-california-with-flooding"
         },
         {
           "representativeTitle": "CA Supreme Court Blocks Governor's Commutations for Inmates",
@@ -1216,6 +1516,133 @@ export const newsData = {
           "slug": "ca-supreme-court-blocks-governors-commutations-for-inmates"
         },
         {
+          "representativeTitle": "Democratic Governors Split Over Federal Tax Credit",
+          "sources": [
+            "Washington Post",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "How Democratic governors split on the new voucher-style federal tax credit",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/",
+              "pubDate": "2027-01-01T11:00:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "How Democratic governors split on the new voucher-style federal tax credit",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnRDRkxEZjBTM1dOUW9oajBLbVZaYTlZVE5RNGpSb0h1c2xRWTBQbmFvRFhrMXNMMTk1Z1FCanc4d3gwQnA0SnZwV1laTmYwbUR1UDdoUHJTT04wS3pROEJrYk9hYWxqRlk4bDdudldtWGJJMnRvMDRuQmJvVTdwaHZQUHBPelZ6dm5CY1VSaVVLempfWjVOZHJGWkdfa0ZDbHZXeGRYLVluMlBOUVRTMklWMkhubGtyUHRIX25xcw?oc=5",
+              "pubDate": "2027-01-01T19:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "democratic-governors-split-over-federal-tax-credit"
+        },
+        {
+          "representativeTitle": "New Laws Tackle Drug Costs, Wages, and AI",
+          "sources": [
+            "Washington Post",
+            "Google US"
+          ],
+          "citationCount": 2,
+          "rawArticles": [
+            {
+              "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+              "source": "Washington Post",
+              "link": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+              "pubDate": "2027-01-01T10:00:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
+              "pubDate": "2027-01-01T18:00:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": 0.4,
+          "relevance_score": 7,
+          "importance": 55,
+          "slug": "new-laws-tackle-drug-costs-wages-and-ai"
+        },
+        {
+          "representativeTitle": "Woman Dies, Manhunt Underway After Alleged Attack",
+          "sources": [
+            "The Guardian"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+              "pubDate": "2027-01-01T21:59:00.000Z",
+              "tier": 1
+            },
+            {
+              "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+              "pubDate": "2027-01-01T10:56:01.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 55,
+          "slug": "woman-dies-manhunt-underway-after-alleged-attack"
+        },
+        {
+          "representativeTitle": "California faces heavy rain, mountain blizzard conditions",
+          "sources": [
+            "NPR",
+            "ABC News US",
+            "Google US"
+          ],
+          "citationCount": 3,
+          "rawArticles": [
+            {
+              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "source": "NPR",
+              "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+              "pubDate": "2027-01-01T17:24:12.000Z",
+              "tier": 2
+            },
+            {
+              "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+              "source": "ABC News US",
+              "link": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
+              "pubDate": "2027-01-01T14:10:30.000Z",
+              "tier": 2
+            },
+            {
+              "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+              "source": "Google US",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+              "pubDate": "2027-01-02T01:35:00.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "US",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "california-faces-heavy-rain-mountain-blizzard-conditions"
+        },
+        {
           "representativeTitle": "Governor Commutes Sentence For 'Making a Murderer'",
           "sources": [
             "ABC News Top",
@@ -1246,10 +1673,10 @@ export const newsData = {
               "tier": 2
             },
             {
-              "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+              "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
-              "pubDate": "2027-01-01T19:20:54.000Z",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBUTU5RU0RJM3NUN2ZFNi1kMTMxVFN5VExqX2tSSGZJRnFYaVRlamgwck1JVHphelptcjhTY3paZUIwQVdmdFpYSXpFaEUtc0VrUVlBMTN0MlJ5anlISWd5djNPM05BcThlekw4TllsLXZUbVpYOVd5d2lfOHBXRFBjTzdvN2tSa2FYbE81SHBTY2RBUnlLMnVNaVAzZkdLbUlYMQ?oc=5",
+              "pubDate": "2027-01-02T00:22:00.000Z",
               "tier": 2
             }
           ],
@@ -1261,42 +1688,48 @@ export const newsData = {
           "slug": "governor-commutes-sentence-for-making-a-murderer"
         },
         {
-          "representativeTitle": "California faces heavy rain, mountain blizzard conditions",
+          "representativeTitle": "JetBlue Plane Slides Off Florida Runway After Gear Failure",
           "sources": [
-            "NPR",
-            "ABC News US",
-            "Google US"
+            "The Guardian"
           ],
-          "citationCount": 3,
+          "citationCount": 1,
           "rawArticles": [
             {
-              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-              "source": "NPR",
-              "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-              "pubDate": "2027-01-01T17:24:12.000Z",
-              "tier": 2
-            },
+              "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+              "pubDate": "2027-01-02T00:17:54.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "World",
+          "aiCategory": "US",
+          "sentiment": -0.4,
+          "relevance_score": 6,
+          "importance": 45,
+          "slug": "jetblue-plane-slides-off-florida-runway-after-gear-failure"
+        },
+        {
+          "representativeTitle": "New Year's Storm Causes Widespread Flooding, Tornado Damage",
+          "sources": [
+            "Google US"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
             {
-              "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-              "source": "ABC News US",
-              "link": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
-              "pubDate": "2027-01-01T14:10:30.000Z",
-              "tier": 2
-            },
-            {
-              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "title": "Live updates: New Year's Day storm triggers flooding, tornado",
               "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-              "pubDate": "2027-01-01T20:29:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVJuSmJWdk1HLUtCYlJwVmRCa1FMZ2VoekM0RHFZOGxDS0hqRG9UeGhnVDBPSHBCRV9sa25zMXlqaHRib3dxenZsUnZDd3JtY25VdmVqQkxKT042YXAwVjBoU0FsNnZWaS0teVF1d0QxVnlxaE9WUHJqR1czbV83ekdQWWxXODZibERYb0VaZklTYTdCbnJEN3VWbm5HLTNiY0g3eWlscDRnS00?oc=5",
+              "pubDate": "2027-01-02T01:37:54.000Z",
               "tier": 2
             }
           ],
           "ingestionCategory": "US",
           "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 6,
+          "sentiment": -0.9,
+          "relevance_score": 8,
           "importance": 45,
-          "slug": "california-faces-heavy-rain-mountain-blizzard-conditions"
+          "slug": "new-years-storm-causes-widespread-flooding-tornado-damage"
         },
         {
           "representativeTitle": "Democrat Leader Calls for Pause on Advanced AI",
@@ -1321,94 +1754,6 @@ export const newsData = {
           "slug": "democrat-leader-calls-for-pause-on-advanced-ai"
         },
         {
-          "representativeTitle": "Gunfire During Texas Celebrations Kills One, Wounds Eight",
-          "sources": [
-            "BBC World"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-              "source": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-              "pubDate": "2027-01-01T19:52:32.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "World",
-          "aiCategory": "US",
-          "sentiment": -0.9,
-          "relevance_score": 6,
-          "importance": 45,
-          "slug": "gunfire-during-texas-celebrations-kills-one-wounds-eight"
-        },
-        {
-          "representativeTitle": "States Mandate AI Giants Report Safety Breaches Now",
-          "sources": [
-            "FT International"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-              "source": "FT International",
-              "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-              "pubDate": "2027-01-01T11:17:08.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "states-mandate-ai-giants-report-safety-breaches-now"
-        },
-        {
-          "representativeTitle": "Democratic Governors Split Over Federal Tax Credit",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "How Democratic governors split on the new voucher-style federal tax credit",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/",
-              "pubDate": "2027-01-01T11:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "democratic-governors-split-over-federal-tax-credit"
-        },
-        {
-          "representativeTitle": "Analyzing potential impacts of 2027 student loan rules",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "What you’ll gain and lose under 2027 student loan rules",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/",
-              "pubDate": "2027-01-01T11:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "analyzing-potential-impacts-of-2027-student-loan-rules"
-        },
-        {
           "representativeTitle": "Board advances controversial Trump DC renovation projects",
           "sources": [
             "BBC US"
@@ -1429,108 +1774,12 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "board-advances-controversial-trump-dc-renovation-projects"
-        },
-        {
-          "representativeTitle": "Historical Immigration Site Highlights Racial Exclusionary Patterns",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "At Ellis Island, White Europeans enjoyed a virtual open door",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/",
-              "pubDate": "2027-01-01T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "historical-immigration-site-highlights-racial-exclusionary-patterns"
-        },
-        {
-          "representativeTitle": "New Laws Tackle Drug Costs, Wages, and AI",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
-              "pubDate": "2027-01-01T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 50,
-          "slug": "new-laws-tackle-drug-costs-wages-and-ai"
-        },
-        {
-          "representativeTitle": "LA Areas Face Ongoing Flash Flood Danger Warnings",
-          "sources": [
-            "Google US"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Live updates: Parts of LA remain under flash flood threat",
-              "source": "Google US",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVJuSmJWdk1HLUtCYlJwVmRCa1FMZ2VoekM0RHFZOGxDS0hqRG9UeGhnVDBPSHBCRV9sa25zMXlqaHRib3dxenZsUnZDd3JtY25VdmVqQkxKT042YXAwVjBoU0FsNnZWaS0teVF1d0QxVnlxaE9WUHJqR1czbV83ekdQWWxXODZibERYb0VaZklTYTdCbnJEN3VWbm5HLTNiY0g3eWlscDRnS03SAbMBQVVfeXFMTy15cWRuaHh1Rno1WHAwQ1ZxUXNpR2FnQUM4X2NWTF9TM3hyLVhPdUNfSXpoUW1pZnFzMjVkMW85THlCYjBYaFlDMXRYRHlIdVJuSHN2b0l3Uk1fRXJIc1FaOVZmeXdoVEpLLTBndm5tZmR3T181dE5UdXBmTGhvOFpNZElmN3BQNVJIZDEzZWN4UTBDTTBVcXlGSFRSc2JweUNxekoxLTNYTi1IZDk3X1ZuS0U?oc=5",
-              "pubDate": "2027-01-01T21:32:01.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "US",
-          "sentiment": -0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "la-areas-face-ongoing-flash-flood-danger-warnings"
         }
       ]
     },
     {
       "name": "Stocks",
       "children": [
-        {
-          "representativeTitle": "Wall Street Flags AI Chaos, Debt Risks for 2027",
-          "sources": [
-            "Bloomberg Markets",
-            "Google Stocks"
-          ],
-          "citationCount": 2,
-          "rawArticles": [
-            {
-              "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-              "source": "Bloomberg Markets",
-              "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-              "pubDate": "2027-01-01T06:15:00.000Z",
-              "tier": 1
-            },
-            {
-              "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
-              "pubDate": "2027-01-01T06:15:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Stocks",
-          "sentiment": -0.4,
-          "relevance_score": 8,
-          "importance": 60,
-          "slug": "wall-street-flags-ai-chaos-debt-risks-for-2027"
-        },
         {
           "representativeTitle": "SPACs Attract Robotics Firms for New Investments",
           "sources": [
@@ -1552,6 +1801,28 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 45,
           "slug": "spacs-attract-robotics-firms-for-new-investments"
+        },
+        {
+          "representativeTitle": "Wall Street Flags AI Chaos, Debt Risks for 2027",
+          "sources": [
+            "Bloomberg Markets"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+              "source": "Bloomberg Markets",
+              "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+              "pubDate": "2027-01-01T06:15:00.000Z",
+              "tier": 1
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Stocks",
+          "sentiment": -0.4,
+          "relevance_score": 8,
+          "importance": 55,
+          "slug": "wall-street-flags-ai-chaos-debt-risks-for-2027"
         }
       ]
     },
@@ -1559,26 +1830,34 @@ export const newsData = {
       "name": "Business",
       "children": [
         {
-          "representativeTitle": "Boeing 737 Incident Forces Evacuation After Gear Failure",
+          "representativeTitle": "AI Adoption Boosts Law Firms Beyond Expectations",
           "sources": [
-            "Fox News"
+            "WSJ US Business",
+            "Google Stocks"
           ],
-          "citationCount": 1,
+          "citationCount": 2,
           "rawArticles": [
             {
-              "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
-              "source": "Fox News",
-              "link": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way",
-              "pubDate": "2027-01-01T21:17:00.000Z",
+              "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+              "source": "WSJ US Business",
+              "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f",
+              "pubDate": "2027-01-01T20:08:00.000Z",
+              "tier": 2
+            },
+            {
+              "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+              "pubDate": "2027-01-01T20:08:00.000Z",
               "tier": 2
             }
           ],
-          "ingestionCategory": "US",
+          "ingestionCategory": "Business",
           "aiCategory": "Business",
-          "sentiment": -0.9,
-          "relevance_score": 8,
+          "sentiment": 0.4,
+          "relevance_score": 7,
           "importance": 45,
-          "slug": "boeing-737-incident-forces-evacuation-after-gear-failure"
+          "slug": "ai-adoption-boosts-law-firms-beyond-expectations"
         },
         {
           "representativeTitle": "Indian Firms Raise Funds Via RBI Swap Window",
@@ -1691,28 +1970,6 @@ export const newsData = {
           "slug": "major-us-firms-accused-of-causing-job-losses"
         },
         {
-          "representativeTitle": "AI Adoption Boosts Law Firms Beyond Expectations",
-          "sources": [
-            "WSJ US Business"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
-              "source": "WSJ US Business",
-              "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f",
-              "pubDate": "2027-01-01T20:08:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Business",
-          "aiCategory": "Business",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "ai-adoption-boosts-law-firms-beyond-expectations"
-        },
-        {
           "representativeTitle": "Analyzing Overblown Narratives in Market Cycles",
           "sources": [
             "Bloomberg Markets"
@@ -1784,28 +2041,6 @@ export const newsData = {
       "name": "Technology",
       "children": [
         {
-          "representativeTitle": "China Proposes AI Law, Boosting US Safety Talks",
-          "sources": [
-            "Google Stocks"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-              "source": "Google Stocks",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
-              "pubDate": "2027-01-01T18:33:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Stocks",
-          "aiCategory": "Technology",
-          "sentiment": 0,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "china-proposes-ai-law-boosting-us-safety-talks"
-        },
-        {
           "representativeTitle": "Old GPUs Run Large AI Model Without CUDA",
           "sources": [
             "Google Tech"
@@ -1856,6 +2091,50 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 40,
           "slug": "google-increases-pixel-11-phone-prices-significantly"
+        },
+        {
+          "representativeTitle": "Anthropic apologizes over data sharing incident with Sift",
+          "sources": [
+            "Google Stocks"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Anthropic Apologizes for Sending Claude Chat Information to Sift",
+              "source": "Google Stocks",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVA3NzBOSkJRa05Zb1RQQ01NUlpYNjR5aURrbDBibGVhT3VDbm9uT1pKR3BzWi1TR2V1VFlEVWU3R213S1ZFNDJRcW9yRlV4V29id0J6U1BlTHpaNV85NEtYanN1dkRsUno4dHVLTXk3b1lwZkJpOUExZjlyVFdNaHh6aWxEbnJ0NHZfZzRLU2pFZ3JSa0d0dExkdDdMQ3lRc3JsWjFPNFA5Z1VGWUNvU1l0SkNDQk5wcURn?oc=5",
+              "pubDate": "2027-01-01T21:46:14.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Stocks",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "anthropic-apologizes-over-data-sharing-incident-with-sift"
+        },
+        {
+          "representativeTitle": "Hacker Access Threatens Private Recordings, Conversations",
+          "sources": [
+            "The Verge"
+          ],
+          "citationCount": 1,
+          "rawArticles": [
+            {
+              "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+              "source": "The Verge",
+              "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+              "pubDate": "2027-01-01T21:08:31.000Z",
+              "tier": 2
+            }
+          ],
+          "ingestionCategory": "Technology",
+          "aiCategory": "Technology",
+          "sentiment": -0.4,
+          "relevance_score": 7,
+          "importance": 40,
+          "slug": "hacker-access-threatens-private-recordings-conversations"
         },
         {
           "representativeTitle": "Heavy Machinery Signals Next Major Robotics Shift",
@@ -1979,94 +2258,6 @@ export const newsData = {
           "relevance_score": 6,
           "importance": 40,
           "slug": "ancient-spanish-farmers-baked-stone-for-blades"
-        },
-        {
-          "representativeTitle": "Scientists Uncover Key Step to Destroy Forever Chemicals",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Scientists Just Found a Key Missing Step in Destroying 'Forever Chemicals'",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0s5QkpRd1dSUTRHMDVOaXdySmN6TTNSSDdERUtKUlgwdktLdzdPRW1vQXRxcE0wcUx6YUVuNUhTXy1qZFpUNDU4djV6MGs0YjkyWnpTVVdoMGJPLU1SN3NNSjhCSi1QaF9VZEc2cGhvbTMzNlhQQmVsZjl1c2c1QkpSR0pEa0E2UmFSWlpIcWdmVWgwMmxlaGQwSnV2OWY1Yk44?oc=5",
-              "pubDate": "2027-01-01T11:03:25.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 8,
-          "importance": 45,
-          "slug": "scientists-uncover-key-step-to-destroy-forever-chemicals"
-        },
-        {
-          "representativeTitle": "Scientists Identify Brain Cells Linked to Depression",
-          "sources": [
-            "Science Daily"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
-              "source": "Science Daily",
-              "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-              "pubDate": "2027-01-01T12:53:41.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0.4,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "scientists-identify-brain-cells-linked-to-depression"
-        },
-        {
-          "representativeTitle": "New Theory Links Light, Relativity, and Time's Direction",
-          "sources": [
-            "Google Science"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "New Wave Theory Links Light, Relativity and the Direction of Time",
-              "source": "Google Science",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmNUX2xncjNna2o3Q2trSWlCOHBhTUFPWlpOck9TOGVCN05xTkJMSnJKN2pLTV9uQ2tfQWZDYVhIVWZBVVR3OUwzbXRRNnFBckEtWnR6dVVWdEl3NE1zS0JoSmZfMFc3ZktqVEU4XzViMVZEVDJoblVxS19Tb1U3OG02b3dxZ2h5ZzJndmh0NV80M25IZTREUA?oc=5",
-              "pubDate": "2027-01-01T12:51:00.000Z",
-              "tier": 2
-            }
-          ],
-          "ingestionCategory": "Science",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 7,
-          "importance": 40,
-          "slug": "new-theory-links-light-relativity-and-times-direction"
-        },
-        {
-          "representativeTitle": "Personal Advice on Starting GLP-1 Medications",
-          "sources": [
-            "Washington Post"
-          ],
-          "citationCount": 1,
-          "rawArticles": [
-            {
-              "title": "Nine things I wish I’d done when starting a GLP-1",
-              "source": "Washington Post",
-              "link": "https://www.washingtonpost.com/health/2027/01/01/nine-things-i-wish-id-done-when-starting-glp-1/",
-              "pubDate": "2027-01-01T10:00:00.000Z",
-              "tier": 1
-            }
-          ],
-          "ingestionCategory": "US",
-          "aiCategory": "Science",
-          "sentiment": 0,
-          "relevance_score": 4,
-          "importance": 35,
-          "slug": "personal-advice-on-starting-glp-1-medications"
         }
       ]
     }
